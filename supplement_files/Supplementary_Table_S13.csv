@@ -1,0 +1,5 @@
+abs_gap_lower_exclusive,upper_inclusive,n,annotation_reversed,counts,paired,paired_new,disagreement,random,paired_only,disagreement_only,full,cheaper,total,best,ratio
+0.005,0.02,122,9,1,1,0,1,1,0,0,114,7,285712,268972,1.0622369614681082
+0.02,0.05,106,0,1,13,12,7,2,6,0,64,39,101149,107332,0.9423936943316066
+0.05,0.1,85,0,2,23,21,22,4,2,1,12,68,46123,58513,0.7882521832755114
+0.1,1.0,38,0,5,29,24,25,9,4,0,0,33,14432,17690,0.8158281514980215

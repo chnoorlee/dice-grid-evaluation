@@ -1,0 +1,4 @@
+path,source_url,terms_url,bytes,sha256
+data/Task04_Hippocampus.tar,https://msd-for-monai.s3-us-west-2.amazonaws.com/Task04_Hippocampus.tar,https://registry.opendata.aws/msd/,28425216,282d808a3e84e5a52f090d9dd4c0b0057b94a6bd51ad41569aef5ff303287771
+data/kvasir-seg.zip,https://datasets.simula.no/downloads/kvasir-seg.zip,https://datasets.simula.no/kvasir-seg/,46227172,03b30e21d584e04facf49397a2576738fd626815771afbbf788f74a7153478f7
+data/pranet-benchmark-map.zip,https://drive.usercontent.google.com/download?id=1CJ6CTUdenumgiKXieuKXFohefRJwyFPY&export=download&confirm=t,https://github.com/DengPingFan/PraNet#33-pre-computed-maps,64576743,25e76114c97a1e8325cd0f111eb0c90ba0b7890d9e0fc433c6c8d6cb3c0a8230

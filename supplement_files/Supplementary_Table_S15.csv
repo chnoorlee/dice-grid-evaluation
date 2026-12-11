@@ -1,0 +1,13 @@
+panel,level,stratum,n,certified,median_width
+Kvasir,blocks,all,600,445,0.014844188723832894
+Kvasir,blocks,reversed,30,6,0.0255282755175418
+Kvasir,crop,all,600,107,0.15543413206740972
+Kvasir,crop,reversed,30,0,0.08766331773337062
+Kvasir,quarter,all,600,483,0.011969225813403
+Kvasir,quarter,reversed,30,16,0.01106286191667065
+MRI,blocks,all,3000,2,0.07963262919874735
+MRI,blocks,reversed,872,0,0.0814725343034667
+MRI,crop,all,3000,0,0.09615399368261221
+MRI,crop,reversed,872,0,0.09789802943586556
+MRI,quarter,all,3000,364,0.03289184782960375
+MRI,quarter,reversed,872,46,0.0335462954682842

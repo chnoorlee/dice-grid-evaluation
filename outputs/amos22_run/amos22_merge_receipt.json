@@ -1,0 +1,16 @@
+{
+  "identity": {
+    "lock_sha256": "9cdbf50f0cf33c3b7b449a82f1c87afa086067f84c1844f4a00e4a8057a1e6bf",
+    "input_manifest_sha256": "7029d28c26e7b4e266dd9aeaaaedd3097c3219eea5268912c064049b12ac5aae",
+    "prediction_manifest_sha256": "d0640fe7795309c41baa5eb753cf3458f6818c530ac04d1b95b75c87b66181e3"
+  },
+  "counts": {
+    "geometry_qualified": 300
+  },
+  "coarse_rows": 28576,
+  "sample_edge_tolerance_mm": 1e-10,
+  "outputs_sha256": {
+    "amos22_scores.csv": "5857a6bbfe518f8cda3a6d5d772e3bce367ae1dd61d72c414a57604ddade9e36",
+    "amos22_flow.json": "225633b63987c506bfba8ed5ebfe3d6b15dec71801a0c5bfd23dd2f219d60371"
+  }
+}

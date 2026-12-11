@@ -1,0 +1,106 @@
+{
+  "status": "pass",
+  "identity": {
+    "lock_sha256": "9cdbf50f0cf33c3b7b449a82f1c87afa086067f84c1844f4a00e4a8057a1e6bf",
+    "merge_receipt_sha256": "7426e8df2e48f14bf5fcf44abc3b0809dda340282c27b982df8eb33b3f8a425e",
+    "merged_outputs_sha256": {
+      "amos22_flow.json": "225633b63987c506bfba8ed5ebfe3d6b15dec71801a0c5bfd23dd2f219d60371",
+      "amos22_scores.csv": "5857a6bbfe518f8cda3a6d5d772e3bce367ae1dd61d72c414a57604ddade9e36"
+    }
+  },
+  "selection_rule": "First geometry-qualified case with a positive reference organ per split, then the first positive reference organ, both in alphabetical order",
+  "verification": "Direct physical voxel-box intersections and direct center indexing",
+  "absolute_tolerance": 1e-12,
+  "sample_edge_tolerance_mm": 1e-10,
+  "scores_per_sample": 4,
+  "samples": [
+    {
+      "case": "amos_0001",
+      "split": "training",
+      "organ": "aorta",
+      "mask_sha256": {
+        "label": "3c0fae3f082bead60d60193042712026a4b12b1de30e017bffedeacac6d6a4af",
+        "totalseg": "4c9c7c7fc5caa631ff30080738439524677af83f6f61a5d9209d73a421134ddd",
+        "swin": "87f6ffd0aff2d6e39e2ac55be6e47d44cbba22f82185fc5d95b3797cb394b86d"
+      },
+      "aligned_affine_residual_mm": {
+        "label": 0.0,
+        "totalseg": 0.0,
+        "swin": 0.0
+      },
+      "aligned_spacing_mm": {
+        "label": [
+          0.5703125,
+          0.5703125,
+          5.0
+        ],
+        "totalseg": [
+          3.0,
+          3.0,
+          3.0
+        ],
+        "swin": [
+          1.5,
+          1.5,
+          2.0
+        ]
+      },
+      "direct_dice": {
+        "exact_a": 0.8893233446053092,
+        "exact_b": 0.47078638436156417,
+        "native_a": 0.894562236200299,
+        "native_b": 0.4691813804173355
+      },
+      "max_absolute_error": {
+        "exact_a": 4.440892098500626e-16,
+        "exact_b": 5.551115123125783e-16,
+        "native_a": 0.0,
+        "native_b": 0.0
+      }
+    },
+    {
+      "case": "amos_0008",
+      "split": "validation",
+      "organ": "aorta",
+      "mask_sha256": {
+        "label": "d8b0db714910271f2054f14c16cb6fbdb886c1d9f919052bc13fe7c97feb7726",
+        "totalseg": "fcf2445a4ee713dbdea8b44efcc3c53b5e1636452a30df845eed1dbb4ceff1e3",
+        "swin": "85de5607f96f7226a4d96c9ca426c1654f6e5541ce5897d156dc24fdc3829ec2"
+      },
+      "aligned_affine_residual_mm": {
+        "label": 0.0,
+        "totalseg": 0.0,
+        "swin": 0.0
+      },
+      "aligned_spacing_mm": {
+        "label": [
+          0.6158854365348816,
+          0.6158854365348816,
+          5.0
+        ],
+        "totalseg": [
+          3.0,
+          3.0,
+          3.0
+        ],
+        "swin": [
+          1.5,
+          1.5,
+          2.0
+        ]
+      },
+      "direct_dice": {
+        "exact_a": 0.8571361707077134,
+        "exact_b": 0.7794990335899272,
+        "native_a": 0.8630235713074444,
+        "native_b": 0.7890314441455809
+      },
+      "max_absolute_error": {
+        "exact_a": 5.551115123125783e-16,
+        "exact_b": 6.661338147750939e-15,
+        "native_a": 0.0,
+        "native_b": 0.0
+      }
+    }
+  ]
+}

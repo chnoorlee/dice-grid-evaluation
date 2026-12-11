@@ -1,0 +1,8 @@
+# Exploratory completion workflow
+
+The initial retrieval study and primary analysis were complete and seen before this follow-up. It uses the same 7,584 records and the larger prespecified block size, 8 cubed or 16 squared, motivated by the initial byte results. This is post hoc engineering evaluation. No independent validation or confirmatory inference is implied.
+
+Return one of A, B or within the tolerance-adjusted deadband at 0.005. Test count-only endpoints first. If necessary request half of mixed blocks (floor), then the remaining mixed blocks in one final response if still unresolved. Use a single byte to identify each command (selected, complement or all), a length-framed compressed selection bitmap when applicable and separate framed, bit-packed zlib level-6 responses. The archive remembers the request. No known exact score, earlier reversal flag, unknown bits or future payload length enters the selection or stopping rule. Verify lossless request and reply decoding, geometric endpoints and decision at each stop.
+
+Compare paired width with simple disagreement and random priority, all using paired endpoints, and with counts then all mixed bits if unresolved. Compare with unconditional full compressed crop and unconditional count index plus all mixed bits, using the smaller complete representation per record as an additional stringent comparator. Count index bytes even if the first response settles a decision. Report totals for all records and the hard subsets. Retain cost increases, distinguish reduced transfer from storage savings, and separate the effects of tiling and prioritization. All scores and data are reused. No protocol, original test or primary subset is changed.
+

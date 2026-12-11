@@ -1,0 +1,3 @@
+# Numerical refinement of the self-sampling control
+
+The planned 8- and 16-per-axis midpoint estimates for the two Twins-2-1 SynthSeg hemispheres exceeded one by about 0.000000066 Dice. These point grids miss slivers between nearly coincident voxels when the two native voxel determinants differ slightly. The CSV retains the original raw midpoint estimates at both orders. For all twelve self-sampling controls, additionally evaluate the intersection with the prior floating-point voxel polyhedron clipping code. Use its results to report the control scores, with the two independent midpoint approximations as numerical sensitivity checks.

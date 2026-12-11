@@ -1,0 +1,15 @@
+{
+  "created_utc": "2026-12-08T07:01:59.807969+00:00",
+  "sha256": {
+    "data/Task04_Hippocampus.tar": "282d808a3e84e5a52f090d9dd4c0b0057b94a6bd51ad41569aef5ff303287771",
+    "data/kvasir-seg.zip": "03b30e21d584e04facf49397a2576738fd626815771afbbf788f74a7153478f7",
+    "data/pranet-benchmark-map.zip": "25e76114c97a1e8325cd0f111eb0c90ba0b7890d9e0fc433c6c8d6cb3c0a8230",
+    "outputs/amos22_run/amos22_scores.csv": "5857a6bbfe518f8cda3a6d5d772e3bce367ae1dd61d72c414a57604ddade9e36",
+    "submission/Manuscript_LaTeX.zip": "ab20c67e2d11b264d664e700edb60f7c438fb7ace467c1f8bea9d024b6e7197e",
+    "submission/Reproducibility.zip": "eab23d4f23a611db25c5dafa575399e774f1dae68aa41eba350cbdc5be9e23c7",
+    "revision_20261208/PROTOCOL.md": "53281a90cbf200f588a053705de133fa055bf334043937405f2fc2d301fcff25",
+    "revision_20261208/split.csv": "8416e161450275b37a242d115603a962f96f18d9163a72d492b8cae140dc19e4",
+    "revision_20261208/code/geometry.py": "e86fe37fd18db8385b211fc30a69447a9871d3037c3efa4121ef73039702eb1e",
+    "revision_20261208/code/lock.py": "78158f1c56624d93cc407c1c0916638d90ba1125ddca274875f1299d06739bea"
+  }
+}

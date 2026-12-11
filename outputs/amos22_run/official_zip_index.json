@@ -1,0 +1,9658 @@
+[
+ {
+  "path": "amos22/",
+  "offset": 0,
+  "compressed": 0,
+  "size": 0,
+  "crc": 0,
+  "method": 0
+ },
+ {
+  "path": "amos22/.DS_Store",
+  "offset": 69,
+  "compressed": 2755,
+  "size": 18436,
+  "crc": 3389411223,
+  "method": 8
+ },
+ {
+  "path": "__MACOSX/amos22/._.DS_Store",
+  "offset": 2918,
+  "compressed": 53,
+  "size": 120,
+  "crc": 952141835,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/",
+  "offset": 3076,
+  "compressed": 0,
+  "size": 0,
+  "crc": 0,
+  "method": 0
+ },
+ {
+  "path": "amos22/labelsTs/",
+  "offset": 3154,
+  "compressed": 0,
+  "size": 0,
+  "crc": 0,
+  "method": 0
+ },
+ {
+  "path": "amos22/imagesTr/",
+  "offset": 3232,
+  "compressed": 0,
+  "size": 0,
+  "crc": 0,
+  "method": 0
+ },
+ {
+  "path": "__MACOSX/amos22/._imagesTr",
+  "offset": 3310,
+  "compressed": 91,
+  "size": 220,
+  "crc": 1045507768,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/",
+  "offset": 3505,
+  "compressed": 0,
+  "size": 0,
+  "crc": 0,
+  "method": 0
+ },
+ {
+  "path": "amos22/readme.md",
+  "offset": 3583,
+  "compressed": 1376,
+  "size": 2755,
+  "crc": 3437050936,
+  "method": 8
+ },
+ {
+  "path": "__MACOSX/amos22/._readme.md",
+  "offset": 5053,
+  "compressed": 283,
+  "size": 433,
+  "crc": 1685396428,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesVa/",
+  "offset": 5441,
+  "compressed": 0,
+  "size": 0,
+  "crc": 0,
+  "method": 0
+ },
+ {
+  "path": "__MACOSX/amos22/._imagesVa",
+  "offset": 5519,
+  "compressed": 92,
+  "size": 220,
+  "crc": 2692310757,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsVa/",
+  "offset": 5715,
+  "compressed": 0,
+  "size": 0,
+  "crc": 0,
+  "method": 0
+ },
+ {
+  "path": "amos22/dataset.json",
+  "offset": 5793,
+  "compressed": 3542,
+  "size": 40371,
+  "crc": 1900979508,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0001.nii.gz",
+  "offset": 9432,
+  "compressed": 86925,
+  "size": 189140,
+  "crc": 2329662876,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0584.nii.gz",
+  "offset": 96467,
+  "compressed": 39203,
+  "size": 48865,
+  "crc": 2204014965,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0162.nii.gz",
+  "offset": 135780,
+  "compressed": 58342,
+  "size": 98149,
+  "crc": 638565100,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0588.nii.gz",
+  "offset": 194232,
+  "compressed": 202933,
+  "size": 294882,
+  "crc": 486042914,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0113.nii.gz",
+  "offset": 397275,
+  "compressed": 75199,
+  "size": 178506,
+  "crc": 1773941313,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0170.nii.gz",
+  "offset": 472584,
+  "compressed": 48828,
+  "size": 111354,
+  "crc": 1399456418,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0596.nii.gz",
+  "offset": 521522,
+  "compressed": 143945,
+  "size": 232549,
+  "crc": 687300702,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0158.nii.gz",
+  "offset": 665577,
+  "compressed": 64636,
+  "size": 111112,
+  "crc": 1803065008,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0058.nii.gz",
+  "offset": 730323,
+  "compressed": 80438,
+  "size": 188183,
+  "crc": 4149875766,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0392.nii.gz",
+  "offset": 810871,
+  "compressed": 78863,
+  "size": 174233,
+  "crc": 1960011278,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0125.nii.gz",
+  "offset": 889844,
+  "compressed": 105575,
+  "size": 224025,
+  "crc": 1942071610,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0025.nii.gz",
+  "offset": 995529,
+  "compressed": 37622,
+  "size": 78834,
+  "crc": 3198053797,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0137.nii.gz",
+  "offset": 1033261,
+  "compressed": 44159,
+  "size": 111981,
+  "crc": 2406134918,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0380.nii.gz",
+  "offset": 1077530,
+  "compressed": 68081,
+  "size": 172954,
+  "crc": 3392203442,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0054.nii.gz",
+  "offset": 1145721,
+  "compressed": 62470,
+  "size": 163714,
+  "crc": 1182706405,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0154.nii.gz",
+  "offset": 1208301,
+  "compressed": 54755,
+  "size": 99053,
+  "crc": 3893304747,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0129.nii.gz",
+  "offset": 1263166,
+  "compressed": 56992,
+  "size": 120210,
+  "crc": 264521329,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0249.nii.gz",
+  "offset": 1320268,
+  "compressed": 169217,
+  "size": 331291,
+  "crc": 1901397833,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0518.nii.gz",
+  "offset": 1489595,
+  "compressed": 89861,
+  "size": 123980,
+  "crc": 2151545062,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0349.nii.gz",
+  "offset": 1579566,
+  "compressed": 77728,
+  "size": 129309,
+  "crc": 3531827735,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0083.nii.gz",
+  "offset": 1657404,
+  "compressed": 66189,
+  "size": 117134,
+  "crc": 3311931579,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0406.nii.gz",
+  "offset": 1723703,
+  "compressed": 70476,
+  "size": 161727,
+  "crc": 2174532938,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0226.nii.gz",
+  "offset": 1794289,
+  "compressed": 178554,
+  "size": 345046,
+  "crc": 1066408866,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0514.nii.gz",
+  "offset": 1972953,
+  "compressed": 75151,
+  "size": 94155,
+  "crc": 1965095673,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0245.nii.gz",
+  "offset": 2048214,
+  "compressed": 83960,
+  "size": 199322,
+  "crc": 4248582458,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0541.nii.gz",
+  "offset": 2132284,
+  "compressed": 33216,
+  "size": 47160,
+  "crc": 577223976,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0273.nii.gz",
+  "offset": 2165610,
+  "compressed": 151211,
+  "size": 284614,
+  "crc": 774521320,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0522.nii.gz",
+  "offset": 2316931,
+  "compressed": 35319,
+  "size": 47202,
+  "crc": 1260698240,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0302.nii.gz",
+  "offset": 2352360,
+  "compressed": 58167,
+  "size": 101984,
+  "crc": 2728690927,
+  "method": 8
+ },
+ {
+  "path": "__MACOSX/amos22/labelsTr/._amos_0302.nii.gz",
+  "offset": 2410637,
+  "compressed": 92,
+  "size": 220,
+  "crc": 1585631560,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0530.nii.gz",
+  "offset": 2410850,
+  "compressed": 42250,
+  "size": 54170,
+  "crc": 1838316405,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0361.nii.gz",
+  "offset": 2453210,
+  "compressed": 81232,
+  "size": 175542,
+  "crc": 981603077,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0408.nii.gz",
+  "offset": 2534552,
+  "compressed": 84924,
+  "size": 200291,
+  "crc": 2139516281,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0508.nii.gz",
+  "offset": 2619586,
+  "compressed": 65002,
+  "size": 77855,
+  "crc": 1200165826,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0259.nii.gz",
+  "offset": 2684698,
+  "compressed": 63851,
+  "size": 103971,
+  "crc": 1284954610,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0193.nii.gz",
+  "offset": 2748659,
+  "compressed": 56826,
+  "size": 116046,
+  "crc": 2231846632,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0224.nii.gz",
+  "offset": 2805595,
+  "compressed": 137452,
+  "size": 251095,
+  "crc": 1541202595,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0404.nii.gz",
+  "offset": 2943157,
+  "compressed": 70574,
+  "size": 164991,
+  "crc": 4200624305,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0081.nii.gz",
+  "offset": 3013841,
+  "compressed": 77826,
+  "size": 183784,
+  "crc": 3409026139,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0181.nii.gz",
+  "offset": 3091777,
+  "compressed": 46938,
+  "size": 107376,
+  "crc": 1223604970,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0336.nii.gz",
+  "offset": 3138825,
+  "compressed": 144399,
+  "size": 312809,
+  "crc": 1354527807,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0532.nii.gz",
+  "offset": 3283334,
+  "compressed": 44626,
+  "size": 56827,
+  "crc": 2062065690,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0263.nii.gz",
+  "offset": 3328070,
+  "compressed": 90433,
+  "size": 156019,
+  "crc": 622481175,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0551.nii.gz",
+  "offset": 3418613,
+  "compressed": 94824,
+  "size": 131241,
+  "crc": 4092582111,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0371.nii.gz",
+  "offset": 3513547,
+  "compressed": 88242,
+  "size": 188925,
+  "crc": 3722061660,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0212.nii.gz",
+  "offset": 3601899,
+  "compressed": 199258,
+  "size": 315388,
+  "crc": 4177857026,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0172.nii.gz",
+  "offset": 3801267,
+  "compressed": 83986,
+  "size": 192101,
+  "crc": 3161836175,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0594.nii.gz",
+  "offset": 3885363,
+  "compressed": 188645,
+  "size": 281571,
+  "crc": 3434474400,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0072.nii.gz",
+  "offset": 4074118,
+  "compressed": 63656,
+  "size": 166213,
+  "crc": 3729198807,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0111.nii.gz",
+  "offset": 4137884,
+  "compressed": 55798,
+  "size": 109939,
+  "crc": 3722668801,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0011.nii.gz",
+  "offset": 4193792,
+  "compressed": 50652,
+  "size": 97453,
+  "crc": 3238075063,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0060.nii.gz",
+  "offset": 4244554,
+  "compressed": 88806,
+  "size": 219441,
+  "crc": 2523337997,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0586.nii.gz",
+  "offset": 4333470,
+  "compressed": 106045,
+  "size": 133501,
+  "crc": 793463837,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0160.nii.gz",
+  "offset": 4439625,
+  "compressed": 37783,
+  "size": 80521,
+  "crc": 3210585464,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0103.nii.gz",
+  "offset": 4477518,
+  "compressed": 75949,
+  "size": 166026,
+  "crc": 3312379966,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0156.nii.gz",
+  "offset": 4553577,
+  "compressed": 35422,
+  "size": 69312,
+  "crc": 3510559665,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0048.nii.gz",
+  "offset": 4589109,
+  "compressed": 81153,
+  "size": 204631,
+  "crc": 2441346459,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0035.nii.gz",
+  "offset": 4670372,
+  "compressed": 43461,
+  "size": 90293,
+  "crc": 3690399041,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0282.nii.gz",
+  "offset": 4713943,
+  "compressed": 158658,
+  "size": 304493,
+  "crc": 3630736239,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0135.nii.gz",
+  "offset": 4872711,
+  "compressed": 54609,
+  "size": 120709,
+  "crc": 588215658,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0044.nii.gz",
+  "offset": 4927430,
+  "compressed": 82834,
+  "size": 204218,
+  "crc": 551614546,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0390.nii.gz",
+  "offset": 5010374,
+  "compressed": 66254,
+  "size": 176746,
+  "crc": 2098071338,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0127.nii.gz",
+  "offset": 5076738,
+  "compressed": 44707,
+  "size": 83190,
+  "crc": 3936872165,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0027.nii.gz",
+  "offset": 5121555,
+  "compressed": 45827,
+  "size": 108997,
+  "crc": 2303078936,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0367.nii.gz",
+  "offset": 5167492,
+  "compressed": 60587,
+  "size": 161953,
+  "crc": 934733893,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0555.nii.gz",
+  "offset": 5228189,
+  "compressed": 39917,
+  "size": 49924,
+  "crc": 1733254321,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0279.nii.gz",
+  "offset": 5268216,
+  "compressed": 203508,
+  "size": 409679,
+  "crc": 3330654458,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0379.nii.gz",
+  "offset": 5471834,
+  "compressed": 90282,
+  "size": 202028,
+  "crc": 1503751357,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0400.nii.gz",
+  "offset": 5562226,
+  "compressed": 65010,
+  "size": 153322,
+  "crc": 1341464358,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0351.nii.gz",
+  "offset": 5627346,
+  "compressed": 238417,
+  "size": 432162,
+  "crc": 2178263180,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0185.nii.gz",
+  "offset": 5865873,
+  "compressed": 46831,
+  "size": 106324,
+  "crc": 3233085648,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0332.nii.gz",
+  "offset": 5912814,
+  "compressed": 159971,
+  "size": 285839,
+  "crc": 2563820377,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0089.nii.gz",
+  "offset": 6072895,
+  "compressed": 50073,
+  "size": 109528,
+  "crc": 3535819242,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0320.nii.gz",
+  "offset": 6123078,
+  "compressed": 213252,
+  "size": 399992,
+  "crc": 2715038932,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0197.nii.gz",
+  "offset": 6336440,
+  "compressed": 84656,
+  "size": 155353,
+  "crc": 3087206488,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0571.nii.gz",
+  "offset": 6421206,
+  "compressed": 41579,
+  "size": 53873,
+  "crc": 2226186590,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0097.nii.gz",
+  "offset": 6462895,
+  "compressed": 36630,
+  "size": 99278,
+  "crc": 450918008,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0294.nii.gz",
+  "offset": 6499635,
+  "compressed": 192834,
+  "size": 328424,
+  "crc": 3450217667,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0023.nii.gz",
+  "offset": 6692579,
+  "compressed": 42493,
+  "size": 86060,
+  "crc": 999750795,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0398.nii.gz",
+  "offset": 6735182,
+  "compressed": 68480,
+  "size": 160915,
+  "crc": 3525710081,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0052.nii.gz",
+  "offset": 6803772,
+  "compressed": 64365,
+  "size": 179450,
+  "crc": 1514999511,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0152.nii.gz",
+  "offset": 6868247,
+  "compressed": 48646,
+  "size": 88392,
+  "crc": 534477282,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0131.nii.gz",
+  "offset": 6917003,
+  "compressed": 80780,
+  "size": 205858,
+  "crc": 1037060585,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0019.nii.gz",
+  "offset": 6997893,
+  "compressed": 53230,
+  "size": 105561,
+  "crc": 654100966,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0119.nii.gz",
+  "offset": 7051233,
+  "compressed": 59760,
+  "size": 132742,
+  "crc": 3144510475,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0064.nii.gz",
+  "offset": 7111103,
+  "compressed": 50132,
+  "size": 95794,
+  "crc": 3267406957,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0582.nii.gz",
+  "offset": 7161345,
+  "compressed": 51313,
+  "size": 62105,
+  "crc": 3937679184,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0007.nii.gz",
+  "offset": 7212768,
+  "compressed": 86685,
+  "size": 210104,
+  "crc": 783401350,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0590.nii.gz",
+  "offset": 7299563,
+  "compressed": 237626,
+  "size": 333481,
+  "crc": 2427574178,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0076.nii.gz",
+  "offset": 7537299,
+  "compressed": 68142,
+  "size": 161308,
+  "crc": 171251346,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0115.nii.gz",
+  "offset": 7605551,
+  "compressed": 88234,
+  "size": 187257,
+  "crc": 1049687460,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0015.nii.gz",
+  "offset": 7693895,
+  "compressed": 71845,
+  "size": 188688,
+  "crc": 2115549544,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0033.nii.gz",
+  "offset": 7765850,
+  "compressed": 45820,
+  "size": 100514,
+  "crc": 3740214547,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0133.nii.gz",
+  "offset": 7811780,
+  "compressed": 67514,
+  "size": 143914,
+  "crc": 1503805315,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0384.nii.gz",
+  "offset": 7879404,
+  "compressed": 97447,
+  "size": 203219,
+  "crc": 114719651,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0050.nii.gz",
+  "offset": 7976961,
+  "compressed": 91448,
+  "size": 200860,
+  "crc": 3712410625,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0396.nii.gz",
+  "offset": 8068519,
+  "compressed": 73432,
+  "size": 170604,
+  "crc": 3874683834,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0121.nii.gz",
+  "offset": 8142061,
+  "compressed": 43449,
+  "size": 103915,
+  "crc": 1143176863,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0296.nii.gz",
+  "offset": 8185620,
+  "compressed": 82846,
+  "size": 180094,
+  "crc": 2459481238,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0021.nii.gz",
+  "offset": 8268576,
+  "compressed": 58106,
+  "size": 122205,
+  "crc": 959052414,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0388.nii.gz",
+  "offset": 8326792,
+  "compressed": 84875,
+  "size": 177773,
+  "crc": 1078403242,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0288.nii.gz",
+  "offset": 8411777,
+  "compressed": 68588,
+  "size": 136087,
+  "crc": 283948864,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0142.nii.gz",
+  "offset": 8480475,
+  "compressed": 63586,
+  "size": 168352,
+  "crc": 3825956437,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0042.nii.gz",
+  "offset": 8544171,
+  "compressed": 54276,
+  "size": 99980,
+  "crc": 3665042552,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0017.nii.gz",
+  "offset": 8598557,
+  "compressed": 45550,
+  "size": 92192,
+  "crc": 1134750523,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0109.nii.gz",
+  "offset": 8644217,
+  "compressed": 60841,
+  "size": 161412,
+  "crc": 3204114307,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0009.nii.gz",
+  "offset": 8705168,
+  "compressed": 50603,
+  "size": 96984,
+  "crc": 4004103350,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0592.nii.gz",
+  "offset": 8755881,
+  "compressed": 218900,
+  "size": 313714,
+  "crc": 1482842663,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0005.nii.gz",
+  "offset": 8974891,
+  "compressed": 82214,
+  "size": 174985,
+  "crc": 308519893,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0105.nii.gz",
+  "offset": 9057215,
+  "compressed": 84159,
+  "size": 190277,
+  "crc": 1062326054,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0078.nii.gz",
+  "offset": 9141484,
+  "compressed": 53567,
+  "size": 102368,
+  "crc": 113850109,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0066.nii.gz",
+  "offset": 9195161,
+  "compressed": 50691,
+  "size": 96180,
+  "crc": 4263445831,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0580.nii.gz",
+  "offset": 9245962,
+  "compressed": 47777,
+  "size": 58806,
+  "crc": 2168209690,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0166.nii.gz",
+  "offset": 9293849,
+  "compressed": 48602,
+  "size": 89788,
+  "crc": 1679965231,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0557.nii.gz",
+  "offset": 9342561,
+  "compressed": 165770,
+  "size": 248921,
+  "crc": 2050671220,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0214.nii.gz",
+  "offset": 9508441,
+  "compressed": 155752,
+  "size": 336306,
+  "crc": 2484984001,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0538.nii.gz",
+  "offset": 9664303,
+  "compressed": 35533,
+  "size": 45720,
+  "crc": 299732504,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0195.nii.gz",
+  "offset": 9699946,
+  "compressed": 48268,
+  "size": 115899,
+  "crc": 764700672,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0341.nii.gz",
+  "offset": 9748324,
+  "compressed": 76192,
+  "size": 138231,
+  "crc": 2328924462,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0410.nii.gz",
+  "offset": 9824626,
+  "compressed": 110704,
+  "size": 233469,
+  "crc": 3242116548,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0510.nii.gz",
+  "offset": 9935440,
+  "compressed": 79678,
+  "size": 98204,
+  "crc": 3651290335,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0230.nii.gz",
+  "offset": 10015228,
+  "compressed": 144681,
+  "size": 259992,
+  "crc": 307711023,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0330.nii.gz",
+  "offset": 10160019,
+  "compressed": 70533,
+  "size": 117371,
+  "crc": 3705266009,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0099.nii.gz",
+  "offset": 10230662,
+  "compressed": 78339,
+  "size": 191982,
+  "crc": 2032492341,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0199.nii.gz",
+  "offset": 10309111,
+  "compressed": 75527,
+  "size": 182041,
+  "crc": 3566660299,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0402.nii.gz",
+  "offset": 10384748,
+  "compressed": 84242,
+  "size": 187530,
+  "crc": 4021451242,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0353.nii.gz",
+  "offset": 10469100,
+  "compressed": 188997,
+  "size": 310348,
+  "crc": 3781015514,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0272.nii.gz",
+  "offset": 10658207,
+  "compressed": 186253,
+  "size": 295842,
+  "crc": 4217665557,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0540.nii.gz",
+  "offset": 10844570,
+  "compressed": 36911,
+  "size": 45537,
+  "crc": 806812196,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0507.nii.gz",
+  "offset": 10881591,
+  "compressed": 51002,
+  "size": 65295,
+  "crc": 3206859947,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0235.nii.gz",
+  "offset": 10932703,
+  "compressed": 156818,
+  "size": 265287,
+  "crc": 877296351,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0348.nii.gz",
+  "offset": 11089631,
+  "compressed": 174293,
+  "size": 347816,
+  "crc": 3490917485,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0248.nii.gz",
+  "offset": 11264034,
+  "compressed": 161303,
+  "size": 295572,
+  "crc": 763473273,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0239.nii.gz",
+  "offset": 11425447,
+  "compressed": 133386,
+  "size": 291329,
+  "crc": 2722999382,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0190.nii.gz",
+  "offset": 11558943,
+  "compressed": 49131,
+  "size": 116885,
+  "crc": 1989307292,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0047.nii.gz",
+  "offset": 11608184,
+  "compressed": 84921,
+  "size": 196951,
+  "crc": 2629426792,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0147.nii.gz",
+  "offset": 11693215,
+  "compressed": 54875,
+  "size": 103532,
+  "crc": 1507607241,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0024.nii.gz",
+  "offset": 11748200,
+  "compressed": 52638,
+  "size": 96484,
+  "crc": 3493111713,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0124.nii.gz",
+  "offset": 11800948,
+  "compressed": 56538,
+  "size": 127392,
+  "crc": 961907508,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0059.nii.gz",
+  "offset": 11857596,
+  "compressed": 43286,
+  "size": 82574,
+  "crc": 785547347,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0159.nii.gz",
+  "offset": 11900992,
+  "compressed": 76880,
+  "size": 146341,
+  "crc": 2356885442,
+  "method": 8
+ },
+ {
+  "path": "__MACOSX/amos22/labelsTr/._amos_0159.nii.gz",
+  "offset": 11977982,
+  "compressed": 92,
+  "size": 220,
+  "crc": 1585631560,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0381.nii.gz",
+  "offset": 11978195,
+  "compressed": 65402,
+  "size": 158613,
+  "crc": 1611105422,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0036.nii.gz",
+  "offset": 12043707,
+  "compressed": 52168,
+  "size": 114789,
+  "crc": 2364166992,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0281.nii.gz",
+  "offset": 12095985,
+  "compressed": 153813,
+  "size": 263638,
+  "crc": 2458407185,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0585.nii.gz",
+  "offset": 12249908,
+  "compressed": 44633,
+  "size": 56831,
+  "crc": 3704297584,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0597.nii.gz",
+  "offset": 12294651,
+  "compressed": 53487,
+  "size": 64942,
+  "crc": 1926049983,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0071.nii.gz",
+  "offset": 12348248,
+  "compressed": 51360,
+  "size": 120236,
+  "crc": 2427555996,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0171.nii.gz",
+  "offset": 12399718,
+  "compressed": 61023,
+  "size": 170074,
+  "crc": 184448085,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0589.nii.gz",
+  "offset": 12460851,
+  "compressed": 46213,
+  "size": 57226,
+  "crc": 3092443492,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0134.nii.gz",
+  "offset": 12507174,
+  "compressed": 48206,
+  "size": 103267,
+  "crc": 1940578272,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0383.nii.gz",
+  "offset": 12555490,
+  "compressed": 69796,
+  "size": 177606,
+  "crc": 3470383627,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0149.nii.gz",
+  "offset": 12625396,
+  "compressed": 59528,
+  "size": 107914,
+  "crc": 243722245,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0049.nii.gz",
+  "offset": 12685034,
+  "compressed": 112435,
+  "size": 222588,
+  "crc": 3814436068,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0057.nii.gz",
+  "offset": 12797579,
+  "compressed": 55790,
+  "size": 153368,
+  "crc": 1491036924,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0391.nii.gz",
+  "offset": 12853479,
+  "compressed": 46959,
+  "size": 89989,
+  "crc": 2488930722,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0126.nii.gz",
+  "offset": 12900548,
+  "compressed": 61232,
+  "size": 122636,
+  "crc": 3613921194,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0038.nii.gz",
+  "offset": 12961890,
+  "compressed": 47554,
+  "size": 112490,
+  "crc": 2869047283,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0138.nii.gz",
+  "offset": 13009554,
+  "compressed": 52761,
+  "size": 94465,
+  "crc": 2984309274,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0045.nii.gz",
+  "offset": 13062425,
+  "compressed": 70538,
+  "size": 173625,
+  "crc": 3403054725,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0010.nii.gz",
+  "offset": 13133073,
+  "compressed": 47101,
+  "size": 114764,
+  "crc": 2815153465,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0110.nii.gz",
+  "offset": 13180284,
+  "compressed": 62572,
+  "size": 123533,
+  "crc": 1145132157,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0595.nii.gz",
+  "offset": 13242966,
+  "compressed": 34979,
+  "size": 47095,
+  "crc": 643551401,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0173.nii.gz",
+  "offset": 13278055,
+  "compressed": 135218,
+  "size": 255724,
+  "crc": 457343317,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0102.nii.gz",
+  "offset": 13413383,
+  "compressed": 89052,
+  "size": 202331,
+  "crc": 2230979511,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0599.nii.gz",
+  "offset": 13502545,
+  "compressed": 49341,
+  "size": 61187,
+  "crc": 774925091,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0161.nii.gz",
+  "offset": 13551996,
+  "compressed": 48758,
+  "size": 107060,
+  "crc": 132240670,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0587.nii.gz",
+  "offset": 13600864,
+  "compressed": 46801,
+  "size": 59112,
+  "crc": 3819199734,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0301.nii.gz",
+  "offset": 13647775,
+  "compressed": 121914,
+  "size": 224720,
+  "crc": 777587198,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0362.nii.gz",
+  "offset": 13769799,
+  "compressed": 85207,
+  "size": 204502,
+  "crc": 389071989,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0370.nii.gz",
+  "offset": 13855116,
+  "compressed": 79210,
+  "size": 195675,
+  "crc": 3409387581,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0225.nii.gz",
+  "offset": 13934436,
+  "compressed": 149633,
+  "size": 265391,
+  "crc": 2840522131,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0092.nii.gz",
+  "offset": 14084179,
+  "compressed": 53130,
+  "size": 120231,
+  "crc": 1408251385,
+  "method": 8
+ },
+ {
+  "path": "__MACOSX/amos22/labelsTr/._amos_0092.nii.gz",
+  "offset": 14137419,
+  "compressed": 92,
+  "size": 220,
+  "crc": 1585631560,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0192.nii.gz",
+  "offset": 14137632,
+  "compressed": 39617,
+  "size": 102324,
+  "crc": 297192066,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0358.nii.gz",
+  "offset": 14177359,
+  "compressed": 238268,
+  "size": 427475,
+  "crc": 975125755,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0517.nii.gz",
+  "offset": 14415737,
+  "compressed": 83168,
+  "size": 117711,
+  "crc": 2271077577,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0180.nii.gz",
+  "offset": 14499015,
+  "compressed": 75633,
+  "size": 170303,
+  "crc": 2064244893,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0337.nii.gz",
+  "offset": 14574758,
+  "compressed": 141080,
+  "size": 262802,
+  "crc": 2282638852,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0237.nii.gz",
+  "offset": 14715948,
+  "compressed": 187975,
+  "size": 347513,
+  "crc": 2270546836,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0578.nii.gz",
+  "offset": 14904033,
+  "compressed": 168702,
+  "size": 266335,
+  "crc": 1005829683,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0405.nii.gz",
+  "offset": 15072845,
+  "compressed": 84996,
+  "size": 186303,
+  "crc": 479301122,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0254.nii.gz",
+  "offset": 15157951,
+  "compressed": 67122,
+  "size": 131452,
+  "crc": 2561299871,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0006.nii.gz",
+  "offset": 15225183,
+  "compressed": 66501,
+  "size": 117758,
+  "crc": 716073827,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0583.nii.gz",
+  "offset": 15291794,
+  "compressed": 49649,
+  "size": 60619,
+  "crc": 1498418144,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0118.nii.gz",
+  "offset": 15341553,
+  "compressed": 45374,
+  "size": 87394,
+  "crc": 1037617300,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0069.nii.gz",
+  "offset": 15387037,
+  "compressed": 57604,
+  "size": 107391,
+  "crc": 151115663,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0014.nii.gz",
+  "offset": 15444751,
+  "compressed": 42001,
+  "size": 88757,
+  "crc": 489297083,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0591.nii.gz",
+  "offset": 15486862,
+  "compressed": 42674,
+  "size": 54694,
+  "crc": 1535636081,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0077.nii.gz",
+  "offset": 15529646,
+  "compressed": 76192,
+  "size": 191407,
+  "crc": 3518798550,
+  "method": 8
+ },
+ {
+  "path": "__MACOSX/amos22/labelsTr/._amos_0077.nii.gz",
+  "offset": 15605948,
+  "compressed": 92,
+  "size": 220,
+  "crc": 1585631560,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0177.nii.gz",
+  "offset": 15606161,
+  "compressed": 58167,
+  "size": 126524,
+  "crc": 316854842,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0395.nii.gz",
+  "offset": 15664438,
+  "compressed": 94850,
+  "size": 188862,
+  "crc": 1256936881,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0141.nii.gz",
+  "offset": 15759398,
+  "compressed": 43855,
+  "size": 88445,
+  "crc": 1156503898,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0387.nii.gz",
+  "offset": 15803363,
+  "compressed": 79722,
+  "size": 198404,
+  "crc": 2526867620,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0030.nii.gz",
+  "offset": 15883195,
+  "compressed": 48706,
+  "size": 111873,
+  "crc": 484453546,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0153.nii.gz",
+  "offset": 15932011,
+  "compressed": 56629,
+  "size": 103594,
+  "crc": 3325533765,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0299.nii.gz",
+  "offset": 15988750,
+  "compressed": 80832,
+  "size": 167029,
+  "crc": 2402139218,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0184.nii.gz",
+  "offset": 16069692,
+  "compressed": 44036,
+  "size": 92434,
+  "crc": 2263991232,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0084.nii.gz",
+  "offset": 16113838,
+  "compressed": 52377,
+  "size": 95841,
+  "crc": 4033829733,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0401.nii.gz",
+  "offset": 16166325,
+  "compressed": 76931,
+  "size": 178054,
+  "crc": 2588472158,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0350.nii.gz",
+  "offset": 16243366,
+  "compressed": 165363,
+  "size": 298941,
+  "crc": 3409315500,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0570.nii.gz",
+  "offset": 16408839,
+  "compressed": 35239,
+  "size": 47561,
+  "crc": 3389709945,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0321.nii.gz",
+  "offset": 16444188,
+  "compressed": 121179,
+  "size": 226352,
+  "crc": 3765164684,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0196.nii.gz",
+  "offset": 16565477,
+  "compressed": 49781,
+  "size": 94428,
+  "crc": 2354546271,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0242.nii.gz",
+  "offset": 16615368,
+  "compressed": 187590,
+  "size": 323374,
+  "crc": 2127346540,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0088.nii.gz",
+  "offset": 16803068,
+  "compressed": 35580,
+  "size": 69452,
+  "crc": 1135785717,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0188.nii.gz",
+  "offset": 16838758,
+  "compressed": 53914,
+  "size": 116448,
+  "crc": 4210282280,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0217.nii.gz",
+  "offset": 16892782,
+  "compressed": 165165,
+  "size": 333914,
+  "crc": 201929489,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0317.nii.gz",
+  "offset": 17058057,
+  "compressed": 193597,
+  "size": 312159,
+  "crc": 50452538,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0274.nii.gz",
+  "offset": 17251764,
+  "compressed": 163434,
+  "size": 325903,
+  "crc": 540748188,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0374.nii.gz",
+  "offset": 17415308,
+  "compressed": 69093,
+  "size": 163929,
+  "crc": 2062373932,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0558.nii.gz",
+  "offset": 17484511,
+  "compressed": 205325,
+  "size": 300683,
+  "crc": 3685825372,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0378.nii.gz",
+  "offset": 17689946,
+  "compressed": 78379,
+  "size": 186360,
+  "crc": 2608619684,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0554.nii.gz",
+  "offset": 17768435,
+  "compressed": 232368,
+  "size": 325701,
+  "crc": 1176767307,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0366.nii.gz",
+  "offset": 18000913,
+  "compressed": 70441,
+  "size": 167240,
+  "crc": 3439834506,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0094.nii.gz",
+  "offset": 18071464,
+  "compressed": 45835,
+  "size": 91643,
+  "crc": 1210010864,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0403.nii.gz",
+  "offset": 18117409,
+  "compressed": 88289,
+  "size": 184873,
+  "crc": 954759656,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0198.nii.gz",
+  "offset": 18205808,
+  "compressed": 50769,
+  "size": 92019,
+  "crc": 3005992742,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0098.nii.gz",
+  "offset": 18256687,
+  "compressed": 46308,
+  "size": 96012,
+  "crc": 2370596682,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0186.nii.gz",
+  "offset": 18303105,
+  "compressed": 78438,
+  "size": 176007,
+  "crc": 604998298,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0086.nii.gz",
+  "offset": 18381653,
+  "compressed": 45535,
+  "size": 86095,
+  "crc": 1819441723,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0231.nii.gz",
+  "offset": 18427298,
+  "compressed": 60472,
+  "size": 108511,
+  "crc": 1719641087,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0264.nii.gz",
+  "offset": 18487880,
+  "compressed": 155158,
+  "size": 283054,
+  "crc": 2226553466,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0548.nii.gz",
+  "offset": 18643148,
+  "compressed": 33701,
+  "size": 45606,
+  "crc": 1650352799,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0307.nii.gz",
+  "offset": 18676959,
+  "compressed": 174452,
+  "size": 310170,
+  "crc": 2834066558,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0276.nii.gz",
+  "offset": 18851521,
+  "compressed": 161869,
+  "size": 266871,
+  "crc": 1548125296,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0376.nii.gz",
+  "offset": 19013500,
+  "compressed": 60561,
+  "size": 151644,
+  "crc": 1406560376,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0268.nii.gz",
+  "offset": 19074171,
+  "compressed": 213841,
+  "size": 333990,
+  "crc": 1628942821,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0215.nii.gz",
+  "offset": 19288122,
+  "compressed": 148524,
+  "size": 272881,
+  "crc": 1714194206,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0593.nii.gz",
+  "offset": 19436756,
+  "compressed": 88479,
+  "size": 124010,
+  "crc": 230147224,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0075.nii.gz",
+  "offset": 19525345,
+  "compressed": 37581,
+  "size": 80000,
+  "crc": 1675595035,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0175.nii.gz",
+  "offset": 19563036,
+  "compressed": 52254,
+  "size": 116811,
+  "crc": 1241640911,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0016.nii.gz",
+  "offset": 19615400,
+  "compressed": 51868,
+  "size": 97823,
+  "crc": 1577577354,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0116.nii.gz",
+  "offset": 19667378,
+  "compressed": 47096,
+  "size": 110468,
+  "crc": 2938008360,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0067.nii.gz",
+  "offset": 19714584,
+  "compressed": 42659,
+  "size": 104341,
+  "crc": 6074168,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0179.nii.gz",
+  "offset": 19757353,
+  "compressed": 56783,
+  "size": 125610,
+  "crc": 1186838705,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0079.nii.gz",
+  "offset": 19814246,
+  "compressed": 89013,
+  "size": 180218,
+  "crc": 2447325821,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0104.nii.gz",
+  "offset": 19903369,
+  "compressed": 69678,
+  "size": 114973,
+  "crc": 4197443491,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0004.nii.gz",
+  "offset": 19973157,
+  "compressed": 33893,
+  "size": 72645,
+  "crc": 1562449631,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0600.nii.gz",
+  "offset": 20007160,
+  "compressed": 35592,
+  "size": 47169,
+  "crc": 3890841686,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0043.nii.gz",
+  "offset": 20042862,
+  "compressed": 46045,
+  "size": 88940,
+  "crc": 771220989,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0143.nii.gz",
+  "offset": 20089017,
+  "compressed": 82506,
+  "size": 163308,
+  "crc": 2698781974,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsTr/amos_0297.nii.gz",
+  "offset": 20171633,
+  "compressed": 175504,
+  "size": 362614,
+  "crc": 3585030792,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0001.nii.gz",
+  "offset": 20347247,
+  "compressed": 45605942,
+  "size": 45595967,
+  "crc": 1187568860,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0584.nii.gz",
+  "offset": 65953299,
+  "compressed": 3920902,
+  "size": 3919743,
+  "crc": 3897120025,
+  "method": 8
+ },
+ {
+  "path": "__MACOSX/amos22/imagesTr/._amos_0584.nii.gz",
+  "offset": 69874311,
+  "compressed": 93,
+  "size": 220,
+  "crc": 4278578820,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0162.nii.gz",
+  "offset": 69874525,
+  "compressed": 18219283,
+  "size": 18216391,
+  "crc": 1643062134,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0588.nii.gz",
+  "offset": 88093918,
+  "compressed": 45962608,
+  "size": 45953824,
+  "crc": 1811088999,
+  "method": 8
+ },
+ {
+  "path": "__MACOSX/amos22/imagesTr/._amos_0588.nii.gz",
+  "offset": 134056636,
+  "compressed": 93,
+  "size": 220,
+  "crc": 4278578820,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0113.nii.gz",
+  "offset": 134056850,
+  "compressed": 42006543,
+  "size": 42005140,
+  "crc": 1062196561,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0170.nii.gz",
+  "offset": 176063503,
+  "compressed": 27998518,
+  "size": 27992830,
+  "crc": 3536498619,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0596.nii.gz",
+  "offset": 204062131,
+  "compressed": 36432122,
+  "size": 36439884,
+  "crc": 1823306250,
+  "method": 8
+ },
+ {
+  "path": "__MACOSX/amos22/imagesTr/._amos_0596.nii.gz",
+  "offset": 240494363,
+  "compressed": 93,
+  "size": 220,
+  "crc": 4278578820,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0158.nii.gz",
+  "offset": 240494577,
+  "compressed": 19784643,
+  "size": 19782563,
+  "crc": 3268502811,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0058.nii.gz",
+  "offset": 260279330,
+  "compressed": 44194379,
+  "size": 44187026,
+  "crc": 2546460724,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0392.nii.gz",
+  "offset": 304473819,
+  "compressed": 43111156,
+  "size": 43102338,
+  "crc": 4107225163,
+  "method": 8
+ },
+ {
+  "path": "__MACOSX/amos22/imagesTr/._amos_0392.nii.gz",
+  "offset": 347585085,
+  "compressed": 93,
+  "size": 220,
+  "crc": 3308019511,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0125.nii.gz",
+  "offset": 347585299,
+  "compressed": 52663671,
+  "size": 52651528,
+  "crc": 3018861545,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0025.nii.gz",
+  "offset": 400249080,
+  "compressed": 17314776,
+  "size": 17311635,
+  "crc": 2955647495,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0137.nii.gz",
+  "offset": 417563966,
+  "compressed": 27047298,
+  "size": 27058903,
+  "crc": 1500102075,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0380.nii.gz",
+  "offset": 444611374,
+  "compressed": 47702066,
+  "size": 47694091,
+  "crc": 2099286978,
+  "method": 8
+ },
+ {
+  "path": "__MACOSX/amos22/imagesTr/._amos_0380.nii.gz",
+  "offset": 492313550,
+  "compressed": 93,
+  "size": 220,
+  "crc": 3308019511,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0054.nii.gz",
+  "offset": 492313764,
+  "compressed": 43850994,
+  "size": 43843394,
+  "crc": 3922092041,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0154.nii.gz",
+  "offset": 536164868,
+  "compressed": 19389088,
+  "size": 19388204,
+  "crc": 4154408734,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0129.nii.gz",
+  "offset": 555554066,
+  "compressed": 29305101,
+  "size": 29298120,
+  "crc": 960149168,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0249.nii.gz",
+  "offset": 584859277,
+  "compressed": 86642182,
+  "size": 86620544,
+  "crc": 704017840,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0518.nii.gz",
+  "offset": 671501569,
+  "compressed": 16883949,
+  "size": 16878804,
+  "crc": 3956384464,
+  "method": 8
+ },
+ {
+  "path": "__MACOSX/amos22/imagesTr/._amos_0518.nii.gz",
+  "offset": 688385628,
+  "compressed": 93,
+  "size": 220,
+  "crc": 4278578820,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0349.nii.gz",
+  "offset": 688385842,
+  "compressed": 27468004,
+  "size": 27462489,
+  "crc": 919119002,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0083.nii.gz",
+  "offset": 715853956,
+  "compressed": 22874017,
+  "size": 22869083,
+  "crc": 2226277815,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0406.nii.gz",
+  "offset": 738728083,
+  "compressed": 41101198,
+  "size": 41092106,
+  "crc": 1603776096,
+  "method": 8
+ },
+ {
+  "path": "__MACOSX/amos22/imagesTr/._amos_0406.nii.gz",
+  "offset": 779829391,
+  "compressed": 93,
+  "size": 220,
+  "crc": 3308019511,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0226.nii.gz",
+  "offset": 779829605,
+  "compressed": 89331396,
+  "size": 89312096,
+  "crc": 1825261757,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0514.nii.gz",
+  "offset": 869161111,
+  "compressed": 10198791,
+  "size": 10195883,
+  "crc": 1564207095,
+  "method": 8
+ },
+ {
+  "path": "__MACOSX/amos22/imagesTr/._amos_0514.nii.gz",
+  "offset": 879360012,
+  "compressed": 93,
+  "size": 220,
+  "crc": 4278578820,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0245.nii.gz",
+  "offset": 879360226,
+  "compressed": 53093946,
+  "size": 53087571,
+  "crc": 2455838708,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0541.nii.gz",
+  "offset": 932454282,
+  "compressed": 4277340,
+  "size": 4282405,
+  "crc": 3156013163,
+  "method": 8
+ },
+ {
+  "path": "__MACOSX/amos22/imagesTr/._amos_0541.nii.gz",
+  "offset": 936731732,
+  "compressed": 93,
+  "size": 220,
+  "crc": 4278578820,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0273.nii.gz",
+  "offset": 936731946,
+  "compressed": 67894769,
+  "size": 67878625,
+  "crc": 386561115,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0522.nii.gz",
+  "offset": 1004626825,
+  "compressed": 4707134,
+  "size": 4706474,
+  "crc": 2897191220,
+  "method": 8
+ },
+ {
+  "path": "__MACOSX/amos22/imagesTr/._amos_0522.nii.gz",
+  "offset": 1009334069,
+  "compressed": 93,
+  "size": 220,
+  "crc": 4278578820,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0302.nii.gz",
+  "offset": 1009334283,
+  "compressed": 23364378,
+  "size": 23360279,
+  "crc": 1780820369,
+  "method": 8
+ },
+ {
+  "path": "__MACOSX/amos22/imagesTr/._amos_0302.nii.gz",
+  "offset": 1032698771,
+  "compressed": 92,
+  "size": 220,
+  "crc": 1585631560,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0530.nii.gz",
+  "offset": 1032698984,
+  "compressed": 4233959,
+  "size": 4234624,
+  "crc": 1526946197,
+  "method": 8
+ },
+ {
+  "path": "__MACOSX/amos22/imagesTr/._amos_0530.nii.gz",
+  "offset": 1036933053,
+  "compressed": 93,
+  "size": 220,
+  "crc": 4278578820,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0361.nii.gz",
+  "offset": 1036933267,
+  "compressed": 49562271,
+  "size": 49550472,
+  "crc": 2087023480,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0408.nii.gz",
+  "offset": 1086495648,
+  "compressed": 50571698,
+  "size": 50564085,
+  "crc": 1611983837,
+  "method": 8
+ },
+ {
+  "path": "__MACOSX/amos22/imagesTr/._amos_0408.nii.gz",
+  "offset": 1137067456,
+  "compressed": 93,
+  "size": 220,
+  "crc": 3308019511,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0508.nii.gz",
+  "offset": 1137067670,
+  "compressed": 7598145,
+  "size": 7596010,
+  "crc": 214432935,
+  "method": 8
+ },
+ {
+  "path": "__MACOSX/amos22/imagesTr/._amos_0508.nii.gz",
+  "offset": 1144665925,
+  "compressed": 93,
+  "size": 220,
+  "crc": 4278578820,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0259.nii.gz",
+  "offset": 1144666139,
+  "compressed": 16624684,
+  "size": 16622488,
+  "crc": 212414000,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0193.nii.gz",
+  "offset": 1161290933,
+  "compressed": 25037432,
+  "size": 25032948,
+  "crc": 2717192995,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0224.nii.gz",
+  "offset": 1186328475,
+  "compressed": 61440024,
+  "size": 61424596,
+  "crc": 2036457779,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0404.nii.gz",
+  "offset": 1247768609,
+  "compressed": 43170930,
+  "size": 43160842,
+  "crc": 2514836939,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/.DS_Store",
+  "offset": 1290939649,
+  "compressed": 1373,
+  "size": 22532,
+  "crc": 3914996851,
+  "method": 8
+ },
+ {
+  "path": "__MACOSX/amos22/imagesTr/._.DS_Store",
+  "offset": 1290941125,
+  "compressed": 53,
+  "size": 120,
+  "crc": 952141835,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0081.nii.gz",
+  "offset": 1290941292,
+  "compressed": 49129865,
+  "size": 49118772,
+  "crc": 105497433,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0181.nii.gz",
+  "offset": 1340071267,
+  "compressed": 25552600,
+  "size": 25548686,
+  "crc": 3649847884,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0336.nii.gz",
+  "offset": 1365623977,
+  "compressed": 84815821,
+  "size": 84792828,
+  "crc": 136821321,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0532.nii.gz",
+  "offset": 1450439908,
+  "compressed": 4591162,
+  "size": 4591252,
+  "crc": 4051315420,
+  "method": 8
+ },
+ {
+  "path": "__MACOSX/amos22/imagesTr/._amos_0532.nii.gz",
+  "offset": 1455031180,
+  "compressed": 93,
+  "size": 220,
+  "crc": 4278578820,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0263.nii.gz",
+  "offset": 1455031394,
+  "compressed": 34731346,
+  "size": 34723943,
+  "crc": 2705410757,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0551.nii.gz",
+  "offset": 1489762850,
+  "compressed": 13224000,
+  "size": 13224241,
+  "crc": 942411240,
+  "method": 8
+ },
+ {
+  "path": "__MACOSX/amos22/imagesTr/._amos_0551.nii.gz",
+  "offset": 1502986960,
+  "compressed": 93,
+  "size": 220,
+  "crc": 4278578820,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0371.nii.gz",
+  "offset": 1502987174,
+  "compressed": 49657803,
+  "size": 49646704,
+  "crc": 739000517,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0212.nii.gz",
+  "offset": 1552645087,
+  "compressed": 60499534,
+  "size": 60489318,
+  "crc": 514942281,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0172.nii.gz",
+  "offset": 1613144731,
+  "compressed": 48385103,
+  "size": 48373507,
+  "crc": 210351123,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0594.nii.gz",
+  "offset": 1661529944,
+  "compressed": 38136709,
+  "size": 38131043,
+  "crc": 1036373554,
+  "method": 8
+ },
+ {
+  "path": "__MACOSX/amos22/imagesTr/._amos_0594.nii.gz",
+  "offset": 1699666763,
+  "compressed": 93,
+  "size": 220,
+  "crc": 4278578820,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0072.nii.gz",
+  "offset": 1699666977,
+  "compressed": 43865292,
+  "size": 43856465,
+  "crc": 2486419745,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0111.nii.gz",
+  "offset": 1743532379,
+  "compressed": 24020426,
+  "size": 24017471,
+  "crc": 2973449854,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0011.nii.gz",
+  "offset": 1767552915,
+  "compressed": 20163909,
+  "size": 20161385,
+  "crc": 4010200391,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0060.nii.gz",
+  "offset": 1787716934,
+  "compressed": 65202201,
+  "size": 65188537,
+  "crc": 2908289087,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0586.nii.gz",
+  "offset": 1852919245,
+  "compressed": 13361535,
+  "size": 13357878,
+  "crc": 2312021565,
+  "method": 8
+ },
+ {
+  "path": "__MACOSX/amos22/imagesTr/._amos_0586.nii.gz",
+  "offset": 1866280890,
+  "compressed": 93,
+  "size": 220,
+  "crc": 4278578820,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0160.nii.gz",
+  "offset": 1866281104,
+  "compressed": 18087442,
+  "size": 18084510,
+  "crc": 1317786304,
+  "method": 8
+ },
+ {
+  "path": "__MACOSX/amos22/imagesTr/._amos_0160.nii.gz",
+  "offset": 1884368656,
+  "compressed": 134,
+  "size": 276,
+  "crc": 175407555,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0103.nii.gz",
+  "offset": 1884368911,
+  "compressed": 41129625,
+  "size": 41120502,
+  "crc": 2950720916,
+  "method": 8
+ },
+ {
+  "path": "__MACOSX/amos22/imagesTr/._amos_0103.nii.gz",
+  "offset": 1925498646,
+  "compressed": 92,
+  "size": 220,
+  "crc": 1585631560,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0156.nii.gz",
+  "offset": 1925498859,
+  "compressed": 15099474,
+  "size": 15097288,
+  "crc": 403057173,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0048.nii.gz",
+  "offset": 1940598443,
+  "compressed": 55451930,
+  "size": 55453645,
+  "crc": 4143095967,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0035.nii.gz",
+  "offset": 1996050483,
+  "compressed": 20439540,
+  "size": 20435703,
+  "crc": 1825872370,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0282.nii.gz",
+  "offset": 2016490133,
+  "compressed": 73191499,
+  "size": 73173278,
+  "crc": 3554904008,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0135.nii.gz",
+  "offset": 2089681742,
+  "compressed": 29058124,
+  "size": 29055709,
+  "crc": 3888502579,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0044.nii.gz",
+  "offset": 2118739976,
+  "compressed": 57182976,
+  "size": 57170136,
+  "crc": 3943659633,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0390.nii.gz",
+  "offset": 2175923062,
+  "compressed": 46369537,
+  "size": 46363141,
+  "crc": 2904954977,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0127.nii.gz",
+  "offset": 2222292709,
+  "compressed": 16878572,
+  "size": 16875440,
+  "crc": 1616043560,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0027.nii.gz",
+  "offset": 2239171391,
+  "compressed": 27416849,
+  "size": 27414802,
+  "crc": 1798018779,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0367.nii.gz",
+  "offset": 2266588350,
+  "compressed": 40369190,
+  "size": 40368898,
+  "crc": 2218721821,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0555.nii.gz",
+  "offset": 2306957650,
+  "compressed": 3891823,
+  "size": 3890661,
+  "crc": 3320724251,
+  "method": 8
+ },
+ {
+  "path": "__MACOSX/amos22/imagesTr/._amos_0555.nii.gz",
+  "offset": 2310849583,
+  "compressed": 93,
+  "size": 220,
+  "crc": 4278578820,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0279.nii.gz",
+  "offset": 2310849797,
+  "compressed": 83459420,
+  "size": 83445854,
+  "crc": 2171662464,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0379.nii.gz",
+  "offset": 2394309327,
+  "compressed": 53747346,
+  "size": 53737414,
+  "crc": 4264078071,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0400.nii.gz",
+  "offset": 2448056783,
+  "compressed": 40639651,
+  "size": 40631497,
+  "crc": 896517830,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0351.nii.gz",
+  "offset": 2488696544,
+  "compressed": 81510410,
+  "size": 81499139,
+  "crc": 2050712963,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0185.nii.gz",
+  "offset": 2570207064,
+  "compressed": 25037391,
+  "size": 25032892,
+  "crc": 4190416889,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0332.nii.gz",
+  "offset": 2595244565,
+  "compressed": 65305437,
+  "size": 65289104,
+  "crc": 1477870343,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0089.nii.gz",
+  "offset": 2660550112,
+  "compressed": 25677682,
+  "size": 25672797,
+  "crc": 1471628111,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0320.nii.gz",
+  "offset": 2686227904,
+  "compressed": 95925283,
+  "size": 95905919,
+  "crc": 1310237949,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0197.nii.gz",
+  "offset": 2782153297,
+  "compressed": 32281372,
+  "size": 32273615,
+  "crc": 779317192,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0571.nii.gz",
+  "offset": 2814434779,
+  "compressed": 4844564,
+  "size": 4843309,
+  "crc": 2217345720,
+  "method": 8
+ },
+ {
+  "path": "__MACOSX/amos22/imagesTr/._amos_0571.nii.gz",
+  "offset": 2819279453,
+  "compressed": 93,
+  "size": 220,
+  "crc": 4278578820,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0097.nii.gz",
+  "offset": 2819279667,
+  "compressed": 23210709,
+  "size": 23235907,
+  "crc": 3932758086,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0294.nii.gz",
+  "offset": 2842490486,
+  "compressed": 70525911,
+  "size": 70513646,
+  "crc": 910755123,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0023.nii.gz",
+  "offset": 2913016507,
+  "compressed": 18993904,
+  "size": 18991682,
+  "crc": 2296313755,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0398.nii.gz",
+  "offset": 2932010521,
+  "compressed": 42048107,
+  "size": 42044578,
+  "crc": 1976050049,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0052.nii.gz",
+  "offset": 2974058738,
+  "compressed": 50141750,
+  "size": 50134829,
+  "crc": 1596683563,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0152.nii.gz",
+  "offset": 3024200598,
+  "compressed": 17644624,
+  "size": 17641650,
+  "crc": 3695837188,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0131.nii.gz",
+  "offset": 3041845332,
+  "compressed": 53949806,
+  "size": 53950352,
+  "crc": 2186213875,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0019.nii.gz",
+  "offset": 3095795248,
+  "compressed": 22192574,
+  "size": 22189321,
+  "crc": 1198321638,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0119.nii.gz",
+  "offset": 3117987932,
+  "compressed": 31111281,
+  "size": 31106344,
+  "crc": 2542095895,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0064.nii.gz",
+  "offset": 3149099323,
+  "compressed": 19910687,
+  "size": 19908322,
+  "crc": 4119851716,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0582.nii.gz",
+  "offset": 3169010120,
+  "compressed": 6755995,
+  "size": 6754020,
+  "crc": 580179430,
+  "method": 8
+ },
+ {
+  "path": "__MACOSX/amos22/imagesTr/._amos_0582.nii.gz",
+  "offset": 3175766225,
+  "compressed": 93,
+  "size": 220,
+  "crc": 4278578820,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0007.nii.gz",
+  "offset": 3175766439,
+  "compressed": 60181742,
+  "size": 60168890,
+  "crc": 2888920578,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0590.nii.gz",
+  "offset": 3235948291,
+  "compressed": 46815907,
+  "size": 46806290,
+  "crc": 4005939159,
+  "method": 8
+ },
+ {
+  "path": "__MACOSX/amos22/imagesTr/._amos_0590.nii.gz",
+  "offset": 3282764308,
+  "compressed": 91,
+  "size": 220,
+  "crc": 970449428,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0076.nii.gz",
+  "offset": 3282764520,
+  "compressed": 43977599,
+  "size": 43968241,
+  "crc": 2512220293,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0115.nii.gz",
+  "offset": 3326742229,
+  "compressed": 45167859,
+  "size": 45156882,
+  "crc": 1479730611,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0015.nii.gz",
+  "offset": 3371910198,
+  "compressed": 48025714,
+  "size": 48026474,
+  "crc": 3779120974,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0033.nii.gz",
+  "offset": 3419936022,
+  "compressed": 23932626,
+  "size": 23927655,
+  "crc": 3885013455,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0133.nii.gz",
+  "offset": 3443868758,
+  "compressed": 36554756,
+  "size": 36546287,
+  "crc": 3160395847,
+  "method": 8
+ },
+ {
+  "path": "__MACOSX/amos22/imagesTr/._amos_0133.nii.gz",
+  "offset": 3480423624,
+  "compressed": 93,
+  "size": 220,
+  "crc": 3308019511,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0384.nii.gz",
+  "offset": 3480423838,
+  "compressed": 49473940,
+  "size": 49461289,
+  "crc": 4092939735,
+  "method": 8
+ },
+ {
+  "path": "__MACOSX/amos22/imagesTr/._amos_0384.nii.gz",
+  "offset": 3529897888,
+  "compressed": 93,
+  "size": 220,
+  "crc": 3308019511,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0050.nii.gz",
+  "offset": 3529898102,
+  "compressed": 46768111,
+  "size": 46756686,
+  "crc": 1585463758,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0396.nii.gz",
+  "offset": 3576666323,
+  "compressed": 42596859,
+  "size": 42594375,
+  "crc": 417705252,
+  "method": 8
+ },
+ {
+  "path": "__MACOSX/amos22/imagesTr/._amos_0396.nii.gz",
+  "offset": 3619263292,
+  "compressed": 93,
+  "size": 220,
+  "crc": 3308019511,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0121.nii.gz",
+  "offset": 3619263506,
+  "compressed": 26481414,
+  "size": 26476478,
+  "crc": 397112038,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0296.nii.gz",
+  "offset": 3645745030,
+  "compressed": 44513425,
+  "size": 44510623,
+  "crc": 1990148288,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0021.nii.gz",
+  "offset": 3690258565,
+  "compressed": 27213041,
+  "size": 27208232,
+  "crc": 1645194293,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0388.nii.gz",
+  "offset": 3717471716,
+  "compressed": 44931056,
+  "size": 44920675,
+  "crc": 4279762037,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0288.nii.gz",
+  "offset": 3762402882,
+  "compressed": 31905970,
+  "size": 31898640,
+  "crc": 1061726702,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0142.nii.gz",
+  "offset": 3794308962,
+  "compressed": 45665693,
+  "size": 45657567,
+  "crc": 684414907,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0042.nii.gz",
+  "offset": 3839974765,
+  "compressed": 19523787,
+  "size": 19521880,
+  "crc": 856630711,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0017.nii.gz",
+  "offset": 3859498662,
+  "compressed": 21268271,
+  "size": 21262985,
+  "crc": 3171492546,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0109.nii.gz",
+  "offset": 3880767043,
+  "compressed": 39237522,
+  "size": 39231852,
+  "crc": 663655599,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0009.nii.gz",
+  "offset": 3920004675,
+  "compressed": 20389408,
+  "size": 20386737,
+  "crc": 3611043161,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0592.nii.gz",
+  "offset": 3940394193,
+  "compressed": 45944739,
+  "size": 45939102,
+  "crc": 1914434287,
+  "method": 8
+ },
+ {
+  "path": "__MACOSX/amos22/imagesTr/._amos_0592.nii.gz",
+  "offset": 3986339042,
+  "compressed": 93,
+  "size": 220,
+  "crc": 4278578820,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0005.nii.gz",
+  "offset": 3986339256,
+  "compressed": 39347577,
+  "size": 39339247,
+  "crc": 2208741630,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0105.nii.gz",
+  "offset": 4025686943,
+  "compressed": 50541126,
+  "size": 50529561,
+  "crc": 115901497,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0078.nii.gz",
+  "offset": 4076228179,
+  "compressed": 21760788,
+  "size": 21756122,
+  "crc": 2946627264,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0066.nii.gz",
+  "offset": 4097989077,
+  "compressed": 20118460,
+  "size": 20115507,
+  "crc": 4209927082,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0580.nii.gz",
+  "offset": 4118107647,
+  "compressed": 6748186,
+  "size": 6746304,
+  "crc": 2358855451,
+  "method": 8
+ },
+ {
+  "path": "__MACOSX/amos22/imagesTr/._amos_0580.nii.gz",
+  "offset": 4124855943,
+  "compressed": 93,
+  "size": 220,
+  "crc": 4278578820,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0166.nii.gz",
+  "offset": 4124856157,
+  "compressed": 18455631,
+  "size": 18452310,
+  "crc": 830127765,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0557.nii.gz",
+  "offset": 4143311898,
+  "compressed": 37376565,
+  "size": 37376232,
+  "crc": 3140214496,
+  "method": 8
+ },
+ {
+  "path": "__MACOSX/amos22/imagesTr/._amos_0557.nii.gz",
+  "offset": 4180688573,
+  "compressed": 93,
+  "size": 220,
+  "crc": 4278578820,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0214.nii.gz",
+  "offset": 4180688787,
+  "compressed": 87885708,
+  "size": 87863743,
+  "crc": 516410038,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0538.nii.gz",
+  "offset": 4268574605,
+  "compressed": 4036918,
+  "size": 4036017,
+  "crc": 164700829,
+  "method": 8
+ },
+ {
+  "path": "__MACOSX/amos22/imagesTr/._amos_0538.nii.gz",
+  "offset": 4272611633,
+  "compressed": 93,
+  "size": 220,
+  "crc": 4278578820,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0195.nii.gz",
+  "offset": 4272611847,
+  "compressed": 28500396,
+  "size": 28495274,
+  "crc": 2100488363,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0341.nii.gz",
+  "offset": 4301112353,
+  "compressed": 32394313,
+  "size": 32388162,
+  "crc": 2566218162,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0410.nii.gz",
+  "offset": 4333506776,
+  "compressed": 57625847,
+  "size": 57613227,
+  "crc": 2404539519,
+  "method": 8
+ },
+ {
+  "path": "__MACOSX/amos22/imagesTr/._amos_0410.nii.gz",
+  "offset": 4391132733,
+  "compressed": 91,
+  "size": 220,
+  "crc": 970449428,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0510.nii.gz",
+  "offset": 4391132945,
+  "compressed": 9974836,
+  "size": 9972028,
+  "crc": 708745975,
+  "method": 8
+ },
+ {
+  "path": "__MACOSX/amos22/imagesTr/._amos_0510.nii.gz",
+  "offset": 4401107891,
+  "compressed": 93,
+  "size": 220,
+  "crc": 4278578820,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0230.nii.gz",
+  "offset": 4401108105,
+  "compressed": 56995017,
+  "size": 56980059,
+  "crc": 3742232164,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0330.nii.gz",
+  "offset": 4458103232,
+  "compressed": 24686721,
+  "size": 24682484,
+  "crc": 1846805540,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0099.nii.gz",
+  "offset": 4482790063,
+  "compressed": 49142902,
+  "size": 49143468,
+  "crc": 3728324613,
+  "method": 8
+ },
+ {
+  "path": "__MACOSX/amos22/imagesTr/._amos_0099.nii.gz",
+  "offset": 4531933075,
+  "compressed": 92,
+  "size": 220,
+  "crc": 1585631560,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0199.nii.gz",
+  "offset": 4531933288,
+  "compressed": 51990592,
+  "size": 51977760,
+  "crc": 1884317890,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0402.nii.gz",
+  "offset": 4583923990,
+  "compressed": 51611405,
+  "size": 51599736,
+  "crc": 2646372004,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0353.nii.gz",
+  "offset": 4635535505,
+  "compressed": 65350093,
+  "size": 65336743,
+  "crc": 3615652708,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0272.nii.gz",
+  "offset": 4700885708,
+  "compressed": 58196242,
+  "size": 58179532,
+  "crc": 1173035542,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0540.nii.gz",
+  "offset": 4759082060,
+  "compressed": 2878968,
+  "size": 2884101,
+  "crc": 3960563705,
+  "method": 8
+ },
+ {
+  "path": "__MACOSX/amos22/imagesTr/._amos_0540.nii.gz",
+  "offset": 4761961138,
+  "compressed": 93,
+  "size": 220,
+  "crc": 4278578820,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0507.nii.gz",
+  "offset": 4761961352,
+  "compressed": 6064080,
+  "size": 6062534,
+  "crc": 1893744148,
+  "method": 8
+ },
+ {
+  "path": "__MACOSX/amos22/imagesTr/._amos_0507.nii.gz",
+  "offset": 4768025542,
+  "compressed": 93,
+  "size": 220,
+  "crc": 4278578820,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0235.nii.gz",
+  "offset": 4768025756,
+  "compressed": 57226612,
+  "size": 57213157,
+  "crc": 3674772892,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0348.nii.gz",
+  "offset": 4825252478,
+  "compressed": 90620180,
+  "size": 90599847,
+  "crc": 193092159,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0248.nii.gz",
+  "offset": 4915872768,
+  "compressed": 74072797,
+  "size": 74055297,
+  "crc": 1298626339,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0239.nii.gz",
+  "offset": 4989945675,
+  "compressed": 84589381,
+  "size": 84568123,
+  "crc": 1320109252,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0190.nii.gz",
+  "offset": 5074535166,
+  "compressed": 28550218,
+  "size": 28546981,
+  "crc": 2861753130,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0047.nii.gz",
+  "offset": 5103085494,
+  "compressed": 47119254,
+  "size": 47109001,
+  "crc": 3464972604,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0147.nii.gz",
+  "offset": 5150204858,
+  "compressed": 22536651,
+  "size": 22531011,
+  "crc": 2417816045,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0024.nii.gz",
+  "offset": 5172741619,
+  "compressed": 18900029,
+  "size": 18897883,
+  "crc": 1456026867,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0124.nii.gz",
+  "offset": 5191641758,
+  "compressed": 29096039,
+  "size": 29091820,
+  "crc": 1498410948,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0059.nii.gz",
+  "offset": 5220737907,
+  "compressed": 18261141,
+  "size": 18256384,
+  "crc": 557517497,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0159.nii.gz",
+  "offset": 5238999158,
+  "compressed": 29808771,
+  "size": 29803622,
+  "crc": 240740085,
+  "method": 8
+ },
+ {
+  "path": "__MACOSX/amos22/imagesTr/._amos_0159.nii.gz",
+  "offset": 5268808039,
+  "compressed": 92,
+  "size": 220,
+  "crc": 1585631560,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0381.nii.gz",
+  "offset": 5268808252,
+  "compressed": 37863457,
+  "size": 37862450,
+  "crc": 2337658223,
+  "method": 8
+ },
+ {
+  "path": "__MACOSX/amos22/imagesTr/._amos_0381.nii.gz",
+  "offset": 5306671819,
+  "compressed": 93,
+  "size": 220,
+  "crc": 3308019511,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0036.nii.gz",
+  "offset": 5306672033,
+  "compressed": 27911995,
+  "size": 27905945,
+  "crc": 925559321,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0281.nii.gz",
+  "offset": 5334584138,
+  "compressed": 56402629,
+  "size": 56390715,
+  "crc": 462415571,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0585.nii.gz",
+  "offset": 5390986877,
+  "compressed": 5304767,
+  "size": 5303288,
+  "crc": 2965658702,
+  "method": 8
+ },
+ {
+  "path": "__MACOSX/amos22/imagesTr/._amos_0585.nii.gz",
+  "offset": 5396291754,
+  "compressed": 93,
+  "size": 220,
+  "crc": 4278578820,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0597.nii.gz",
+  "offset": 5396291968,
+  "compressed": 6779168,
+  "size": 6777274,
+  "crc": 629891050,
+  "method": 8
+ },
+ {
+  "path": "__MACOSX/amos22/imagesTr/._amos_0597.nii.gz",
+  "offset": 5403071246,
+  "compressed": 93,
+  "size": 220,
+  "crc": 4278578820,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0071.nii.gz",
+  "offset": 5403071460,
+  "compressed": 30657587,
+  "size": 30654886,
+  "crc": 1899313148,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0171.nii.gz",
+  "offset": 5433729157,
+  "compressed": 46962086,
+  "size": 46964512,
+  "crc": 2086108009,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0589.nii.gz",
+  "offset": 5480691353,
+  "compressed": 6707477,
+  "size": 6705585,
+  "crc": 1499112616,
+  "method": 8
+ },
+ {
+  "path": "__MACOSX/amos22/imagesTr/._amos_0589.nii.gz",
+  "offset": 5487398940,
+  "compressed": 93,
+  "size": 220,
+  "crc": 4278578820,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0134.nii.gz",
+  "offset": 5487399154,
+  "compressed": 24377349,
+  "size": 24373401,
+  "crc": 86672267,
+  "method": 8
+ },
+ {
+  "path": "__MACOSX/amos22/imagesTr/._amos_0134.nii.gz",
+  "offset": 5511776613,
+  "compressed": 93,
+  "size": 220,
+  "crc": 3308019511,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0383.nii.gz",
+  "offset": 5511776827,
+  "compressed": 49360223,
+  "size": 49351572,
+  "crc": 683718452,
+  "method": 8
+ },
+ {
+  "path": "__MACOSX/amos22/imagesTr/._amos_0383.nii.gz",
+  "offset": 5561137160,
+  "compressed": 93,
+  "size": 220,
+  "crc": 3308019511,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0149.nii.gz",
+  "offset": 5561137374,
+  "compressed": 21965789,
+  "size": 21961085,
+  "crc": 4200925687,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0049.nii.gz",
+  "offset": 5583103273,
+  "compressed": 54709418,
+  "size": 54697162,
+  "crc": 4226242570,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0057.nii.gz",
+  "offset": 5637812801,
+  "compressed": 36176570,
+  "size": 36178269,
+  "crc": 2192727859,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0391.nii.gz",
+  "offset": 5673989481,
+  "compressed": 18216984,
+  "size": 18213452,
+  "crc": 2286476604,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0126.nii.gz",
+  "offset": 5692206575,
+  "compressed": 27398075,
+  "size": 27393670,
+  "crc": 2311013326,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0038.nii.gz",
+  "offset": 5719604760,
+  "compressed": 26786340,
+  "size": 26782952,
+  "crc": 2127278958,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0138.nii.gz",
+  "offset": 5746391210,
+  "compressed": 18562689,
+  "size": 18559271,
+  "crc": 3822395369,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0045.nii.gz",
+  "offset": 5764954009,
+  "compressed": 42078598,
+  "size": 42079197,
+  "crc": 1793538427,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0010.nii.gz",
+  "offset": 5807032717,
+  "compressed": 29808142,
+  "size": 29804795,
+  "crc": 979367748,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0110.nii.gz",
+  "offset": 5836840969,
+  "compressed": 27424551,
+  "size": 27419731,
+  "crc": 531248680,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0595.nii.gz",
+  "offset": 5864265630,
+  "compressed": 4016229,
+  "size": 4015166,
+  "crc": 3636292270,
+  "method": 8
+ },
+ {
+  "path": "__MACOSX/amos22/imagesTr/._amos_0595.nii.gz",
+  "offset": 5868281969,
+  "compressed": 93,
+  "size": 220,
+  "crc": 4278578820,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0173.nii.gz",
+  "offset": 5868282183,
+  "compressed": 51256746,
+  "size": 51252388,
+  "crc": 895703414,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0102.nii.gz",
+  "offset": 5919539039,
+  "compressed": 45144189,
+  "size": 45139506,
+  "crc": 1784000655,
+  "method": 8
+ },
+ {
+  "path": "__MACOSX/amos22/imagesTr/._amos_0102.nii.gz",
+  "offset": 5964683338,
+  "compressed": 92,
+  "size": 220,
+  "crc": 1585631560,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0599.nii.gz",
+  "offset": 5964683551,
+  "compressed": 5491013,
+  "size": 5489414,
+  "crc": 2669201821,
+  "method": 8
+ },
+ {
+  "path": "__MACOSX/amos22/imagesTr/._amos_0599.nii.gz",
+  "offset": 5970174674,
+  "compressed": 93,
+  "size": 220,
+  "crc": 4278578820,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0161.nii.gz",
+  "offset": 5970174888,
+  "compressed": 24017223,
+  "size": 24014351,
+  "crc": 3272556568,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0587.nii.gz",
+  "offset": 5994192221,
+  "compressed": 5086591,
+  "size": 5085722,
+  "crc": 2050960025,
+  "method": 8
+ },
+ {
+  "path": "__MACOSX/amos22/imagesTr/._amos_0587.nii.gz",
+  "offset": 5999278922,
+  "compressed": 93,
+  "size": 220,
+  "crc": 4278578820,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0301.nii.gz",
+  "offset": 5999279136,
+  "compressed": 46860273,
+  "size": 46852424,
+  "crc": 327509438,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0362.nii.gz",
+  "offset": 6046139519,
+  "compressed": 50313064,
+  "size": 50316432,
+  "crc": 3297727576,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0370.nii.gz",
+  "offset": 6096452693,
+  "compressed": 46103094,
+  "size": 46102003,
+  "crc": 4159498401,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0225.nii.gz",
+  "offset": 6142555897,
+  "compressed": 63491396,
+  "size": 63479226,
+  "crc": 498765234,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0092.nii.gz",
+  "offset": 6206047403,
+  "compressed": 29094743,
+  "size": 29091468,
+  "crc": 3521010819,
+  "method": 8
+ },
+ {
+  "path": "__MACOSX/amos22/imagesTr/._amos_0092.nii.gz",
+  "offset": 6235142256,
+  "compressed": 92,
+  "size": 220,
+  "crc": 1585631560,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0192.nii.gz",
+  "offset": 6235142469,
+  "compressed": 26674809,
+  "size": 26671312,
+  "crc": 1047213729,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0358.nii.gz",
+  "offset": 6261817388,
+  "compressed": 74813885,
+  "size": 74803419,
+  "crc": 3002035663,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0517.nii.gz",
+  "offset": 6336631383,
+  "compressed": 10928516,
+  "size": 10962153,
+  "crc": 2138768008,
+  "method": 8
+ },
+ {
+  "path": "__MACOSX/amos22/imagesTr/._amos_0517.nii.gz",
+  "offset": 6347560009,
+  "compressed": 93,
+  "size": 220,
+  "crc": 4278578820,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0180.nii.gz",
+  "offset": 6347560223,
+  "compressed": 45660108,
+  "size": 45649711,
+  "crc": 1430618162,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0337.nii.gz",
+  "offset": 6393220441,
+  "compressed": 64592322,
+  "size": 64574110,
+  "crc": 2888420402,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0237.nii.gz",
+  "offset": 6457812873,
+  "compressed": 85682780,
+  "size": 85661249,
+  "crc": 1271020289,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0578.nii.gz",
+  "offset": 6543495763,
+  "compressed": 41327164,
+  "size": 41325265,
+  "crc": 504804968,
+  "method": 8
+ },
+ {
+  "path": "__MACOSX/amos22/imagesTr/._amos_0578.nii.gz",
+  "offset": 6584823037,
+  "compressed": 93,
+  "size": 220,
+  "crc": 4278578820,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0405.nii.gz",
+  "offset": 6584823251,
+  "compressed": 46685141,
+  "size": 46673981,
+  "crc": 2297951726,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0254.nii.gz",
+  "offset": 6631508502,
+  "compressed": 34345073,
+  "size": 34338483,
+  "crc": 2704559170,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0006.nii.gz",
+  "offset": 6665853685,
+  "compressed": 22568835,
+  "size": 22564208,
+  "crc": 1592538382,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0583.nii.gz",
+  "offset": 6688422630,
+  "compressed": 6711741,
+  "size": 6709862,
+  "crc": 407171585,
+  "method": 8
+ },
+ {
+  "path": "__MACOSX/amos22/imagesTr/._amos_0583.nii.gz",
+  "offset": 6695134481,
+  "compressed": 93,
+  "size": 220,
+  "crc": 4278578820,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0118.nii.gz",
+  "offset": 6695134695,
+  "compressed": 18664510,
+  "size": 18662843,
+  "crc": 3945673269,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0069.nii.gz",
+  "offset": 6713799315,
+  "compressed": 21725683,
+  "size": 21722683,
+  "crc": 10127624,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0014.nii.gz",
+  "offset": 6735525108,
+  "compressed": 21178730,
+  "size": 21174459,
+  "crc": 764964524,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0591.nii.gz",
+  "offset": 6756703948,
+  "compressed": 4685536,
+  "size": 4684815,
+  "crc": 3778596018,
+  "method": 8
+ },
+ {
+  "path": "__MACOSX/amos22/imagesTr/._amos_0591.nii.gz",
+  "offset": 6761389594,
+  "compressed": 93,
+  "size": 220,
+  "crc": 4278578820,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0077.nii.gz",
+  "offset": 6761389808,
+  "compressed": 46096561,
+  "size": 46098621,
+  "crc": 1649209062,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0177.nii.gz",
+  "offset": 6807486479,
+  "compressed": 29519841,
+  "size": 29514778,
+  "crc": 1864366212,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0395.nii.gz",
+  "offset": 6837006430,
+  "compressed": 46607113,
+  "size": 46597129,
+  "crc": 237004424,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0141.nii.gz",
+  "offset": 6883613653,
+  "compressed": 20125962,
+  "size": 20122553,
+  "crc": 1219137049,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0387.nii.gz",
+  "offset": 6903739725,
+  "compressed": 55678285,
+  "size": 55667037,
+  "crc": 3935719445,
+  "method": 8
+ },
+ {
+  "path": "__MACOSX/amos22/imagesTr/._amos_0387.nii.gz",
+  "offset": 6959418120,
+  "compressed": 93,
+  "size": 220,
+  "crc": 3308019511,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0030.nii.gz",
+  "offset": 6959418334,
+  "compressed": 27252934,
+  "size": 27246902,
+  "crc": 1286732259,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0153.nii.gz",
+  "offset": 6986671378,
+  "compressed": 20380867,
+  "size": 20380167,
+  "crc": 2411805182,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0299.nii.gz",
+  "offset": 7007052355,
+  "compressed": 40090279,
+  "size": 40081700,
+  "crc": 1472589407,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0184.nii.gz",
+  "offset": 7047142744,
+  "compressed": 21004758,
+  "size": 21001613,
+  "crc": 3389882094,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0084.nii.gz",
+  "offset": 7068147612,
+  "compressed": 19942810,
+  "size": 19938151,
+  "crc": 2490661518,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0401.nii.gz",
+  "offset": 7088090532,
+  "compressed": 49399463,
+  "size": 49388124,
+  "crc": 1990979194,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0350.nii.gz",
+  "offset": 7137490105,
+  "compressed": 69050982,
+  "size": 69033224,
+  "crc": 858065226,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0570.nii.gz",
+  "offset": 7206541197,
+  "compressed": 4262996,
+  "size": 4261771,
+  "crc": 2449727481,
+  "method": 8
+ },
+ {
+  "path": "__MACOSX/amos22/imagesTr/._amos_0570.nii.gz",
+  "offset": 7210804303,
+  "compressed": 93,
+  "size": 220,
+  "crc": 4278578820,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0321.nii.gz",
+  "offset": 7210804517,
+  "compressed": 53788113,
+  "size": 53775110,
+  "crc": 1878001599,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0196.nii.gz",
+  "offset": 7264592740,
+  "compressed": 19370752,
+  "size": 19368057,
+  "crc": 4199217310,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0242.nii.gz",
+  "offset": 7283963602,
+  "compressed": 71502171,
+  "size": 71482111,
+  "crc": 404344259,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0088.nii.gz",
+  "offset": 7355465883,
+  "compressed": 14685721,
+  "size": 14684129,
+  "crc": 858235264,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0188.nii.gz",
+  "offset": 7370151714,
+  "compressed": 27527302,
+  "size": 27524598,
+  "crc": 789600163,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0217.nii.gz",
+  "offset": 7397679126,
+  "compressed": 89988740,
+  "size": 89965049,
+  "crc": 3269046566,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0317.nii.gz",
+  "offset": 7487667976,
+  "compressed": 60888649,
+  "size": 60876267,
+  "crc": 2952634555,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0274.nii.gz",
+  "offset": 7548556735,
+  "compressed": 84423539,
+  "size": 84401711,
+  "crc": 4009343103,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0374.nii.gz",
+  "offset": 7632980384,
+  "compressed": 37297998,
+  "size": 37294875,
+  "crc": 4224340318,
+  "method": 8
+ },
+ {
+  "path": "__MACOSX/amos22/imagesTr/._amos_0374.nii.gz",
+  "offset": 7670278492,
+  "compressed": 110,
+  "size": 220,
+  "crc": 355940206,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0558.nii.gz",
+  "offset": 7670278723,
+  "compressed": 45871007,
+  "size": 45866809,
+  "crc": 907002638,
+  "method": 8
+ },
+ {
+  "path": "__MACOSX/amos22/imagesTr/._amos_0558.nii.gz",
+  "offset": 7716149840,
+  "compressed": 93,
+  "size": 220,
+  "crc": 4278578820,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0378.nii.gz",
+  "offset": 7716150054,
+  "compressed": 45438641,
+  "size": 45436084,
+  "crc": 1709379284,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0554.nii.gz",
+  "offset": 7761588805,
+  "compressed": 41665143,
+  "size": 41667471,
+  "crc": 3112988948,
+  "method": 8
+ },
+ {
+  "path": "__MACOSX/amos22/imagesTr/._amos_0554.nii.gz",
+  "offset": 7803254058,
+  "compressed": 93,
+  "size": 220,
+  "crc": 4278578820,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0366.nii.gz",
+  "offset": 7803254272,
+  "compressed": 45058809,
+  "size": 45049972,
+  "crc": 1224333347,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0094.nii.gz",
+  "offset": 7848313191,
+  "compressed": 20811983,
+  "size": 20807629,
+  "crc": 3651876100,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0403.nii.gz",
+  "offset": 7869125284,
+  "compressed": 49498751,
+  "size": 49486821,
+  "crc": 836255579,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0198.nii.gz",
+  "offset": 7918624145,
+  "compressed": 18065031,
+  "size": 18061105,
+  "crc": 3012820996,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0098.nii.gz",
+  "offset": 7936689286,
+  "compressed": 22169433,
+  "size": 22165314,
+  "crc": 3052172239,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0186.nii.gz",
+  "offset": 7958858829,
+  "compressed": 46239704,
+  "size": 46229087,
+  "crc": 3508580178,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0086.nii.gz",
+  "offset": 8005098643,
+  "compressed": 17565732,
+  "size": 17563438,
+  "crc": 3425805235,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0231.nii.gz",
+  "offset": 8022664485,
+  "compressed": 22388853,
+  "size": 22383565,
+  "crc": 3115198323,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0264.nii.gz",
+  "offset": 8045053448,
+  "compressed": 67504781,
+  "size": 67486129,
+  "crc": 1145442270,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0548.nii.gz",
+  "offset": 8112558339,
+  "compressed": 4214346,
+  "size": 4213127,
+  "crc": 3335172471,
+  "method": 8
+ },
+ {
+  "path": "__MACOSX/amos22/imagesTr/._amos_0548.nii.gz",
+  "offset": 8116772795,
+  "compressed": 93,
+  "size": 220,
+  "crc": 4278578820,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0307.nii.gz",
+  "offset": 8116773009,
+  "compressed": 73275101,
+  "size": 73255502,
+  "crc": 210222911,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0276.nii.gz",
+  "offset": 8190048220,
+  "compressed": 54617490,
+  "size": 54605125,
+  "crc": 1183548703,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0376.nii.gz",
+  "offset": 8244665820,
+  "compressed": 39965925,
+  "size": 39958384,
+  "crc": 1072987658,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0268.nii.gz",
+  "offset": 8284631855,
+  "compressed": 56330006,
+  "size": 56316164,
+  "crc": 664120267,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0215.nii.gz",
+  "offset": 8340961971,
+  "compressed": 65181134,
+  "size": 65166725,
+  "crc": 4184026294,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0593.nii.gz",
+  "offset": 8406143215,
+  "compressed": 14016192,
+  "size": 14018545,
+  "crc": 954000058,
+  "method": 8
+ },
+ {
+  "path": "__MACOSX/amos22/imagesTr/._amos_0593.nii.gz",
+  "offset": 8420159517,
+  "compressed": 93,
+  "size": 220,
+  "crc": 4278578820,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0075.nii.gz",
+  "offset": 8420159731,
+  "compressed": 18687659,
+  "size": 18684736,
+  "crc": 785476650,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0175.nii.gz",
+  "offset": 8438847500,
+  "compressed": 28555657,
+  "size": 28552102,
+  "crc": 769772041,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0016.nii.gz",
+  "offset": 8467403267,
+  "compressed": 20538348,
+  "size": 20534501,
+  "crc": 1376238138,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0116.nii.gz",
+  "offset": 8487941725,
+  "compressed": 26466948,
+  "size": 26461949,
+  "crc": 2263200892,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0067.nii.gz",
+  "offset": 8514408783,
+  "compressed": 26637187,
+  "size": 26632727,
+  "crc": 1853030791,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0179.nii.gz",
+  "offset": 8541046080,
+  "compressed": 30242321,
+  "size": 30237298,
+  "crc": 1555574101,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0079.nii.gz",
+  "offset": 8571288511,
+  "compressed": 47094768,
+  "size": 47082836,
+  "crc": 3278544641,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0104.nii.gz",
+  "offset": 8618383389,
+  "compressed": 20473753,
+  "size": 20469401,
+  "crc": 718810745,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0004.nii.gz",
+  "offset": 8638857252,
+  "compressed": 16976773,
+  "size": 16974388,
+  "crc": 626330710,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0600.nii.gz",
+  "offset": 8655834135,
+  "compressed": 3935737,
+  "size": 3935291,
+  "crc": 3559199547,
+  "method": 8
+ },
+ {
+  "path": "__MACOSX/amos22/imagesTr/._amos_0600.nii.gz",
+  "offset": 8659769982,
+  "compressed": 150,
+  "size": 276,
+  "crc": 439483497,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0043.nii.gz",
+  "offset": 8659770253,
+  "compressed": 19553227,
+  "size": 19551592,
+  "crc": 2380711099,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0143.nii.gz",
+  "offset": 8679323590,
+  "compressed": 37876932,
+  "size": 37868189,
+  "crc": 3591838175,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTr/amos_0297.nii.gz",
+  "offset": 8717200632,
+  "compressed": 97024578,
+  "size": 96998442,
+  "crc": 2961887143,
+  "method": 8
+ },
+ {
+  "path": "__MACOSX/amos22/imagesTr/._amos_0297.nii.gz",
+  "offset": 8814225320,
+  "compressed": 134,
+  "size": 276,
+  "crc": 1306839468,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0101.nii.gz",
+  "offset": 8814225575,
+  "compressed": 42987317,
+  "size": 42978683,
+  "crc": 3278208111,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0062.nii.gz",
+  "offset": 8857213002,
+  "compressed": 18445069,
+  "size": 18442241,
+  "crc": 2619494502,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0484.nii.gz",
+  "offset": 8875658181,
+  "compressed": 89518300,
+  "size": 89500444,
+  "crc": 2287883310,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0488.nii.gz",
+  "offset": 8965176591,
+  "compressed": 65786399,
+  "size": 65768704,
+  "crc": 1991750370,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0496.nii.gz",
+  "offset": 9030963100,
+  "compressed": 56006778,
+  "size": 55994305,
+  "crc": 1534120496,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0146.nii.gz",
+  "offset": 9086969988,
+  "compressed": 22657952,
+  "size": 22652199,
+  "crc": 2761741003,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0046.nii.gz",
+  "offset": 9109628050,
+  "compressed": 44242695,
+  "size": 44233542,
+  "crc": 3559172627,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0037.nii.gz",
+  "offset": 9153870855,
+  "compressed": 47844488,
+  "size": 47835578,
+  "crc": 424096980,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0418.nii.gz",
+  "offset": 9201715453,
+  "compressed": 63966611,
+  "size": 63950476,
+  "crc": 1095390596,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0234.nii.gz",
+  "offset": 9265682174,
+  "compressed": 23762933,
+  "size": 23759643,
+  "crc": 1668105813,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0565.nii.gz",
+  "offset": 9289445217,
+  "compressed": 10897943,
+  "size": 10917392,
+  "crc": 4035178285,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0183.nii.gz",
+  "offset": 9300343270,
+  "compressed": 51979342,
+  "size": 51966240,
+  "crc": 1417079480,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0465.nii.gz",
+  "offset": 9352322722,
+  "compressed": 65214629,
+  "size": 65200452,
+  "crc": 1624236132,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0506.nii.gz",
+  "offset": 9417537461,
+  "compressed": 15659421,
+  "size": 15654736,
+  "crc": 1893152973,
+  "method": 8
+ },
+ {
+  "path": "__MACOSX/amos22/imagesTs/._amos_0506.nii.gz",
+  "offset": 9433196992,
+  "compressed": 133,
+  "size": 276,
+  "crc": 209892321,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0477.nii.gz",
+  "offset": 9433197246,
+  "compressed": 56768131,
+  "size": 56755126,
+  "crc": 2653836551,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0577.nii.gz",
+  "offset": 9489965487,
+  "compressed": 5120979,
+  "size": 5119881,
+  "crc": 2146400092,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0091.nii.gz",
+  "offset": 9495086576,
+  "compressed": 19298513,
+  "size": 19295333,
+  "crc": 2083294117,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0414.nii.gz",
+  "offset": 9514385199,
+  "compressed": 55131676,
+  "size": 55120677,
+  "crc": 1053289891,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0345.nii.gz",
+  "offset": 9569516985,
+  "compressed": 26279265,
+  "size": 26274685,
+  "crc": 3315261667,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0469.nii.gz",
+  "offset": 9595796360,
+  "compressed": 22700002,
+  "size": 22693906,
+  "crc": 1662393826,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0338.nii.gz",
+  "offset": 9618496472,
+  "compressed": 22979821,
+  "size": 22977129,
+  "crc": 3823923125,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0569.nii.gz",
+  "offset": 9641476403,
+  "compressed": 4837272,
+  "size": 4836033,
+  "crc": 4133880711,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0441.nii.gz",
+  "offset": 9646313785,
+  "compressed": 86109776,
+  "size": 86091258,
+  "crc": 4245841970,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0210.nii.gz",
+  "offset": 9732423671,
+  "compressed": 25122072,
+  "size": 25116108,
+  "crc": 3564520521,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0422.nii.gz",
+  "offset": 9757545853,
+  "compressed": 85727735,
+  "size": 85718612,
+  "crc": 3144452307,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0453.nii.gz",
+  "offset": 9843273698,
+  "compressed": 38706922,
+  "size": 38697328,
+  "crc": 3934792694,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0261.nii.gz",
+  "offset": 9881980730,
+  "compressed": 83990270,
+  "size": 83969149,
+  "crc": 3704511925,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0430.nii.gz",
+  "offset": 9965971110,
+  "compressed": 50060330,
+  "size": 50049941,
+  "crc": 3179372769,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0416.nii.gz",
+  "offset": 10016031550,
+  "compressed": 21412226,
+  "size": 21407162,
+  "crc": 2505496731,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0347.nii.gz",
+  "offset": 10037443886,
+  "compressed": 84986221,
+  "size": 84966958,
+  "crc": 899746302,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0516.nii.gz",
+  "offset": 10122430217,
+  "compressed": 13738106,
+  "size": 13734331,
+  "crc": 1722048086,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0359.nii.gz",
+  "offset": 10136168433,
+  "compressed": 79525649,
+  "size": 79508083,
+  "crc": 945921290,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0475.nii.gz",
+  "offset": 10215694192,
+  "compressed": 84478462,
+  "size": 84460494,
+  "crc": 3740884540,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0324.nii.gz",
+  "offset": 10300172764,
+  "compressed": 31646910,
+  "size": 31639897,
+  "crc": 214682101,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0093.nii.gz",
+  "offset": 10331819784,
+  "compressed": 27441758,
+  "size": 27434621,
+  "crc": 1476283114,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0504.nii.gz",
+  "offset": 10359261652,
+  "compressed": 13717252,
+  "size": 13713069,
+  "crc": 4269761575,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0355.nii.gz",
+  "offset": 10372979014,
+  "compressed": 89826846,
+  "size": 89808486,
+  "crc": 2659177989,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0579.nii.gz",
+  "offset": 10462805970,
+  "compressed": 3831447,
+  "size": 3830326,
+  "crc": 1412096796,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0479.nii.gz",
+  "offset": 10466637527,
+  "compressed": 69310890,
+  "size": 69291756,
+  "crc": 2219748871,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0236.nii.gz",
+  "offset": 10535948527,
+  "compressed": 82913329,
+  "size": 82902590,
+  "crc": 1837908394,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0567.nii.gz",
+  "offset": 10618861966,
+  "compressed": 6005083,
+  "size": 6003377,
+  "crc": 4140364188,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0467.nii.gz",
+  "offset": 10624867159,
+  "compressed": 62292130,
+  "size": 62281231,
+  "crc": 772544295,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0432.nii.gz",
+  "offset": 10687159399,
+  "compressed": 67222703,
+  "size": 67206860,
+  "crc": 4090408527,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0451.nii.gz",
+  "offset": 10754382212,
+  "compressed": 54582910,
+  "size": 54572544,
+  "crc": 678520607,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0300.nii.gz",
+  "offset": 10808965232,
+  "compressed": 98673174,
+  "size": 98649100,
+  "crc": 1724800292,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0420.nii.gz",
+  "offset": 10907638516,
+  "compressed": 60121451,
+  "size": 60107157,
+  "crc": 2241316410,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0271.nii.gz",
+  "offset": 10967760077,
+  "compressed": 50729917,
+  "size": 50717726,
+  "crc": 3672581872,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0520.nii.gz",
+  "offset": 11018490104,
+  "compressed": 11112998,
+  "size": 11149490,
+  "crc": 1055639520,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0312.nii.gz",
+  "offset": 11029603212,
+  "compressed": 19833794,
+  "size": 19831370,
+  "crc": 445747280,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0443.nii.gz",
+  "offset": 11049437116,
+  "compressed": 42680828,
+  "size": 42676420,
+  "crc": 2801636151,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0543.nii.gz",
+  "offset": 11092118054,
+  "compressed": 6217967,
+  "size": 6216312,
+  "crc": 290633964,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0494.nii.gz",
+  "offset": 11098336131,
+  "compressed": 66350023,
+  "size": 66340676,
+  "crc": 1443508710,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0486.nii.gz",
+  "offset": 11164686264,
+  "compressed": 23330217,
+  "size": 23325263,
+  "crc": 2628128322,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0498.nii.gz",
+  "offset": 11188016591,
+  "compressed": 90311352,
+  "size": 90291177,
+  "crc": 3366618464,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0003.nii.gz",
+  "offset": 11278328053,
+  "compressed": 20090970,
+  "size": 20088128,
+  "crc": 446491693,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0148.nii.gz",
+  "offset": 11298419133,
+  "compressed": 22928031,
+  "size": 22923639,
+  "crc": 379727862,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0382.nii.gz",
+  "offset": 11321347274,
+  "compressed": 50867716,
+  "size": 50855766,
+  "crc": 1181635597,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0139.nii.gz",
+  "offset": 11372215100,
+  "compressed": 43368790,
+  "size": 43358383,
+  "crc": 1031622693,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0039.nii.gz",
+  "offset": 11415584000,
+  "compressed": 47570764,
+  "size": 47560178,
+  "crc": 1537426285,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0459.nii.gz",
+  "offset": 11463154874,
+  "compressed": 52683087,
+  "size": 52677143,
+  "crc": 1521753673,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0424.nii.gz",
+  "offset": 11515838071,
+  "compressed": 65317339,
+  "size": 65301065,
+  "crc": 2521560356,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0375.nii.gz",
+  "offset": 11581155520,
+  "compressed": 38720322,
+  "size": 38723194,
+  "crc": 391359951,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0524.nii.gz",
+  "offset": 11619875952,
+  "compressed": 13778418,
+  "size": 13781342,
+  "crc": 3114866611,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0275.nii.gz",
+  "offset": 11633654480,
+  "compressed": 90457631,
+  "size": 90436146,
+  "crc": 4209900807,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0447.nii.gz",
+  "offset": 11724112221,
+  "compressed": 59679808,
+  "size": 59662489,
+  "crc": 4179917794,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0267.nii.gz",
+  "offset": 11783792139,
+  "compressed": 63948230,
+  "size": 63934316,
+  "crc": 2908984112,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0536.nii.gz",
+  "offset": 11847740479,
+  "compressed": 10433698,
+  "size": 10457896,
+  "crc": 1776658201,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0436.nii.gz",
+  "offset": 11858174287,
+  "compressed": 21364261,
+  "size": 21360770,
+  "crc": 2115919619,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0455.nii.gz",
+  "offset": 11879538658,
+  "compressed": 60884172,
+  "size": 60870863,
+  "crc": 1624318909,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0528.nii.gz",
+  "offset": 11940422940,
+  "compressed": 8403800,
+  "size": 8465734,
+  "crc": 1173972879,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0428.nii.gz",
+  "offset": 11948826850,
+  "compressed": 22602781,
+  "size": 22597554,
+  "crc": 1415902763,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0500.nii.gz",
+  "offset": 11971429741,
+  "compressed": 71730700,
+  "size": 71712431,
+  "crc": 613230903,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0251.nii.gz",
+  "offset": 12043160551,
+  "compressed": 63748477,
+  "size": 63738567,
+  "crc": 982846834,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0232.nii.gz",
+  "offset": 12106909138,
+  "compressed": 68147092,
+  "size": 68128844,
+  "crc": 1306624177,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0463.nii.gz",
+  "offset": 12175056340,
+  "compressed": 57860408,
+  "size": 57848443,
+  "crc": 4093603064,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0343.nii.gz",
+  "offset": 12232916858,
+  "compressed": 23654689,
+  "size": 23649044,
+  "crc": 4276698678,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0412.nii.gz",
+  "offset": 12256571657,
+  "compressed": 60117898,
+  "size": 60103617,
+  "crc": 3601165239,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0243.nii.gz",
+  "offset": 12316689665,
+  "compressed": 24215270,
+  "size": 24210005,
+  "crc": 2379852826,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0512.nii.gz",
+  "offset": 12340905045,
+  "compressed": 6147307,
+  "size": 6161407,
+  "crc": 1074775042,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0471.nii.gz",
+  "offset": 12347052462,
+  "compressed": 78786266,
+  "size": 78771513,
+  "crc": 2142358796,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0220.nii.gz",
+  "offset": 12425838838,
+  "compressed": 60549692,
+  "size": 60536069,
+  "crc": 4198857359,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0394.nii.gz",
+  "offset": 12486388640,
+  "compressed": 42355495,
+  "size": 42346468,
+  "crc": 3767160930,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0298.nii.gz",
+  "offset": 12528744245,
+  "compressed": 26633105,
+  "size": 26626968,
+  "crc": 3006163651,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0031.nii.gz",
+  "offset": 12555377460,
+  "compressed": 26294550,
+  "size": 26288489,
+  "crc": 716610994,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0386.nii.gz",
+  "offset": 12581672120,
+  "compressed": 37295623,
+  "size": 37294110,
+  "crc": 160495552,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0164.nii.gz",
+  "offset": 12618967853,
+  "compressed": 19524694,
+  "size": 19520852,
+  "crc": 4101600884,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0482.nii.gz",
+  "offset": 12638492657,
+  "compressed": 79477888,
+  "size": 79459480,
+  "crc": 3976502881,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0107.nii.gz",
+  "offset": 12717970655,
+  "compressed": 20650490,
+  "size": 20647188,
+  "crc": 4009650301,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0490.nii.gz",
+  "offset": 12738621255,
+  "compressed": 17298384,
+  "size": 17295741,
+  "crc": 1766259799,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0168.nii.gz",
+  "offset": 12755919749,
+  "compressed": 18251113,
+  "size": 18248789,
+  "crc": 3067965914,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0068.nii.gz",
+  "offset": 12774170972,
+  "compressed": 21699399,
+  "size": 21695445,
+  "crc": 56425480,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0492.nii.gz",
+  "offset": 12795870481,
+  "compressed": 68015460,
+  "size": 67997584,
+  "crc": 1649224906,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0074.nii.gz",
+  "offset": 12863886051,
+  "compressed": 54174982,
+  "size": 54161824,
+  "crc": 1210951027,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0178.nii.gz",
+  "offset": 12918061143,
+  "compressed": 28217812,
+  "size": 28213034,
+  "crc": 1156391431,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0480.nii.gz",
+  "offset": 12946279065,
+  "compressed": 40441738,
+  "size": 40432985,
+  "crc": 2154260211,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0306.nii.gz",
+  "offset": 12986720913,
+  "compressed": 36171025,
+  "size": 36161914,
+  "crc": 3744405498,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0457.nii.gz",
+  "offset": 13022892048,
+  "compressed": 86919623,
+  "size": 86900243,
+  "crc": 3806111277,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0449.nii.gz",
+  "offset": 13109811781,
+  "compressed": 54305827,
+  "size": 54292330,
+  "crc": 619452664,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0265.nii.gz",
+  "offset": 13164117718,
+  "compressed": 18896825,
+  "size": 18893106,
+  "crc": 761585230,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0534.nii.gz",
+  "offset": 13183014653,
+  "compressed": 15944663,
+  "size": 15940160,
+  "crc": 2202774159,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0434.nii.gz",
+  "offset": 13198959426,
+  "compressed": 23772062,
+  "size": 23767145,
+  "crc": 2399233825,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0445.nii.gz",
+  "offset": 13222731598,
+  "compressed": 58915159,
+  "size": 58900093,
+  "crc": 625772052,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0314.nii.gz",
+  "offset": 13281646867,
+  "compressed": 78566322,
+  "size": 78545924,
+  "crc": 3302105548,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0438.nii.gz",
+  "offset": 13360213299,
+  "compressed": 62582307,
+  "size": 62569809,
+  "crc": 3803002481,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0369.nii.gz",
+  "offset": 13422795716,
+  "compressed": 37378472,
+  "size": 37369253,
+  "crc": 3224493487,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0269.nii.gz",
+  "offset": 13460174298,
+  "compressed": 26566374,
+  "size": 26561201,
+  "crc": 1837289340,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0426.nii.gz",
+  "offset": 13486740782,
+  "compressed": 84473176,
+  "size": 84453406,
+  "crc": 4004791173,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0526.nii.gz",
+  "offset": 13571214068,
+  "compressed": 10670632,
+  "size": 10700381,
+  "crc": 3127873097,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0277.nii.gz",
+  "offset": 13581884810,
+  "compressed": 82899562,
+  "size": 82882266,
+  "crc": 1234603426,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0322.nii.gz",
+  "offset": 13664784482,
+  "compressed": 61145285,
+  "size": 61130431,
+  "crc": 911584618,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0473.nii.gz",
+  "offset": 13725929877,
+  "compressed": 88555353,
+  "size": 88531833,
+  "crc": 463125016,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0222.nii.gz",
+  "offset": 13814485340,
+  "compressed": 33740971,
+  "size": 33732851,
+  "crc": 1661459239,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0095.nii.gz",
+  "offset": 13848226421,
+  "compressed": 19057813,
+  "size": 19054771,
+  "crc": 3069641798,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0241.nii.gz",
+  "offset": 13867284344,
+  "compressed": 25046879,
+  "size": 25042076,
+  "crc": 573338238,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0187.nii.gz",
+  "offset": 13892331333,
+  "compressed": 18505901,
+  "size": 18503940,
+  "crc": 2162514498,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0461.nii.gz",
+  "offset": 13910837344,
+  "compressed": 63680988,
+  "size": 63666313,
+  "crc": 1886015900,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0502.nii.gz",
+  "offset": 13974518442,
+  "compressed": 23334023,
+  "size": 23406699,
+  "crc": 4105451945,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0253.nii.gz",
+  "offset": 13997852575,
+  "compressed": 24010186,
+  "size": 24005180,
+  "crc": 646702835,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0523.nii.gz",
+  "offset": 14021862871,
+  "compressed": 10235984,
+  "size": 10323887,
+  "crc": 746724694,
+  "method": 8
+ },
+ {
+  "path": "__MACOSX/amos22/imagesTs/._amos_0523.nii.gz",
+  "offset": 14032098965,
+  "compressed": 134,
+  "size": 276,
+  "crc": 1238265929,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0423.nii.gz",
+  "offset": 14032099220,
+  "compressed": 23627934,
+  "size": 23621904,
+  "crc": 3493525706,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0211.nii.gz",
+  "offset": 14055727264,
+  "compressed": 63950754,
+  "size": 63934819,
+  "crc": 2416882609,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0440.nii.gz",
+  "offset": 14119678128,
+  "compressed": 85483299,
+  "size": 85470197,
+  "crc": 2007137787,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0431.nii.gz",
+  "offset": 14205161537,
+  "compressed": 65786401,
+  "size": 65774400,
+  "crc": 1045969872,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0360.nii.gz",
+  "offset": 14270948048,
+  "compressed": 91041076,
+  "size": 91019008,
+  "crc": 1919088420,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0531.nii.gz",
+  "offset": 14361989234,
+  "compressed": 14971205,
+  "size": 14972712,
+  "crc": 3644200478,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0260.nii.gz",
+  "offset": 14376960549,
+  "compressed": 61614589,
+  "size": 61598756,
+  "crc": 904655031,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0452.nii.gz",
+  "offset": 14438575248,
+  "compressed": 72570629,
+  "size": 72558777,
+  "crc": 852560210,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0303.nii.gz",
+  "offset": 14511145987,
+  "compressed": 82974243,
+  "size": 82960829,
+  "crc": 1367978482,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0407.nii.gz",
+  "offset": 14594120340,
+  "compressed": 46664618,
+  "size": 46654167,
+  "crc": 1755596462,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0256.nii.gz",
+  "offset": 14640785068,
+  "compressed": 21595067,
+  "size": 21590970,
+  "crc": 166661499,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0182.nii.gz",
+  "offset": 14662380245,
+  "compressed": 31828503,
+  "size": 31826798,
+  "crc": 2860064982,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0335.nii.gz",
+  "offset": 14694208858,
+  "compressed": 62985508,
+  "size": 62969212,
+  "crc": 1675417044,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0464.nii.gz",
+  "offset": 14757194476,
+  "compressed": 72245337,
+  "size": 72234561,
+  "crc": 3986424990,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0082.nii.gz",
+  "offset": 14829439923,
+  "compressed": 43475909,
+  "size": 43466365,
+  "crc": 2060182763,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0564.nii.gz",
+  "offset": 14872915942,
+  "compressed": 4892168,
+  "size": 4890734,
+  "crc": 2554519718,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0419.nii.gz",
+  "offset": 14877808220,
+  "compressed": 65411585,
+  "size": 65397833,
+  "crc": 2503055782,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0519.nii.gz",
+  "offset": 14943219915,
+  "compressed": 12507057,
+  "size": 12530670,
+  "crc": 2580329547,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0468.nii.gz",
+  "offset": 14955727082,
+  "compressed": 23014533,
+  "size": 23008647,
+  "crc": 3839123282,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0515.nii.gz",
+  "offset": 14978741725,
+  "compressed": 6871891,
+  "size": 6870027,
+  "crc": 1409713711,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0415.nii.gz",
+  "offset": 14985613726,
+  "compressed": 68548328,
+  "size": 68534162,
+  "crc": 3134387858,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0227.nii.gz",
+  "offset": 15054162164,
+  "compressed": 47124646,
+  "size": 47115871,
+  "crc": 501029676,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0476.nii.gz",
+  "offset": 15101286920,
+  "compressed": 36598677,
+  "size": 36597186,
+  "crc": 161085201,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0327.nii.gz",
+  "offset": 15137885707,
+  "compressed": 17524662,
+  "size": 17523425,
+  "crc": 399551582,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0393.nii.gz",
+  "offset": 15155410479,
+  "compressed": 61189538,
+  "size": 61175253,
+  "crc": 3254502491,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0028.nii.gz",
+  "offset": 15216600127,
+  "compressed": 19505967,
+  "size": 19522596,
+  "crc": 2911864343,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0055.nii.gz",
+  "offset": 15236106204,
+  "compressed": 26174892,
+  "size": 26169510,
+  "crc": 2978169866,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0163.nii.gz",
+  "offset": 15262281206,
+  "compressed": 45889196,
+  "size": 45883593,
+  "crc": 190970080,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0485.nii.gz",
+  "offset": 15308170512,
+  "compressed": 56900441,
+  "size": 56886359,
+  "crc": 2250215341,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0100.nii.gz",
+  "offset": 15365071063,
+  "compressed": 31155197,
+  "size": 31150144,
+  "crc": 1178842696,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0497.nii.gz",
+  "offset": 15396226370,
+  "compressed": 27057765,
+  "size": 27050906,
+  "crc": 169694088,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0012.nii.gz",
+  "offset": 15423284245,
+  "compressed": 21889423,
+  "size": 21886632,
+  "crc": 1339447618,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0489.nii.gz",
+  "offset": 15445173778,
+  "compressed": 87015967,
+  "size": 86993695,
+  "crc": 917572038,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0291.nii.gz",
+  "offset": 15532189855,
+  "compressed": 54538000,
+  "size": 54527943,
+  "crc": 3682750440,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0026.nii.gz",
+  "offset": 15586727965,
+  "compressed": 30056802,
+  "size": 30050696,
+  "crc": 4109872948,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0145.nii.gz",
+  "offset": 15616784877,
+  "compressed": 47722183,
+  "size": 47711904,
+  "crc": 3889040117,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0495.nii.gz",
+  "offset": 15664507170,
+  "compressed": 64257326,
+  "size": 64241848,
+  "crc": 2857374529,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0002.nii.gz",
+  "offset": 15728764606,
+  "compressed": 20793885,
+  "size": 20791581,
+  "crc": 3951549375,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0499.nii.gz",
+  "offset": 15749558601,
+  "compressed": 65586494,
+  "size": 65572408,
+  "crc": 2118602567,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0487.nii.gz",
+  "offset": 15815145205,
+  "compressed": 61070440,
+  "size": 61054445,
+  "crc": 3359505460,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0450.nii.gz",
+  "offset": 15876215755,
+  "compressed": 88970661,
+  "size": 88950728,
+  "crc": 1516277829,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0201.nii.gz",
+  "offset": 15965186526,
+  "compressed": 44899910,
+  "size": 44894726,
+  "crc": 3711041378,
+  "method": 8
+ },
+ {
+  "path": "__MACOSX/amos22/imagesTs/._amos_0201.nii.gz",
+  "offset": 16010086546,
+  "compressed": 134,
+  "size": 276,
+  "crc": 3441316444,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0433.nii.gz",
+  "offset": 16010086801,
+  "compressed": 55400807,
+  "size": 55385528,
+  "crc": 3875307488,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0533.nii.gz",
+  "offset": 16065487718,
+  "compressed": 7409727,
+  "size": 7446041,
+  "crc": 3951788766,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0262.nii.gz",
+  "offset": 16072897555,
+  "compressed": 52992947,
+  "size": 52983060,
+  "crc": 912660385,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0213.nii.gz",
+  "offset": 16125890612,
+  "compressed": 47231898,
+  "size": 47223104,
+  "crc": 169803817,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0542.nii.gz",
+  "offset": 16173122620,
+  "compressed": 5377611,
+  "size": 5375985,
+  "crc": 627187180,
+  "method": 8
+ },
+ {
+  "path": "__MACOSX/amos22/imagesTs/._amos_0542.nii.gz",
+  "offset": 16178500341,
+  "compressed": 133,
+  "size": 276,
+  "crc": 1301798927,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0442.nii.gz",
+  "offset": 16178500595,
+  "compressed": 17547353,
+  "size": 17546367,
+  "crc": 1574238355,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0270.nii.gz",
+  "offset": 16196048058,
+  "compressed": 46309243,
+  "size": 46300574,
+  "crc": 590588906,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0521.nii.gz",
+  "offset": 16242357411,
+  "compressed": 17489951,
+  "size": 17487280,
+  "crc": 1077342016,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0421.nii.gz",
+  "offset": 16259847472,
+  "compressed": 65162871,
+  "size": 65152780,
+  "crc": 339995037,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0574.nii.gz",
+  "offset": 16325010453,
+  "compressed": 3722872,
+  "size": 3722396,
+  "crc": 3803966739,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0474.nii.gz",
+  "offset": 16328733435,
+  "compressed": 66193926,
+  "size": 66175227,
+  "crc": 2353994548,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0509.nii.gz",
+  "offset": 16394927471,
+  "compressed": 11667090,
+  "size": 11690928,
+  "crc": 3955924849,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0246.nii.gz",
+  "offset": 16406594671,
+  "compressed": 20906384,
+  "size": 20901141,
+  "crc": 3384833407,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0417.nii.gz",
+  "offset": 16427501165,
+  "compressed": 70679161,
+  "size": 70663466,
+  "crc": 3891875040,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0466.nii.gz",
+  "offset": 16498180436,
+  "compressed": 92013723,
+  "size": 91989900,
+  "crc": 3524382570,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0080.nii.gz",
+  "offset": 16590194269,
+  "compressed": 52205721,
+  "size": 52193261,
+  "crc": 882982430,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0566.nii.gz",
+  "offset": 16642400100,
+  "compressed": 3368562,
+  "size": 3367775,
+  "crc": 4214983827,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0329.nii.gz",
+  "offset": 16645768772,
+  "compressed": 86772711,
+  "size": 86757589,
+  "crc": 1451591569,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0478.nii.gz",
+  "offset": 16732541593,
+  "compressed": 58770624,
+  "size": 58760533,
+  "crc": 2452293927,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0229.nii.gz",
+  "offset": 16791312327,
+  "compressed": 27386509,
+  "size": 27379164,
+  "crc": 2474169,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0354.nii.gz",
+  "offset": 16818698946,
+  "compressed": 62614431,
+  "size": 62596509,
+  "crc": 460588418,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0505.nii.gz",
+  "offset": 16881313487,
+  "compressed": 18799479,
+  "size": 18793991,
+  "crc": 4154278615,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0165.nii.gz",
+  "offset": 16900113076,
+  "compressed": 36464385,
+  "size": 36462260,
+  "crc": 2056484571,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0483.nii.gz",
+  "offset": 16936577571,
+  "compressed": 81218043,
+  "size": 81197540,
+  "crc": 2812132650,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0065.nii.gz",
+  "offset": 17017795724,
+  "compressed": 19298696,
+  "size": 19295890,
+  "crc": 4031735709,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0169.nii.gz",
+  "offset": 17037094530,
+  "compressed": 26701403,
+  "size": 26697161,
+  "crc": 217229540,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0114.nii.gz",
+  "offset": 17063796043,
+  "compressed": 24711785,
+  "size": 24708406,
+  "crc": 2045097878,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0491.nii.gz",
+  "offset": 17088507938,
+  "compressed": 15326853,
+  "size": 15326594,
+  "crc": 2993006831,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0295.nii.gz",
+  "offset": 17103834901,
+  "compressed": 38250405,
+  "size": 38240946,
+  "crc": 687485887,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0122.nii.gz",
+  "offset": 17142085416,
+  "compressed": 17552444,
+  "size": 17548783,
+  "crc": 626115407,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0130.nii.gz",
+  "offset": 17159637970,
+  "compressed": 41079699,
+  "size": 41071450,
+  "crc": 1464285307,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0053.nii.gz",
+  "offset": 17200717779,
+  "compressed": 44362613,
+  "size": 44363128,
+  "crc": 2763093195,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0462.nii.gz",
+  "offset": 17245080502,
+  "compressed": 83305492,
+  "size": 83287910,
+  "crc": 1687159123,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0501.nii.gz",
+  "offset": 17328386104,
+  "compressed": 20171762,
+  "size": 20292718,
+  "crc": 842904298,
+  "method": 8
+ },
+ {
+  "path": "__MACOSX/amos22/imagesTs/._amos_0501.nii.gz",
+  "offset": 17348557976,
+  "compressed": 92,
+  "size": 220,
+  "crc": 3025593621,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0221.nii.gz",
+  "offset": 17348558189,
+  "compressed": 84123177,
+  "size": 84104743,
+  "crc": 1343348630,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0096.nii.gz",
+  "offset": 17432681476,
+  "compressed": 25063719,
+  "size": 25058623,
+  "crc": 4181860415,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0470.nii.gz",
+  "offset": 17457745305,
+  "compressed": 67786962,
+  "size": 67773154,
+  "crc": 1245913831,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0513.nii.gz",
+  "offset": 17525532377,
+  "compressed": 19559565,
+  "size": 19749305,
+  "crc": 1923797887,
+  "method": 8
+ },
+ {
+  "path": "__MACOSX/amos22/imagesTs/._amos_0513.nii.gz",
+  "offset": 17545092052,
+  "compressed": 110,
+  "size": 220,
+  "crc": 1273407384,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0413.nii.gz",
+  "offset": 17545092283,
+  "compressed": 90474023,
+  "size": 90452532,
+  "crc": 4247769454,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0446.nii.gz",
+  "offset": 17635566416,
+  "compressed": 68623497,
+  "size": 68604959,
+  "crc": 920219923,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0525.nii.gz",
+  "offset": 17704190023,
+  "compressed": 9817224,
+  "size": 9849699,
+  "crc": 865523744,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0425.nii.gz",
+  "offset": 17714007357,
+  "compressed": 65688932,
+  "size": 65673906,
+  "crc": 52610230,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0209.nii.gz",
+  "offset": 17779696399,
+  "compressed": 55139746,
+  "size": 55126420,
+  "crc": 2440930244,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0458.nii.gz",
+  "offset": 17834836255,
+  "compressed": 60392099,
+  "size": 60377496,
+  "crc": 2767270268,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0429.nii.gz",
+  "offset": 17895228464,
+  "compressed": 62640637,
+  "size": 62627110,
+  "crc": 2232460308,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0529.nii.gz",
+  "offset": 17957869211,
+  "compressed": 16034838,
+  "size": 16036037,
+  "crc": 1858829014,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0305.nii.gz",
+  "offset": 17973904159,
+  "compressed": 21248764,
+  "size": 21246738,
+  "crc": 1478832956,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0454.nii.gz",
+  "offset": 17995153033,
+  "compressed": 13913347,
+  "size": 13911631,
+  "crc": 591111206,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0205.nii.gz",
+  "offset": 18009066490,
+  "compressed": 28343218,
+  "size": 28337199,
+  "crc": 2595807176,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0437.nii.gz",
+  "offset": 18037409818,
+  "compressed": 22236880,
+  "size": 22232861,
+  "crc": 1648509687,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0266.nii.gz",
+  "offset": 18059646808,
+  "compressed": 51825791,
+  "size": 51821383,
+  "crc": 3094203930,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0537.nii.gz",
+  "offset": 18111472709,
+  "compressed": 15255313,
+  "size": 15251366,
+  "crc": 4266776192,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0240.nii.gz",
+  "offset": 18126728132,
+  "compressed": 40319137,
+  "size": 40316576,
+  "crc": 542758334,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0511.nii.gz",
+  "offset": 18167047379,
+  "compressed": 16057702,
+  "size": 16052807,
+  "crc": 2744121058,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0340.nii.gz",
+  "offset": 18183105191,
+  "compressed": 28808787,
+  "size": 28801690,
+  "crc": 2947287859,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0411.nii.gz",
+  "offset": 18211914088,
+  "compressed": 62578191,
+  "size": 62568104,
+  "crc": 3738884664,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0472.nii.gz",
+  "offset": 18274492389,
+  "compressed": 36220433,
+  "size": 36211457,
+  "crc": 4108052431,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0503.nii.gz",
+  "offset": 18310712932,
+  "compressed": 23381616,
+  "size": 23382398,
+  "crc": 383440223,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0252.nii.gz",
+  "offset": 18334094658,
+  "compressed": 53469565,
+  "size": 53460405,
+  "crc": 3723647605,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0460.nii.gz",
+  "offset": 18387564333,
+  "compressed": 55297137,
+  "size": 55286636,
+  "crc": 1684617709,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0331.nii.gz",
+  "offset": 18442861580,
+  "compressed": 62438771,
+  "size": 62425434,
+  "crc": 2706806063,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0560.nii.gz",
+  "offset": 18505300461,
+  "compressed": 11940433,
+  "size": 11945752,
+  "crc": 3293260163,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0435.nii.gz",
+  "offset": 18517241004,
+  "compressed": 64498882,
+  "size": 64483177,
+  "crc": 2433735130,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0535.nii.gz",
+  "offset": 18581739996,
+  "compressed": 11597387,
+  "size": 11629819,
+  "crc": 3566486558,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0319.nii.gz",
+  "offset": 18593337493,
+  "compressed": 88177390,
+  "size": 88157440,
+  "crc": 3197641703,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0448.nii.gz",
+  "offset": 18681514993,
+  "compressed": 53108989,
+  "size": 53098935,
+  "crc": 3849661094,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0456.nii.gz",
+  "offset": 18734624092,
+  "compressed": 51851505,
+  "size": 51841913,
+  "crc": 2355264184,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0527.nii.gz",
+  "offset": 18786475707,
+  "compressed": 15821226,
+  "size": 15816425,
+  "crc": 3356342734,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0427.nii.gz",
+  "offset": 18802297043,
+  "compressed": 58368136,
+  "size": 58356437,
+  "crc": 3517141244,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0539.nii.gz",
+  "offset": 18860665289,
+  "compressed": 13049883,
+  "size": 13045911,
+  "crc": 1798109535,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0439.nii.gz",
+  "offset": 18873715282,
+  "compressed": 63318450,
+  "size": 63303566,
+  "crc": 4057542055,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0444.nii.gz",
+  "offset": 18937033842,
+  "compressed": 31202258,
+  "size": 31195755,
+  "crc": 1835525706,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0315.nii.gz",
+  "offset": 18968236210,
+  "compressed": 90503730,
+  "size": 90483634,
+  "crc": 3761984380,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0493.nii.gz",
+  "offset": 19058740050,
+  "compressed": 61697555,
+  "size": 61682992,
+  "crc": 1532282518,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0481.nii.gz",
+  "offset": 19120437715,
+  "compressed": 73631171,
+  "size": 73617153,
+  "crc": 3485114266,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0151.nii.gz",
+  "offset": 19194068996,
+  "compressed": 45334673,
+  "size": 45324356,
+  "crc": 3709615056,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0285.nii.gz",
+  "offset": 19239403779,
+  "compressed": 22532200,
+  "size": 22528022,
+  "crc": 3346368221,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0389.nii.gz",
+  "offset": 19261936089,
+  "compressed": 56200825,
+  "size": 56187727,
+  "crc": 3295019493,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesTs/amos_0020.nii.gz",
+  "offset": 19318137024,
+  "compressed": 18829206,
+  "size": 18825050,
+  "crc": 1426264454,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesVa/amos_0013.nii.gz",
+  "offset": 19336966340,
+  "compressed": 18081053,
+  "size": 18077696,
+  "crc": 621767214,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesVa/amos_0070.nii.gz",
+  "offset": 19355047503,
+  "compressed": 63048961,
+  "size": 63034581,
+  "crc": 96324493,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesVa/amos_0292.nii.gz",
+  "offset": 19418096574,
+  "compressed": 23725170,
+  "size": 23719612,
+  "crc": 3596954016,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesVa/amos_0280.nii.gz",
+  "offset": 19441821854,
+  "compressed": 39978760,
+  "size": 39972382,
+  "crc": 2275216949,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesVa/amos_0029.nii.gz",
+  "offset": 19481800724,
+  "compressed": 29108081,
+  "size": 29101936,
+  "crc": 2778496525,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesVa/amos_0334.nii.gz",
+  "offset": 19510908915,
+  "compressed": 33497809,
+  "size": 33488922,
+  "crc": 4245870747,
+  "method": 8
+ },
+ {
+  "path": "__MACOSX/amos22/imagesVa/._amos_0334.nii.gz",
+  "offset": 19544406834,
+  "compressed": 110,
+  "size": 220,
+  "crc": 901368151,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesVa/amos_0257.nii.gz",
+  "offset": 19544407065,
+  "compressed": 27766368,
+  "size": 27760025,
+  "crc": 594386337,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesVa/amos_0357.nii.gz",
+  "offset": 19572173543,
+  "compressed": 88579781,
+  "size": 88565491,
+  "crc": 2620639024,
+  "method": 8
+ },
+ {
+  "path": "__MACOSX/amos22/imagesVa/._amos_0357.nii.gz",
+  "offset": 19660753434,
+  "compressed": 110,
+  "size": 220,
+  "crc": 901368151,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesVa/amos_0326.nii.gz",
+  "offset": 19660753665,
+  "compressed": 30923734,
+  "size": 30918814,
+  "crc": 4228686829,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesVa/amos_0191.nii.gz",
+  "offset": 19691677509,
+  "compressed": 55440364,
+  "size": 55426591,
+  "crc": 1743023730,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesVa/amos_0238.nii.gz",
+  "offset": 19747117983,
+  "compressed": 61012791,
+  "size": 60996624,
+  "crc": 2494467197,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesVa/amos_0310.nii.gz",
+  "offset": 19808130884,
+  "compressed": 83776833,
+  "size": 83754001,
+  "crc": 3090213285,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesVa/amos_0373.nii.gz",
+  "offset": 19891907827,
+  "compressed": 46234402,
+  "size": 46226674,
+  "crc": 2443456768,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesVa/amos_0553.nii.gz",
+  "offset": 19938142339,
+  "compressed": 10378054,
+  "size": 10375211,
+  "crc": 2061017359,
+  "method": 8
+ },
+ {
+  "path": "__MACOSX/amos22/imagesVa/._amos_0553.nii.gz",
+  "offset": 19948520503,
+  "compressed": 110,
+  "size": 220,
+  "crc": 3031435426,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesVa/amos_0202.nii.gz",
+  "offset": 19948520734,
+  "compressed": 20683274,
+  "size": 20677236,
+  "crc": 2725370448,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesVa/amos_0247.nii.gz",
+  "offset": 19969204118,
+  "compressed": 92174485,
+  "size": 92151635,
+  "crc": 3094680399,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesVa/amos_0575.nii.gz",
+  "offset": 20061378713,
+  "compressed": 13921914,
+  "size": 13917705,
+  "crc": 4180373016,
+  "method": 8
+ },
+ {
+  "path": "__MACOSX/amos22/imagesVa/._amos_0575.nii.gz",
+  "offset": 20075300737,
+  "compressed": 93,
+  "size": 220,
+  "crc": 4278578820,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesVa/amos_0255.nii.gz",
+  "offset": 20075300951,
+  "compressed": 79492619,
+  "size": 79474684,
+  "crc": 2152755683,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesVa/amos_0228.nii.gz",
+  "offset": 20154793680,
+  "compressed": 87965061,
+  "size": 87948382,
+  "crc": 2142631429,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesVa/amos_0328.nii.gz",
+  "offset": 20242758851,
+  "compressed": 36801388,
+  "size": 36792214,
+  "crc": 1120853844,
+  "method": 8
+ },
+ {
+  "path": "__MACOSX/amos22/imagesVa/._amos_0328.nii.gz",
+  "offset": 20279560349,
+  "compressed": 93,
+  "size": 220,
+  "crc": 3308019511,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesVa/amos_0363.nii.gz",
+  "offset": 20279560563,
+  "compressed": 41214599,
+  "size": 41205206,
+  "crc": 3093347499,
+  "method": 8
+ },
+ {
+  "path": "__MACOSX/amos22/imagesVa/._amos_0363.nii.gz",
+  "offset": 20320775272,
+  "compressed": 93,
+  "size": 220,
+  "crc": 3308019511,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesVa/amos_0200.nii.gz",
+  "offset": 20320775486,
+  "compressed": 28787760,
+  "size": 28783410,
+  "crc": 1261775234,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesVa/amos_0598.nii.gz",
+  "offset": 20349563356,
+  "compressed": 11234143,
+  "size": 11231113,
+  "crc": 1404491618,
+  "method": 8
+ },
+ {
+  "path": "__MACOSX/amos22/imagesVa/._amos_0598.nii.gz",
+  "offset": 20360797609,
+  "compressed": 93,
+  "size": 220,
+  "crc": 4278578820,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesVa/amos_0056.nii.gz",
+  "offset": 20360797823,
+  "compressed": 47378294,
+  "size": 47368803,
+  "crc": 397694913,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesVa/amos_0144.nii.gz",
+  "offset": 20408176227,
+  "compressed": 29988998,
+  "size": 29983945,
+  "crc": 2201470776,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesVa/amos_0290.nii.gz",
+  "offset": 20438165335,
+  "compressed": 58334543,
+  "size": 58323617,
+  "crc": 891602736,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesVa/amos_0308.nii.gz",
+  "offset": 20496499988,
+  "compressed": 23366318,
+  "size": 23361901,
+  "crc": 1643892265,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesVa/amos_0559.nii.gz",
+  "offset": 20519866416,
+  "compressed": 6676500,
+  "size": 6674603,
+  "crc": 375440373,
+  "method": 8
+ },
+ {
+  "path": "__MACOSX/amos22/imagesVa/._amos_0559.nii.gz",
+  "offset": 20526543026,
+  "compressed": 93,
+  "size": 220,
+  "crc": 4278578820,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesVa/amos_0208.nii.gz",
+  "offset": 20526543240,
+  "compressed": 59495764,
+  "size": 59480688,
+  "crc": 324967893,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesVa/amos_0316.nii.gz",
+  "offset": 20586039114,
+  "compressed": 63536709,
+  "size": 63518781,
+  "crc": 3640615491,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesVa/amos_0547.nii.gz",
+  "offset": 20649575933,
+  "compressed": 4256078,
+  "size": 4254836,
+  "crc": 1174205536,
+  "method": 8
+ },
+ {
+  "path": "__MACOSX/amos22/imagesVa/._amos_0547.nii.gz",
+  "offset": 20653832121,
+  "compressed": 93,
+  "size": 220,
+  "crc": 4278578820,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesVa/amos_0216.nii.gz",
+  "offset": 20653832335,
+  "compressed": 69444570,
+  "size": 69428688,
+  "crc": 2644209424,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesVa/amos_0204.nii.gz",
+  "offset": 20723277015,
+  "compressed": 59650871,
+  "size": 59636985,
+  "crc": 1027233615,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesVa/amos_0304.nii.gz",
+  "offset": 20782927996,
+  "compressed": 50068776,
+  "size": 50057274,
+  "crc": 1102169276,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesVa/amos_0085.nii.gz",
+  "offset": 20832996882,
+  "compressed": 28140559,
+  "size": 28134877,
+  "crc": 1292456773,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesVa/amos_0563.nii.gz",
+  "offset": 20861137551,
+  "compressed": 15068959,
+  "size": 15070808,
+  "crc": 4252530611,
+  "method": 8
+ },
+ {
+  "path": "__MACOSX/amos22/imagesVa/._amos_0563.nii.gz",
+  "offset": 20876206620,
+  "compressed": 93,
+  "size": 220,
+  "crc": 4278578820,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesVa/amos_0189.nii.gz",
+  "offset": 20876206834,
+  "compressed": 45517186,
+  "size": 45507411,
+  "crc": 2160165076,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesVa/amos_0140.nii.gz",
+  "offset": 20921724130,
+  "compressed": 48822459,
+  "size": 48813534,
+  "crc": 3833423767,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesVa/amos_0040.nii.gz",
+  "offset": 20970546699,
+  "compressed": 23392051,
+  "size": 23390735,
+  "crc": 722821668,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesVa/amos_0123.nii.gz",
+  "offset": 20993938860,
+  "compressed": 25068720,
+  "size": 25064578,
+  "crc": 3714064744,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesVa/amos_0286.nii.gz",
+  "offset": 21019007690,
+  "compressed": 67945829,
+  "size": 67926922,
+  "crc": 643397747,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesVa/amos_0176.nii.gz",
+  "offset": 21086953629,
+  "compressed": 26476415,
+  "size": 26473568,
+  "crc": 1336110448,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesVa/amos_0284.nii.gz",
+  "offset": 21113430154,
+  "compressed": 54622205,
+  "size": 54609228,
+  "crc": 3413055820,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesVa/amos_0150.nii.gz",
+  "offset": 21168052469,
+  "compressed": 43419829,
+  "size": 43420408,
+  "crc": 379767216,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesVa/amos_0117.nii.gz",
+  "offset": 21211472408,
+  "compressed": 56792969,
+  "size": 56780710,
+  "crc": 642105281,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesVa/amos_0174.nii.gz",
+  "offset": 21268265487,
+  "compressed": 27571524,
+  "size": 27567426,
+  "crc": 3742532179,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesVa/amos_0206.nii.gz",
+  "offset": 21295837121,
+  "compressed": 90174601,
+  "size": 90151935,
+  "crc": 922829730,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesVa/amos_0218.nii.gz",
+  "offset": 21386011832,
+  "compressed": 41413424,
+  "size": 41409843,
+  "crc": 368090568,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesVa/amos_0549.nii.gz",
+  "offset": 21427425366,
+  "compressed": 6889487,
+  "size": 6887547,
+  "crc": 36364597,
+  "method": 8
+ },
+ {
+  "path": "__MACOSX/amos22/imagesVa/._amos_0549.nii.gz",
+  "offset": 21434314963,
+  "compressed": 93,
+  "size": 220,
+  "crc": 4278578820,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesVa/amos_0318.nii.gz",
+  "offset": 21434315177,
+  "compressed": 25068553,
+  "size": 25063651,
+  "crc": 3142232869,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesVa/amos_0365.nii.gz",
+  "offset": 21459383840,
+  "compressed": 47564552,
+  "size": 47555195,
+  "crc": 864995572,
+  "method": 8
+ },
+ {
+  "path": "__MACOSX/amos22/imagesVa/._amos_0365.nii.gz",
+  "offset": 21506948502,
+  "compressed": 93,
+  "size": 220,
+  "crc": 3308019511,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesVa/amos_0545.nii.gz",
+  "offset": 21506948716,
+  "compressed": 13761151,
+  "size": 13757325,
+  "crc": 3985153149,
+  "method": 8
+ },
+ {
+  "path": "__MACOSX/amos22/imagesVa/._amos_0545.nii.gz",
+  "offset": 21520709977,
+  "compressed": 93,
+  "size": 220,
+  "crc": 4278578820,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesVa/amos_0377.nii.gz",
+  "offset": 21520710191,
+  "compressed": 50118010,
+  "size": 50106352,
+  "crc": 3627888649,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesVa/amos_0573.nii.gz",
+  "offset": 21570828311,
+  "compressed": 3332090,
+  "size": 3331934,
+  "crc": 2084234648,
+  "method": 8
+ },
+ {
+  "path": "__MACOSX/amos22/imagesVa/._amos_0573.nii.gz",
+  "offset": 21574160511,
+  "compressed": 93,
+  "size": 220,
+  "crc": 4278578820,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesVa/amos_0087.nii.gz",
+  "offset": 21574160725,
+  "compressed": 20051848,
+  "size": 20048265,
+  "crc": 1987966689,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesVa/amos_0561.nii.gz",
+  "offset": 21594212683,
+  "compressed": 8960338,
+  "size": 8976718,
+  "crc": 1751787638,
+  "method": 8
+ },
+ {
+  "path": "__MACOSX/amos22/imagesVa/._amos_0561.nii.gz",
+  "offset": 21603173131,
+  "compressed": 93,
+  "size": 220,
+  "crc": 4278578820,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesVa/amos_0372.nii.gz",
+  "offset": 21603173345,
+  "compressed": 52283307,
+  "size": 52271256,
+  "crc": 4240277612,
+  "method": 8
+ },
+ {
+  "path": "__MACOSX/amos22/imagesVa/._amos_0372.nii.gz",
+  "offset": 21655456762,
+  "compressed": 93,
+  "size": 220,
+  "crc": 3308019511,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesVa/amos_0311.nii.gz",
+  "offset": 21655456976,
+  "compressed": 59806844,
+  "size": 59793776,
+  "crc": 2280853006,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesVa/amos_0552.nii.gz",
+  "offset": 21715263930,
+  "compressed": 4795124,
+  "size": 4793742,
+  "crc": 1585626166,
+  "method": 8
+ },
+ {
+  "path": "__MACOSX/amos22/imagesVa/._amos_0552.nii.gz",
+  "offset": 21720059164,
+  "compressed": 93,
+  "size": 220,
+  "crc": 4278578820,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesVa/amos_0203.nii.gz",
+  "offset": 21720059378,
+  "compressed": 66611881,
+  "size": 66599432,
+  "crc": 1645299139,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesVa/amos_0356.nii.gz",
+  "offset": 21786671369,
+  "compressed": 33451132,
+  "size": 33448919,
+  "crc": 475595689,
+  "method": 8
+ },
+ {
+  "path": "__MACOSX/amos22/imagesVa/._amos_0356.nii.gz",
+  "offset": 21820122611,
+  "compressed": 93,
+  "size": 220,
+  "crc": 3308019511,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesVa/amos_0568.nii.gz",
+  "offset": 21820122825,
+  "compressed": 11899889,
+  "size": 11914716,
+  "crc": 2110855885,
+  "method": 8
+ },
+ {
+  "path": "__MACOSX/amos22/imagesVa/._amos_0568.nii.gz",
+  "offset": 21832022824,
+  "compressed": 93,
+  "size": 220,
+  "crc": 4278578820,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesVa/amos_0339.nii.gz",
+  "offset": 21832023038,
+  "compressed": 63647390,
+  "size": 63630930,
+  "crc": 1036167592,
+  "method": 8
+ },
+ {
+  "path": "__MACOSX/amos22/imagesVa/._amos_0339.nii.gz",
+  "offset": 21895670538,
+  "compressed": 93,
+  "size": 220,
+  "crc": 3308019511,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesVa/amos_0244.nii.gz",
+  "offset": 21895670752,
+  "compressed": 86404999,
+  "size": 86381368,
+  "crc": 953415264,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesVa/amos_0344.nii.gz",
+  "offset": 21982075861,
+  "compressed": 83912273,
+  "size": 83893211,
+  "crc": 3444975267,
+  "method": 8
+ },
+ {
+  "path": "__MACOSX/amos22/imagesVa/._amos_0344.nii.gz",
+  "offset": 22065988244,
+  "compressed": 110,
+  "size": 220,
+  "crc": 901368151,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesVa/amos_0576.nii.gz",
+  "offset": 22065988475,
+  "compressed": 5163994,
+  "size": 5162432,
+  "crc": 33703451,
+  "method": 8
+ },
+ {
+  "path": "__MACOSX/amos22/imagesVa/._amos_0576.nii.gz",
+  "offset": 22071152579,
+  "compressed": 93,
+  "size": 220,
+  "crc": 4278578820,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesVa/amos_0090.nii.gz",
+  "offset": 22071152793,
+  "compressed": 19737862,
+  "size": 19748438,
+  "crc": 272023899,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesVa/amos_0293.nii.gz",
+  "offset": 22090890765,
+  "compressed": 74839381,
+  "size": 74817459,
+  "crc": 2608141774,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesVa/amos_0128.nii.gz",
+  "offset": 22165730256,
+  "compressed": 55373527,
+  "size": 55363072,
+  "crc": 2886704123,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesVa/amos_0155.nii.gz",
+  "offset": 22221103893,
+  "compressed": 28584521,
+  "size": 28593532,
+  "crc": 2094198933,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesVa/amos_0136.nii.gz",
+  "offset": 22249688524,
+  "compressed": 26289954,
+  "size": 26285578,
+  "crc": 1154649504,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesVa/amos_0063.nii.gz",
+  "offset": 22275978588,
+  "compressed": 23940844,
+  "size": 23937374,
+  "crc": 3437363958,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesVa/amos_0112.nii.gz",
+  "offset": 22299919542,
+  "compressed": 45925604,
+  "size": 45918686,
+  "crc": 2444784397,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesVa/amos_0034.nii.gz",
+  "offset": 22345845256,
+  "compressed": 23280815,
+  "size": 23276025,
+  "crc": 2706908078,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesVa/amos_0283.nii.gz",
+  "offset": 22369126181,
+  "compressed": 63168649,
+  "size": 63156988,
+  "crc": 2186557027,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesVa/amos_0157.nii.gz",
+  "offset": 22432294940,
+  "compressed": 21111388,
+  "size": 21108711,
+  "crc": 961491804,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesVa/amos_0073.nii.gz",
+  "offset": 22453406438,
+  "compressed": 20001903,
+  "size": 19998473,
+  "crc": 939687918,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesVa/amos_0061.nii.gz",
+  "offset": 22473408451,
+  "compressed": 18030401,
+  "size": 18026868,
+  "crc": 3399564357,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesVa/amos_0550.nii.gz",
+  "offset": 22491438962,
+  "compressed": 10346993,
+  "size": 10367089,
+  "crc": 3851030015,
+  "method": 8
+ },
+ {
+  "path": "__MACOSX/amos22/imagesVa/._amos_0550.nii.gz",
+  "offset": 22501786065,
+  "compressed": 93,
+  "size": 220,
+  "crc": 4278578820,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesVa/amos_0313.nii.gz",
+  "offset": 22501786279,
+  "compressed": 66339400,
+  "size": 66322896,
+  "crc": 3467765890,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesVa/amos_0325.nii.gz",
+  "offset": 22568125789,
+  "compressed": 57494677,
+  "size": 57478096,
+  "crc": 440302534,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesVa/amos_0258.nii.gz",
+  "offset": 22625620576,
+  "compressed": 34046679,
+  "size": 34037970,
+  "crc": 2261647597,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesVa/amos_0409.nii.gz",
+  "offset": 22659667365,
+  "compressed": 40620704,
+  "size": 40638756,
+  "crc": 3977651696,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesVa/amos_0346.nii.gz",
+  "offset": 22700288179,
+  "compressed": 22137929,
+  "size": 22133034,
+  "crc": 2800920346,
+  "method": 8
+ },
+ {
+  "path": "__MACOSX/amos22/imagesVa/._amos_0346.nii.gz",
+  "offset": 22722426218,
+  "compressed": 93,
+  "size": 220,
+  "crc": 3308019511,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesVa/amos_0106.nii.gz",
+  "offset": 22722426432,
+  "compressed": 45648112,
+  "size": 45650775,
+  "crc": 941989882,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesVa/amos_0018.nii.gz",
+  "offset": 22768074654,
+  "compressed": 22982117,
+  "size": 22978263,
+  "crc": 651989725,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesVa/amos_0022.nii.gz",
+  "offset": 22791056881,
+  "compressed": 52090119,
+  "size": 52078881,
+  "crc": 3471353747,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesVa/amos_0041.nii.gz",
+  "offset": 22843147110,
+  "compressed": 17975649,
+  "size": 17973536,
+  "crc": 2736785099,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesVa/amos_0287.nii.gz",
+  "offset": 22861122869,
+  "compressed": 82004612,
+  "size": 81987671,
+  "crc": 2291860434,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesVa/amos_0399.nii.gz",
+  "offset": 22943127591,
+  "compressed": 51985213,
+  "size": 51973745,
+  "crc": 4129731906,
+  "method": 8
+ },
+ {
+  "path": "__MACOSX/amos22/imagesVa/._amos_0399.nii.gz",
+  "offset": 22995112914,
+  "compressed": 93,
+  "size": 220,
+  "crc": 3308019511,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesVa/amos_0333.nii.gz",
+  "offset": 22995113128,
+  "compressed": 58209925,
+  "size": 58195657,
+  "crc": 3875015866,
+  "method": 8
+ },
+ {
+  "path": "__MACOSX/amos22/imagesVa/._amos_0333.nii.gz",
+  "offset": 23053323163,
+  "compressed": 93,
+  "size": 220,
+  "crc": 3308019511,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesVa/amos_0562.nii.gz",
+  "offset": 23053323377,
+  "compressed": 6772711,
+  "size": 6770799,
+  "crc": 280855414,
+  "method": 8
+ },
+ {
+  "path": "__MACOSX/amos22/imagesVa/._amos_0562.nii.gz",
+  "offset": 23060096198,
+  "compressed": 93,
+  "size": 220,
+  "crc": 4278578820,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesVa/amos_0233.nii.gz",
+  "offset": 23060096412,
+  "compressed": 89661324,
+  "size": 89640254,
+  "crc": 3463657382,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesVa/amos_0250.nii.gz",
+  "offset": 23149757846,
+  "compressed": 81517475,
+  "size": 81497422,
+  "crc": 536003233,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesVa/amos_0342.nii.gz",
+  "offset": 23231275431,
+  "compressed": 34556057,
+  "size": 34549538,
+  "crc": 3667175683,
+  "method": 8
+ },
+ {
+  "path": "__MACOSX/amos22/imagesVa/._amos_0342.nii.gz",
+  "offset": 23265831598,
+  "compressed": 110,
+  "size": 220,
+  "crc": 901368151,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesVa/amos_0546.nii.gz",
+  "offset": 23265831829,
+  "compressed": 14371290,
+  "size": 14371845,
+  "crc": 2394883698,
+  "method": 8
+ },
+ {
+  "path": "__MACOSX/amos22/imagesVa/._amos_0546.nii.gz",
+  "offset": 23280203229,
+  "compressed": 93,
+  "size": 220,
+  "crc": 4278578820,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesVa/amos_0309.nii.gz",
+  "offset": 23280203443,
+  "compressed": 66933101,
+  "size": 66917971,
+  "crc": 3173863910,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesVa/amos_0278.nii.gz",
+  "offset": 23347136654,
+  "compressed": 70946041,
+  "size": 70925916,
+  "crc": 1871756475,
+  "method": 8
+ },
+ {
+  "path": "__MACOSX/amos22/imagesVa/._amos_0278.nii.gz",
+  "offset": 23418082805,
+  "compressed": 93,
+  "size": 220,
+  "crc": 2924089568,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesVa/amos_0223.nii.gz",
+  "offset": 23418083019,
+  "compressed": 61144485,
+  "size": 61127229,
+  "crc": 37210604,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesVa/amos_0572.nii.gz",
+  "offset": 23479227614,
+  "compressed": 12560348,
+  "size": 12570879,
+  "crc": 598027319,
+  "method": 8
+ },
+ {
+  "path": "__MACOSX/amos22/imagesVa/._amos_0572.nii.gz",
+  "offset": 23491788072,
+  "compressed": 93,
+  "size": 220,
+  "crc": 4278578820,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesVa/amos_0323.nii.gz",
+  "offset": 23491788286,
+  "compressed": 64857329,
+  "size": 64841285,
+  "crc": 218578697,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesVa/amos_0194.nii.gz",
+  "offset": 23556645725,
+  "compressed": 36270508,
+  "size": 36262017,
+  "crc": 942892503,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesVa/amos_0352.nii.gz",
+  "offset": 23592916343,
+  "compressed": 24266909,
+  "size": 24262797,
+  "crc": 552856135,
+  "method": 8
+ },
+ {
+  "path": "__MACOSX/amos22/imagesVa/._amos_0352.nii.gz",
+  "offset": 23617183362,
+  "compressed": 93,
+  "size": 220,
+  "crc": 3308019511,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesVa/amos_0364.nii.gz",
+  "offset": 23617183576,
+  "compressed": 59223898,
+  "size": 59208930,
+  "crc": 1773495520,
+  "method": 8
+ },
+ {
+  "path": "__MACOSX/amos22/imagesVa/._amos_0364.nii.gz",
+  "offset": 23676407584,
+  "compressed": 93,
+  "size": 220,
+  "crc": 3308019511,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesVa/amos_0219.nii.gz",
+  "offset": 23676407798,
+  "compressed": 59546270,
+  "size": 59530744,
+  "crc": 3431618610,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesVa/amos_0207.nii.gz",
+  "offset": 23735954178,
+  "compressed": 81973356,
+  "size": 81955972,
+  "crc": 3400123055,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesVa/amos_0556.nii.gz",
+  "offset": 23817927644,
+  "compressed": 3920188,
+  "size": 3919104,
+  "crc": 4110729889,
+  "method": 8
+ },
+ {
+  "path": "__MACOSX/amos22/imagesVa/._amos_0556.nii.gz",
+  "offset": 23821847942,
+  "compressed": 93,
+  "size": 220,
+  "crc": 4278578820,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesVa/amos_0368.nii.gz",
+  "offset": 23821848156,
+  "compressed": 40536677,
+  "size": 40526967,
+  "crc": 2014714509,
+  "method": 8
+ },
+ {
+  "path": "__MACOSX/amos22/imagesVa/._amos_0368.nii.gz",
+  "offset": 23862384943,
+  "compressed": 110,
+  "size": 220,
+  "crc": 355940206,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesVa/amos_0544.nii.gz",
+  "offset": 23862385174,
+  "compressed": 11415699,
+  "size": 11430009,
+  "crc": 773183047,
+  "method": 8
+ },
+ {
+  "path": "__MACOSX/amos22/imagesVa/._amos_0544.nii.gz",
+  "offset": 23873800983,
+  "compressed": 93,
+  "size": 220,
+  "crc": 4278578820,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesVa/amos_0008.nii.gz",
+  "offset": 23873801197,
+  "compressed": 49153794,
+  "size": 49146410,
+  "crc": 2330048829,
+  "method": 8
+ },
+ {
+  "path": "__MACOSX/amos22/imagesVa/._amos_0008.nii.gz",
+  "offset": 23922955101,
+  "compressed": 93,
+  "size": 220,
+  "crc": 4278578820,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesVa/amos_0108.nii.gz",
+  "offset": 23922955315,
+  "compressed": 24191545,
+  "size": 24190043,
+  "crc": 542816163,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesVa/amos_0167.nii.gz",
+  "offset": 23947146970,
+  "compressed": 20363407,
+  "size": 20360634,
+  "crc": 3597000649,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesVa/amos_0581.nii.gz",
+  "offset": 23967510487,
+  "compressed": 14090833,
+  "size": 14095234,
+  "crc": 2363313056,
+  "method": 8
+ },
+ {
+  "path": "__MACOSX/amos22/imagesVa/._amos_0581.nii.gz",
+  "offset": 23981601430,
+  "compressed": 93,
+  "size": 220,
+  "crc": 4278578820,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesVa/amos_0051.nii.gz",
+  "offset": 23981601644,
+  "compressed": 20788712,
+  "size": 20784473,
+  "crc": 1736067815,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesVa/amos_0132.nii.gz",
+  "offset": 24002390466,
+  "compressed": 27395956,
+  "size": 27393965,
+  "crc": 3234410100,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesVa/amos_0385.nii.gz",
+  "offset": 24029786532,
+  "compressed": 42206905,
+  "size": 42210467,
+  "crc": 3930465223,
+  "method": 8
+ },
+ {
+  "path": "__MACOSX/amos22/imagesVa/._amos_0385.nii.gz",
+  "offset": 24071993547,
+  "compressed": 93,
+  "size": 220,
+  "crc": 3308019511,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesVa/amos_0032.nii.gz",
+  "offset": 24071993761,
+  "compressed": 25965161,
+  "size": 25958941,
+  "crc": 4098199104,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesVa/amos_0289.nii.gz",
+  "offset": 24097959032,
+  "compressed": 62301556,
+  "size": 62285248,
+  "crc": 1410270016,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesVa/amos_0397.nii.gz",
+  "offset": 24160260698,
+  "compressed": 41963873,
+  "size": 41954533,
+  "crc": 1295076157,
+  "method": 8
+ },
+ {
+  "path": "__MACOSX/amos22/imagesVa/._amos_0397.nii.gz",
+  "offset": 24202224681,
+  "compressed": 93,
+  "size": 220,
+  "crc": 3308019511,
+  "method": 8
+ },
+ {
+  "path": "amos22/imagesVa/amos_0120.nii.gz",
+  "offset": 24202224895,
+  "compressed": 20592705,
+  "size": 20587973,
+  "crc": 3687417710,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsVa/amos_0013.nii.gz",
+  "offset": 24222817710,
+  "compressed": 50460,
+  "size": 91674,
+  "crc": 1742514844,
+  "method": 8
+ },
+ {
+  "path": "__MACOSX/amos22/labelsVa/._amos_0013.nii.gz",
+  "offset": 24222868280,
+  "compressed": 109,
+  "size": 210,
+  "crc": 2818760342,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsVa/amos_0070.nii.gz",
+  "offset": 24222868510,
+  "compressed": 108213,
+  "size": 227725,
+  "crc": 2233809486,
+  "method": 8
+ },
+ {
+  "path": "__MACOSX/amos22/labelsVa/._amos_0070.nii.gz",
+  "offset": 24222976833,
+  "compressed": 153,
+  "size": 310,
+  "crc": 1806501199,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsVa/amos_0292.nii.gz",
+  "offset": 24222977107,
+  "compressed": 64093,
+  "size": 92136,
+  "crc": 2330082241,
+  "method": 8
+ },
+ {
+  "path": "__MACOSX/amos22/labelsVa/._amos_0292.nii.gz",
+  "offset": 24223041310,
+  "compressed": 153,
+  "size": 310,
+  "crc": 1806501199,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsVa/amos_0280.nii.gz",
+  "offset": 24223041584,
+  "compressed": 124628,
+  "size": 173828,
+  "crc": 1316761812,
+  "method": 8
+ },
+ {
+  "path": "__MACOSX/amos22/labelsVa/._amos_0280.nii.gz",
+  "offset": 24223166322,
+  "compressed": 153,
+  "size": 310,
+  "crc": 1806501199,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsVa/amos_0029.nii.gz",
+  "offset": 24223166596,
+  "compressed": 65992,
+  "size": 134066,
+  "crc": 1482324910,
+  "method": 8
+ },
+ {
+  "path": "__MACOSX/amos22/labelsVa/._amos_0029.nii.gz",
+  "offset": 24223232698,
+  "compressed": 153,
+  "size": 310,
+  "crc": 1806501199,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsVa/amos_0334.nii.gz",
+  "offset": 24223232972,
+  "compressed": 80613,
+  "size": 143228,
+  "crc": 1780326189,
+  "method": 8
+ },
+ {
+  "path": "__MACOSX/amos22/labelsVa/._amos_0334.nii.gz",
+  "offset": 24223313695,
+  "compressed": 188,
+  "size": 310,
+  "crc": 1613303764,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsVa/amos_0257.nii.gz",
+  "offset": 24223314004,
+  "compressed": 92268,
+  "size": 146436,
+  "crc": 2064394865,
+  "method": 8
+ },
+ {
+  "path": "__MACOSX/amos22/labelsVa/._amos_0257.nii.gz",
+  "offset": 24223406382,
+  "compressed": 153,
+  "size": 310,
+  "crc": 1806501199,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsVa/amos_0357.nii.gz",
+  "offset": 24223406656,
+  "compressed": 168682,
+  "size": 260162,
+  "crc": 2579326991,
+  "method": 8
+ },
+ {
+  "path": "__MACOSX/amos22/labelsVa/._amos_0357.nii.gz",
+  "offset": 24223575448,
+  "compressed": 188,
+  "size": 310,
+  "crc": 1613303764,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsVa/amos_0326.nii.gz",
+  "offset": 24223575757,
+  "compressed": 85713,
+  "size": 149339,
+  "crc": 1458553319,
+  "method": 8
+ },
+ {
+  "path": "__MACOSX/amos22/labelsVa/._amos_0326.nii.gz",
+  "offset": 24223661580,
+  "compressed": 153,
+  "size": 310,
+  "crc": 1806501199,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsVa/amos_0191.nii.gz",
+  "offset": 24223661854,
+  "compressed": 93506,
+  "size": 148980,
+  "crc": 3919127732,
+  "method": 8
+ },
+ {
+  "path": "__MACOSX/amos22/labelsVa/._amos_0191.nii.gz",
+  "offset": 24223755470,
+  "compressed": 153,
+  "size": 310,
+  "crc": 1806501199,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsVa/amos_0238.nii.gz",
+  "offset": 24223755744,
+  "compressed": 195368,
+  "size": 316024,
+  "crc": 3151518951,
+  "method": 8
+ },
+ {
+  "path": "__MACOSX/amos22/labelsVa/._amos_0238.nii.gz",
+  "offset": 24223951222,
+  "compressed": 153,
+  "size": 310,
+  "crc": 1806501199,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsVa/amos_0310.nii.gz",
+  "offset": 24223951496,
+  "compressed": 171837,
+  "size": 255290,
+  "crc": 1981472362,
+  "method": 8
+ },
+ {
+  "path": "__MACOSX/amos22/labelsVa/._amos_0310.nii.gz",
+  "offset": 24224123443,
+  "compressed": 153,
+  "size": 310,
+  "crc": 1806501199,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsVa/amos_0373.nii.gz",
+  "offset": 24224123717,
+  "compressed": 88078,
+  "size": 191313,
+  "crc": 949534700,
+  "method": 8
+ },
+ {
+  "path": "__MACOSX/amos22/labelsVa/._amos_0373.nii.gz",
+  "offset": 24224211905,
+  "compressed": 153,
+  "size": 310,
+  "crc": 1806501199,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsVa/amos_0553.nii.gz",
+  "offset": 24224212179,
+  "compressed": 59332,
+  "size": 72138,
+  "crc": 1768903939,
+  "method": 8
+ },
+ {
+  "path": "__MACOSX/amos22/labelsVa/._amos_0553.nii.gz",
+  "offset": 24224271621,
+  "compressed": 153,
+  "size": 310,
+  "crc": 1806501199,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsVa/amos_0202.nii.gz",
+  "offset": 24224271895,
+  "compressed": 60034,
+  "size": 83218,
+  "crc": 4118061372,
+  "method": 8
+ },
+ {
+  "path": "__MACOSX/amos22/labelsVa/._amos_0202.nii.gz",
+  "offset": 24224332039,
+  "compressed": 153,
+  "size": 310,
+  "crc": 1806501199,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsVa/amos_0247.nii.gz",
+  "offset": 24224332313,
+  "compressed": 157416,
+  "size": 248325,
+  "crc": 2667269437,
+  "method": 8
+ },
+ {
+  "path": "__MACOSX/amos22/labelsVa/._amos_0247.nii.gz",
+  "offset": 24224489839,
+  "compressed": 153,
+  "size": 310,
+  "crc": 1806501199,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsVa/amos_0575.nii.gz",
+  "offset": 24224490113,
+  "compressed": 90327,
+  "size": 103410,
+  "crc": 2988212461,
+  "method": 8
+ },
+ {
+  "path": "__MACOSX/amos22/labelsVa/._amos_0575.nii.gz",
+  "offset": 24224580550,
+  "compressed": 153,
+  "size": 310,
+  "crc": 1806501199,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsVa/amos_0255.nii.gz",
+  "offset": 24224580824,
+  "compressed": 157877,
+  "size": 308147,
+  "crc": 236912840,
+  "method": 8
+ },
+ {
+  "path": "__MACOSX/amos22/labelsVa/._amos_0255.nii.gz",
+  "offset": 24224738811,
+  "compressed": 153,
+  "size": 310,
+  "crc": 1806501199,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsVa/amos_0228.nii.gz",
+  "offset": 24224739085,
+  "compressed": 168426,
+  "size": 258266,
+  "crc": 4130823608,
+  "method": 8
+ },
+ {
+  "path": "__MACOSX/amos22/labelsVa/._amos_0228.nii.gz",
+  "offset": 24224907621,
+  "compressed": 153,
+  "size": 310,
+  "crc": 1806501199,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsVa/amos_0328.nii.gz",
+  "offset": 24224907895,
+  "compressed": 71876,
+  "size": 105476,
+  "crc": 1344759661,
+  "method": 8
+ },
+ {
+  "path": "__MACOSX/amos22/labelsVa/._amos_0328.nii.gz",
+  "offset": 24224979881,
+  "compressed": 170,
+  "size": 310,
+  "crc": 3907180133,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsVa/amos_0363.nii.gz",
+  "offset": 24224980172,
+  "compressed": 60546,
+  "size": 104836,
+  "crc": 1448181955,
+  "method": 8
+ },
+ {
+  "path": "__MACOSX/amos22/labelsVa/._amos_0363.nii.gz",
+  "offset": 24225040828,
+  "compressed": 153,
+  "size": 310,
+  "crc": 1806501199,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsVa/amos_0200.nii.gz",
+  "offset": 24225041102,
+  "compressed": 49132,
+  "size": 82549,
+  "crc": 833701446,
+  "method": 8
+ },
+ {
+  "path": "__MACOSX/amos22/labelsVa/._amos_0200.nii.gz",
+  "offset": 24225090344,
+  "compressed": 153,
+  "size": 310,
+  "crc": 1806501199,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsVa/amos_0598.nii.gz",
+  "offset": 24225090618,
+  "compressed": 69983,
+  "size": 94962,
+  "crc": 3949264767,
+  "method": 8
+ },
+ {
+  "path": "__MACOSX/amos22/labelsVa/._amos_0598.nii.gz",
+  "offset": 24225160711,
+  "compressed": 153,
+  "size": 310,
+  "crc": 1806501199,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsVa/amos_0056.nii.gz",
+  "offset": 24225160985,
+  "compressed": 82763,
+  "size": 193250,
+  "crc": 3158602884,
+  "method": 8
+ },
+ {
+  "path": "__MACOSX/amos22/labelsVa/._amos_0056.nii.gz",
+  "offset": 24225243858,
+  "compressed": 153,
+  "size": 310,
+  "crc": 1806501199,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsVa/amos_0144.nii.gz",
+  "offset": 24225244132,
+  "compressed": 49862,
+  "size": 84719,
+  "crc": 2374763075,
+  "method": 8
+ },
+ {
+  "path": "__MACOSX/amos22/labelsVa/._amos_0144.nii.gz",
+  "offset": 24225294104,
+  "compressed": 153,
+  "size": 310,
+  "crc": 1806501199,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsVa/amos_0290.nii.gz",
+  "offset": 24225294378,
+  "compressed": 146867,
+  "size": 205460,
+  "crc": 1778209981,
+  "method": 8
+ },
+ {
+  "path": "__MACOSX/amos22/labelsVa/._amos_0290.nii.gz",
+  "offset": 24225441355,
+  "compressed": 153,
+  "size": 310,
+  "crc": 1806501199,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsVa/amos_0308.nii.gz",
+  "offset": 24225441629,
+  "compressed": 65648,
+  "size": 88003,
+  "crc": 2668588284,
+  "method": 8
+ },
+ {
+  "path": "__MACOSX/amos22/labelsVa/._amos_0308.nii.gz",
+  "offset": 24225507387,
+  "compressed": 153,
+  "size": 310,
+  "crc": 1806501199,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsVa/amos_0559.nii.gz",
+  "offset": 24225507661,
+  "compressed": 44546,
+  "size": 49794,
+  "crc": 13457097,
+  "method": 8
+ },
+ {
+  "path": "__MACOSX/amos22/labelsVa/._amos_0559.nii.gz",
+  "offset": 24225552317,
+  "compressed": 153,
+  "size": 310,
+  "crc": 1806501199,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsVa/amos_0208.nii.gz",
+  "offset": 24225552591,
+  "compressed": 155343,
+  "size": 217850,
+  "crc": 3213009436,
+  "method": 8
+ },
+ {
+  "path": "__MACOSX/amos22/labelsVa/._amos_0208.nii.gz",
+  "offset": 24225708044,
+  "compressed": 153,
+  "size": 310,
+  "crc": 1806501199,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsVa/amos_0316.nii.gz",
+  "offset": 24225708318,
+  "compressed": 155760,
+  "size": 278631,
+  "crc": 3658364619,
+  "method": 8
+ },
+ {
+  "path": "__MACOSX/amos22/labelsVa/._amos_0316.nii.gz",
+  "offset": 24225864188,
+  "compressed": 153,
+  "size": 310,
+  "crc": 1806501199,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsVa/amos_0547.nii.gz",
+  "offset": 24225864462,
+  "compressed": 47526,
+  "size": 54403,
+  "crc": 3262761605,
+  "method": 8
+ },
+ {
+  "path": "__MACOSX/amos22/labelsVa/._amos_0547.nii.gz",
+  "offset": 24225912098,
+  "compressed": 153,
+  "size": 310,
+  "crc": 1806501199,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsVa/amos_0216.nii.gz",
+  "offset": 24225912372,
+  "compressed": 159643,
+  "size": 295529,
+  "crc": 1480431248,
+  "method": 8
+ },
+ {
+  "path": "__MACOSX/amos22/labelsVa/._amos_0216.nii.gz",
+  "offset": 24226072125,
+  "compressed": 109,
+  "size": 210,
+  "crc": 2818760342,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsVa/amos_0204.nii.gz",
+  "offset": 24226072355,
+  "compressed": 157254,
+  "size": 271914,
+  "crc": 1914690199,
+  "method": 8
+ },
+ {
+  "path": "__MACOSX/amos22/labelsVa/._amos_0204.nii.gz",
+  "offset": 24226229719,
+  "compressed": 153,
+  "size": 310,
+  "crc": 1806501199,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsVa/amos_0304.nii.gz",
+  "offset": 24226229993,
+  "compressed": 130833,
+  "size": 180540,
+  "crc": 932722822,
+  "method": 8
+ },
+ {
+  "path": "__MACOSX/amos22/labelsVa/._amos_0304.nii.gz",
+  "offset": 24226360936,
+  "compressed": 153,
+  "size": 310,
+  "crc": 1806501199,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsVa/amos_0085.nii.gz",
+  "offset": 24226361210,
+  "compressed": 57246,
+  "size": 120491,
+  "crc": 3868741639,
+  "method": 8
+ },
+ {
+  "path": "__MACOSX/amos22/labelsVa/._amos_0085.nii.gz",
+  "offset": 24226418566,
+  "compressed": 109,
+  "size": 210,
+  "crc": 2818760342,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsVa/amos_0563.nii.gz",
+  "offset": 24226418796,
+  "compressed": 85487,
+  "size": 121063,
+  "crc": 3775871295,
+  "method": 8
+ },
+ {
+  "path": "__MACOSX/amos22/labelsVa/._amos_0563.nii.gz",
+  "offset": 24226504393,
+  "compressed": 153,
+  "size": 310,
+  "crc": 1806501199,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsVa/amos_0189.nii.gz",
+  "offset": 24226504667,
+  "compressed": 88147,
+  "size": 138624,
+  "crc": 531437110,
+  "method": 8
+ },
+ {
+  "path": "__MACOSX/amos22/labelsVa/._amos_0189.nii.gz",
+  "offset": 24226592924,
+  "compressed": 153,
+  "size": 310,
+  "crc": 1806501199,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsVa/amos_0140.nii.gz",
+  "offset": 24226593198,
+  "compressed": 87627,
+  "size": 204186,
+  "crc": 3544755338,
+  "method": 8
+ },
+ {
+  "path": "__MACOSX/amos22/labelsVa/._amos_0140.nii.gz",
+  "offset": 24226680935,
+  "compressed": 153,
+  "size": 310,
+  "crc": 1806501199,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsVa/amos_0040.nii.gz",
+  "offset": 24226681209,
+  "compressed": 61951,
+  "size": 112510,
+  "crc": 1122551359,
+  "method": 8
+ },
+ {
+  "path": "__MACOSX/amos22/labelsVa/._amos_0040.nii.gz",
+  "offset": 24226743270,
+  "compressed": 153,
+  "size": 310,
+  "crc": 1806501199,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsVa/amos_0123.nii.gz",
+  "offset": 24226743544,
+  "compressed": 63035,
+  "size": 121633,
+  "crc": 1215092279,
+  "method": 8
+ },
+ {
+  "path": "__MACOSX/amos22/labelsVa/._amos_0123.nii.gz",
+  "offset": 24226806689,
+  "compressed": 153,
+  "size": 310,
+  "crc": 1806501199,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsVa/amos_0286.nii.gz",
+  "offset": 24226806963,
+  "compressed": 143682,
+  "size": 210767,
+  "crc": 2842275359,
+  "method": 8
+ },
+ {
+  "path": "__MACOSX/amos22/labelsVa/._amos_0286.nii.gz",
+  "offset": 24226950755,
+  "compressed": 153,
+  "size": 310,
+  "crc": 1806501199,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsVa/amos_0176.nii.gz",
+  "offset": 24226951029,
+  "compressed": 46657,
+  "size": 77815,
+  "crc": 1399208298,
+  "method": 8
+ },
+ {
+  "path": "__MACOSX/amos22/labelsVa/._amos_0176.nii.gz",
+  "offset": 24226997796,
+  "compressed": 153,
+  "size": 310,
+  "crc": 1806501199,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsVa/amos_0284.nii.gz",
+  "offset": 24226998070,
+  "compressed": 133723,
+  "size": 189816,
+  "crc": 2094487544,
+  "method": 8
+ },
+ {
+  "path": "__MACOSX/amos22/labelsVa/._amos_0284.nii.gz",
+  "offset": 24227131903,
+  "compressed": 153,
+  "size": 310,
+  "crc": 1806501199,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsVa/amos_0150.nii.gz",
+  "offset": 24227132177,
+  "compressed": 80242,
+  "size": 192251,
+  "crc": 2657265999,
+  "method": 8
+ },
+ {
+  "path": "__MACOSX/amos22/labelsVa/._amos_0150.nii.gz",
+  "offset": 24227212529,
+  "compressed": 153,
+  "size": 310,
+  "crc": 1806501199,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsVa/amos_0117.nii.gz",
+  "offset": 24227212803,
+  "compressed": 92341,
+  "size": 209505,
+  "crc": 1459771516,
+  "method": 8
+ },
+ {
+  "path": "__MACOSX/amos22/labelsVa/._amos_0117.nii.gz",
+  "offset": 24227305254,
+  "compressed": 153,
+  "size": 310,
+  "crc": 1806501199,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsVa/amos_0174.nii.gz",
+  "offset": 24227305528,
+  "compressed": 49640,
+  "size": 83050,
+  "crc": 3823866864,
+  "method": 8
+ },
+ {
+  "path": "__MACOSX/amos22/labelsVa/._amos_0174.nii.gz",
+  "offset": 24227355278,
+  "compressed": 153,
+  "size": 310,
+  "crc": 1806501199,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsVa/amos_0206.nii.gz",
+  "offset": 24227355552,
+  "compressed": 180927,
+  "size": 347702,
+  "crc": 214506584,
+  "method": 8
+ },
+ {
+  "path": "__MACOSX/amos22/labelsVa/._amos_0206.nii.gz",
+  "offset": 24227536589,
+  "compressed": 153,
+  "size": 310,
+  "crc": 1806501199,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsVa/amos_0218.nii.gz",
+  "offset": 24227536863,
+  "compressed": 110381,
+  "size": 159687,
+  "crc": 1713133419,
+  "method": 8
+ },
+ {
+  "path": "__MACOSX/amos22/labelsVa/._amos_0218.nii.gz",
+  "offset": 24227647354,
+  "compressed": 153,
+  "size": 310,
+  "crc": 1806501199,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsVa/amos_0549.nii.gz",
+  "offset": 24227647628,
+  "compressed": 60192,
+  "size": 71316,
+  "crc": 3517091907,
+  "method": 8
+ },
+ {
+  "path": "__MACOSX/amos22/labelsVa/._amos_0549.nii.gz",
+  "offset": 24227707930,
+  "compressed": 109,
+  "size": 210,
+  "crc": 2818760342,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsVa/amos_0318.nii.gz",
+  "offset": 24227708160,
+  "compressed": 62207,
+  "size": 108475,
+  "crc": 3215975264,
+  "method": 8
+ },
+ {
+  "path": "__MACOSX/amos22/labelsVa/._amos_0318.nii.gz",
+  "offset": 24227770477,
+  "compressed": 153,
+  "size": 310,
+  "crc": 1806501199,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsVa/amos_0365.nii.gz",
+  "offset": 24227770751,
+  "compressed": 61743,
+  "size": 114998,
+  "crc": 879335079,
+  "method": 8
+ },
+ {
+  "path": "__MACOSX/amos22/labelsVa/._amos_0365.nii.gz",
+  "offset": 24227832604,
+  "compressed": 153,
+  "size": 310,
+  "crc": 1806501199,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsVa/amos_0545.nii.gz",
+  "offset": 24227832878,
+  "compressed": 77080,
+  "size": 103331,
+  "crc": 2601981354,
+  "method": 8
+ },
+ {
+  "path": "__MACOSX/amos22/labelsVa/._amos_0545.nii.gz",
+  "offset": 24227910068,
+  "compressed": 109,
+  "size": 210,
+  "crc": 2818760342,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsVa/amos_0377.nii.gz",
+  "offset": 24227910298,
+  "compressed": 78359,
+  "size": 181120,
+  "crc": 3966701255,
+  "method": 8
+ },
+ {
+  "path": "__MACOSX/amos22/labelsVa/._amos_0377.nii.gz",
+  "offset": 24227988767,
+  "compressed": 153,
+  "size": 310,
+  "crc": 1806501199,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsVa/amos_0573.nii.gz",
+  "offset": 24227989041,
+  "compressed": 37866,
+  "size": 49605,
+  "crc": 2648733115,
+  "method": 8
+ },
+ {
+  "path": "__MACOSX/amos22/labelsVa/._amos_0573.nii.gz",
+  "offset": 24228027017,
+  "compressed": 153,
+  "size": 310,
+  "crc": 1806501199,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsVa/amos_0087.nii.gz",
+  "offset": 24228027291,
+  "compressed": 45340,
+  "size": 89749,
+  "crc": 3182113771,
+  "method": 8
+ },
+ {
+  "path": "__MACOSX/amos22/labelsVa/._amos_0087.nii.gz",
+  "offset": 24228072741,
+  "compressed": 153,
+  "size": 310,
+  "crc": 1806501199,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsVa/amos_0561.nii.gz",
+  "offset": 24228073015,
+  "compressed": 77275,
+  "size": 96153,
+  "crc": 3117558219,
+  "method": 8
+ },
+ {
+  "path": "__MACOSX/amos22/labelsVa/._amos_0561.nii.gz",
+  "offset": 24228150400,
+  "compressed": 153,
+  "size": 310,
+  "crc": 1806501199,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsVa/amos_0372.nii.gz",
+  "offset": 24228150674,
+  "compressed": 77191,
+  "size": 133064,
+  "crc": 3779484767,
+  "method": 8
+ },
+ {
+  "path": "__MACOSX/amos22/labelsVa/._amos_0372.nii.gz",
+  "offset": 24228227975,
+  "compressed": 153,
+  "size": 310,
+  "crc": 1806501199,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsVa/amos_0311.nii.gz",
+  "offset": 24228228249,
+  "compressed": 140109,
+  "size": 249697,
+  "crc": 2876132716,
+  "method": 8
+ },
+ {
+  "path": "__MACOSX/amos22/labelsVa/._amos_0311.nii.gz",
+  "offset": 24228368468,
+  "compressed": 153,
+  "size": 310,
+  "crc": 1806501199,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsVa/amos_0552.nii.gz",
+  "offset": 24228368742,
+  "compressed": 41433,
+  "size": 47467,
+  "crc": 1024387052,
+  "method": 8
+ },
+ {
+  "path": "__MACOSX/amos22/labelsVa/._amos_0552.nii.gz",
+  "offset": 24228410285,
+  "compressed": 153,
+  "size": 310,
+  "crc": 1806501199,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsVa/amos_0203.nii.gz",
+  "offset": 24228410559,
+  "compressed": 160504,
+  "size": 291684,
+  "crc": 4185555174,
+  "method": 8
+ },
+ {
+  "path": "__MACOSX/amos22/labelsVa/._amos_0203.nii.gz",
+  "offset": 24228571173,
+  "compressed": 153,
+  "size": 310,
+  "crc": 1806501199,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsVa/amos_0356.nii.gz",
+  "offset": 24228571447,
+  "compressed": 90391,
+  "size": 128534,
+  "crc": 2857554921,
+  "method": 8
+ },
+ {
+  "path": "__MACOSX/amos22/labelsVa/._amos_0356.nii.gz",
+  "offset": 24228661948,
+  "compressed": 153,
+  "size": 310,
+  "crc": 1806501199,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsVa/amos_0568.nii.gz",
+  "offset": 24228662222,
+  "compressed": 82904,
+  "size": 101947,
+  "crc": 4189018783,
+  "method": 8
+ },
+ {
+  "path": "__MACOSX/amos22/labelsVa/._amos_0568.nii.gz",
+  "offset": 24228745236,
+  "compressed": 153,
+  "size": 310,
+  "crc": 1806501199,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsVa/amos_0339.nii.gz",
+  "offset": 24228745510,
+  "compressed": 178371,
+  "size": 298053,
+  "crc": 1942560278,
+  "method": 8
+ },
+ {
+  "path": "__MACOSX/amos22/labelsVa/._amos_0339.nii.gz",
+  "offset": 24228923991,
+  "compressed": 225,
+  "size": 366,
+  "crc": 3321681021,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsVa/amos_0244.nii.gz",
+  "offset": 24228924337,
+  "compressed": 151379,
+  "size": 239865,
+  "crc": 268503668,
+  "method": 8
+ },
+ {
+  "path": "__MACOSX/amos22/labelsVa/._amos_0244.nii.gz",
+  "offset": 24229075826,
+  "compressed": 153,
+  "size": 310,
+  "crc": 1806501199,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsVa/amos_0344.nii.gz",
+  "offset": 24229076100,
+  "compressed": 149979,
+  "size": 230588,
+  "crc": 2914205636,
+  "method": 8
+ },
+ {
+  "path": "__MACOSX/amos22/labelsVa/._amos_0344.nii.gz",
+  "offset": 24229226189,
+  "compressed": 170,
+  "size": 310,
+  "crc": 3907180133,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsVa/amos_0576.nii.gz",
+  "offset": 24229226480,
+  "compressed": 51701,
+  "size": 58262,
+  "crc": 4166368700,
+  "method": 8
+ },
+ {
+  "path": "__MACOSX/amos22/labelsVa/._amos_0576.nii.gz",
+  "offset": 24229278291,
+  "compressed": 153,
+  "size": 310,
+  "crc": 1806501199,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsVa/amos_0090.nii.gz",
+  "offset": 24229278565,
+  "compressed": 44891,
+  "size": 92547,
+  "crc": 2805498342,
+  "method": 8
+ },
+ {
+  "path": "__MACOSX/amos22/labelsVa/._amos_0090.nii.gz",
+  "offset": 24229323566,
+  "compressed": 153,
+  "size": 310,
+  "crc": 1806501199,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsVa/amos_0293.nii.gz",
+  "offset": 24229323840,
+  "compressed": 212127,
+  "size": 293162,
+  "crc": 1965809808,
+  "method": 8
+ },
+ {
+  "path": "__MACOSX/amos22/labelsVa/._amos_0293.nii.gz",
+  "offset": 24229536077,
+  "compressed": 153,
+  "size": 310,
+  "crc": 1806501199,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsVa/amos_0128.nii.gz",
+  "offset": 24229536351,
+  "compressed": 101903,
+  "size": 215338,
+  "crc": 2703897309,
+  "method": 8
+ },
+ {
+  "path": "__MACOSX/amos22/labelsVa/._amos_0128.nii.gz",
+  "offset": 24229638364,
+  "compressed": 153,
+  "size": 310,
+  "crc": 1806501199,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsVa/amos_0155.nii.gz",
+  "offset": 24229638638,
+  "compressed": 56240,
+  "size": 90486,
+  "crc": 1273872157,
+  "method": 8
+ },
+ {
+  "path": "__MACOSX/amos22/labelsVa/._amos_0155.nii.gz",
+  "offset": 24229694988,
+  "compressed": 153,
+  "size": 310,
+  "crc": 1806501199,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsVa/amos_0136.nii.gz",
+  "offset": 24229695262,
+  "compressed": 58997,
+  "size": 119029,
+  "crc": 1091458593,
+  "method": 8
+ },
+ {
+  "path": "__MACOSX/amos22/labelsVa/._amos_0136.nii.gz",
+  "offset": 24229754369,
+  "compressed": 153,
+  "size": 310,
+  "crc": 1806501199,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsVa/amos_0063.nii.gz",
+  "offset": 24229754643,
+  "compressed": 56123,
+  "size": 111998,
+  "crc": 2463303030,
+  "method": 8
+ },
+ {
+  "path": "__MACOSX/amos22/labelsVa/._amos_0063.nii.gz",
+  "offset": 24229810876,
+  "compressed": 153,
+  "size": 310,
+  "crc": 1806501199,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsVa/amos_0112.nii.gz",
+  "offset": 24229811150,
+  "compressed": 65275,
+  "size": 122380,
+  "crc": 3208954260,
+  "method": 8
+ },
+ {
+  "path": "__MACOSX/amos22/labelsVa/._amos_0112.nii.gz",
+  "offset": 24229876535,
+  "compressed": 153,
+  "size": 310,
+  "crc": 1806501199,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsVa/amos_0034.nii.gz",
+  "offset": 24229876809,
+  "compressed": 48368,
+  "size": 99516,
+  "crc": 3543097486,
+  "method": 8
+ },
+ {
+  "path": "__MACOSX/amos22/labelsVa/._amos_0034.nii.gz",
+  "offset": 24229925287,
+  "compressed": 109,
+  "size": 210,
+  "crc": 2818760342,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsVa/amos_0283.nii.gz",
+  "offset": 24229925517,
+  "compressed": 167371,
+  "size": 286736,
+  "crc": 3478008432,
+  "method": 8
+ },
+ {
+  "path": "__MACOSX/amos22/labelsVa/._amos_0283.nii.gz",
+  "offset": 24230092998,
+  "compressed": 153,
+  "size": 310,
+  "crc": 1806501199,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsVa/amos_0157.nii.gz",
+  "offset": 24230093272,
+  "compressed": 42628,
+  "size": 66800,
+  "crc": 616125414,
+  "method": 8
+ },
+ {
+  "path": "__MACOSX/amos22/labelsVa/._amos_0157.nii.gz",
+  "offset": 24230136010,
+  "compressed": 153,
+  "size": 310,
+  "crc": 1806501199,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsVa/amos_0073.nii.gz",
+  "offset": 24230136284,
+  "compressed": 42057,
+  "size": 88900,
+  "crc": 29233213,
+  "method": 8
+ },
+ {
+  "path": "__MACOSX/amos22/labelsVa/._amos_0073.nii.gz",
+  "offset": 24230178451,
+  "compressed": 109,
+  "size": 210,
+  "crc": 2818760342,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsVa/amos_0061.nii.gz",
+  "offset": 24230178681,
+  "compressed": 46722,
+  "size": 86986,
+  "crc": 1197252619,
+  "method": 8
+ },
+ {
+  "path": "__MACOSX/amos22/labelsVa/._amos_0061.nii.gz",
+  "offset": 24230225513,
+  "compressed": 153,
+  "size": 310,
+  "crc": 1806501199,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsVa/amos_0550.nii.gz",
+  "offset": 24230225787,
+  "compressed": 75270,
+  "size": 110944,
+  "crc": 2604167777,
+  "method": 8
+ },
+ {
+  "path": "__MACOSX/amos22/labelsVa/._amos_0550.nii.gz",
+  "offset": 24230301167,
+  "compressed": 153,
+  "size": 310,
+  "crc": 1806501199,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsVa/amos_0313.nii.gz",
+  "offset": 24230301441,
+  "compressed": 145532,
+  "size": 210979,
+  "crc": 2864725656,
+  "method": 8
+ },
+ {
+  "path": "__MACOSX/amos22/labelsVa/._amos_0313.nii.gz",
+  "offset": 24230447083,
+  "compressed": 153,
+  "size": 310,
+  "crc": 1806501199,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsVa/amos_0325.nii.gz",
+  "offset": 24230447357,
+  "compressed": 139396,
+  "size": 199865,
+  "crc": 251791158,
+  "method": 8
+ },
+ {
+  "path": "__MACOSX/amos22/labelsVa/._amos_0325.nii.gz",
+  "offset": 24230586863,
+  "compressed": 153,
+  "size": 310,
+  "crc": 1806501199,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsVa/amos_0258.nii.gz",
+  "offset": 24230587137,
+  "compressed": 82402,
+  "size": 147340,
+  "crc": 628683592,
+  "method": 8
+ },
+ {
+  "path": "__MACOSX/amos22/labelsVa/._amos_0258.nii.gz",
+  "offset": 24230669649,
+  "compressed": 153,
+  "size": 310,
+  "crc": 1806501199,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsVa/amos_0409.nii.gz",
+  "offset": 24230669923,
+  "compressed": 69594,
+  "size": 164647,
+  "crc": 466496128,
+  "method": 8
+ },
+ {
+  "path": "__MACOSX/amos22/labelsVa/._amos_0409.nii.gz",
+  "offset": 24230739627,
+  "compressed": 153,
+  "size": 310,
+  "crc": 1806501199,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsVa/amos_0346.nii.gz",
+  "offset": 24230739901,
+  "compressed": 69923,
+  "size": 110715,
+  "crc": 3834892711,
+  "method": 8
+ },
+ {
+  "path": "__MACOSX/amos22/labelsVa/._amos_0346.nii.gz",
+  "offset": 24230809934,
+  "compressed": 109,
+  "size": 210,
+  "crc": 2818760342,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsVa/amos_0106.nii.gz",
+  "offset": 24230810164,
+  "compressed": 65096,
+  "size": 125538,
+  "crc": 1823621191,
+  "method": 8
+ },
+ {
+  "path": "__MACOSX/amos22/labelsVa/._amos_0106.nii.gz",
+  "offset": 24230875370,
+  "compressed": 153,
+  "size": 310,
+  "crc": 1806501199,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsVa/amos_0018.nii.gz",
+  "offset": 24230875644,
+  "compressed": 49907,
+  "size": 101871,
+  "crc": 3155554309,
+  "method": 8
+ },
+ {
+  "path": "__MACOSX/amos22/labelsVa/._amos_0018.nii.gz",
+  "offset": 24230925661,
+  "compressed": 153,
+  "size": 310,
+  "crc": 1806501199,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsVa/amos_0022.nii.gz",
+  "offset": 24230925935,
+  "compressed": 67657,
+  "size": 185988,
+  "crc": 1963119261,
+  "method": 8
+ },
+ {
+  "path": "__MACOSX/amos22/labelsVa/._amos_0022.nii.gz",
+  "offset": 24230993702,
+  "compressed": 153,
+  "size": 310,
+  "crc": 1806501199,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsVa/amos_0041.nii.gz",
+  "offset": 24230993976,
+  "compressed": 42535,
+  "size": 63520,
+  "crc": 1450765457,
+  "method": 8
+ },
+ {
+  "path": "__MACOSX/amos22/labelsVa/._amos_0041.nii.gz",
+  "offset": 24231036621,
+  "compressed": 109,
+  "size": 210,
+  "crc": 2818760342,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsVa/amos_0287.nii.gz",
+  "offset": 24231036851,
+  "compressed": 171561,
+  "size": 275732,
+  "crc": 835117084,
+  "method": 8
+ },
+ {
+  "path": "__MACOSX/amos22/labelsVa/._amos_0287.nii.gz",
+  "offset": 24231208522,
+  "compressed": 153,
+  "size": 310,
+  "crc": 1806501199,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsVa/amos_0399.nii.gz",
+  "offset": 24231208796,
+  "compressed": 86915,
+  "size": 137451,
+  "crc": 2730696344,
+  "method": 8
+ },
+ {
+  "path": "__MACOSX/amos22/labelsVa/._amos_0399.nii.gz",
+  "offset": 24231295821,
+  "compressed": 153,
+  "size": 310,
+  "crc": 1806501199,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsVa/amos_0333.nii.gz",
+  "offset": 24231296095,
+  "compressed": 130072,
+  "size": 241985,
+  "crc": 2196039728,
+  "method": 8
+ },
+ {
+  "path": "__MACOSX/amos22/labelsVa/._amos_0333.nii.gz",
+  "offset": 24231426277,
+  "compressed": 153,
+  "size": 310,
+  "crc": 1806501199,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsVa/amos_0562.nii.gz",
+  "offset": 24231426551,
+  "compressed": 71762,
+  "size": 82250,
+  "crc": 3243025259,
+  "method": 8
+ },
+ {
+  "path": "__MACOSX/amos22/labelsVa/._amos_0562.nii.gz",
+  "offset": 24231498423,
+  "compressed": 153,
+  "size": 310,
+  "crc": 1806501199,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsVa/amos_0233.nii.gz",
+  "offset": 24231498697,
+  "compressed": 167390,
+  "size": 254158,
+  "crc": 4115914038,
+  "method": 8
+ },
+ {
+  "path": "__MACOSX/amos22/labelsVa/._amos_0233.nii.gz",
+  "offset": 24231666197,
+  "compressed": 153,
+  "size": 310,
+  "crc": 1806501199,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsVa/amos_0250.nii.gz",
+  "offset": 24231666471,
+  "compressed": 152319,
+  "size": 233432,
+  "crc": 981759241,
+  "method": 8
+ },
+ {
+  "path": "__MACOSX/amos22/labelsVa/._amos_0250.nii.gz",
+  "offset": 24231818900,
+  "compressed": 153,
+  "size": 310,
+  "crc": 1806501199,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsVa/amos_0342.nii.gz",
+  "offset": 24231819174,
+  "compressed": 73128,
+  "size": 106448,
+  "crc": 833248852,
+  "method": 8
+ },
+ {
+  "path": "__MACOSX/amos22/labelsVa/._amos_0342.nii.gz",
+  "offset": 24231892412,
+  "compressed": 188,
+  "size": 310,
+  "crc": 1613303764,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsVa/amos_0546.nii.gz",
+  "offset": 24231892721,
+  "compressed": 97797,
+  "size": 132072,
+  "crc": 4220845088,
+  "method": 8
+ },
+ {
+  "path": "__MACOSX/amos22/labelsVa/._amos_0546.nii.gz",
+  "offset": 24231990628,
+  "compressed": 153,
+  "size": 310,
+  "crc": 1806501199,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsVa/amos_0309.nii.gz",
+  "offset": 24231990902,
+  "compressed": 144656,
+  "size": 211707,
+  "crc": 2186548255,
+  "method": 8
+ },
+ {
+  "path": "__MACOSX/amos22/labelsVa/._amos_0309.nii.gz",
+  "offset": 24232135668,
+  "compressed": 153,
+  "size": 310,
+  "crc": 1806501199,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsVa/amos_0278.nii.gz",
+  "offset": 24232135942,
+  "compressed": 173111,
+  "size": 301686,
+  "crc": 2492950320,
+  "method": 8
+ },
+ {
+  "path": "__MACOSX/amos22/labelsVa/._amos_0278.nii.gz",
+  "offset": 24232309163,
+  "compressed": 153,
+  "size": 310,
+  "crc": 1806501199,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsVa/amos_0223.nii.gz",
+  "offset": 24232309437,
+  "compressed": 166563,
+  "size": 228191,
+  "crc": 201809554,
+  "method": 8
+ },
+ {
+  "path": "__MACOSX/amos22/labelsVa/._amos_0223.nii.gz",
+  "offset": 24232476110,
+  "compressed": 153,
+  "size": 310,
+  "crc": 1806501199,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsVa/amos_0572.nii.gz",
+  "offset": 24232476384,
+  "compressed": 75026,
+  "size": 110834,
+  "crc": 1177139536,
+  "method": 8
+ },
+ {
+  "path": "__MACOSX/amos22/labelsVa/._amos_0572.nii.gz",
+  "offset": 24232551520,
+  "compressed": 153,
+  "size": 310,
+  "crc": 1806501199,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsVa/amos_0323.nii.gz",
+  "offset": 24232551794,
+  "compressed": 127381,
+  "size": 190582,
+  "crc": 3937625200,
+  "method": 8
+ },
+ {
+  "path": "__MACOSX/amos22/labelsVa/._amos_0323.nii.gz",
+  "offset": 24232679285,
+  "compressed": 153,
+  "size": 310,
+  "crc": 1806501199,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsVa/amos_0194.nii.gz",
+  "offset": 24232679559,
+  "compressed": 52667,
+  "size": 93557,
+  "crc": 3093428332,
+  "method": 8
+ },
+ {
+  "path": "__MACOSX/amos22/labelsVa/._amos_0194.nii.gz",
+  "offset": 24232732336,
+  "compressed": 150,
+  "size": 310,
+  "crc": 3345074317,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsVa/amos_0352.nii.gz",
+  "offset": 24232732607,
+  "compressed": 73010,
+  "size": 119107,
+  "crc": 3552737035,
+  "method": 8
+ },
+ {
+  "path": "__MACOSX/amos22/labelsVa/._amos_0352.nii.gz",
+  "offset": 24232805727,
+  "compressed": 153,
+  "size": 310,
+  "crc": 1806501199,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsVa/amos_0364.nii.gz",
+  "offset": 24232806001,
+  "compressed": 91375,
+  "size": 148352,
+  "crc": 2457115786,
+  "method": 8
+ },
+ {
+  "path": "__MACOSX/amos22/labelsVa/._amos_0364.nii.gz",
+  "offset": 24232897486,
+  "compressed": 153,
+  "size": 310,
+  "crc": 1806501199,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsVa/amos_0219.nii.gz",
+  "offset": 24232897760,
+  "compressed": 128335,
+  "size": 189821,
+  "crc": 2857260233,
+  "method": 8
+ },
+ {
+  "path": "__MACOSX/amos22/labelsVa/._amos_0219.nii.gz",
+  "offset": 24233026205,
+  "compressed": 153,
+  "size": 310,
+  "crc": 1806501199,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsVa/amos_0207.nii.gz",
+  "offset": 24233026479,
+  "compressed": 216159,
+  "size": 420590,
+  "crc": 2393020691,
+  "method": 8
+ },
+ {
+  "path": "__MACOSX/amos22/labelsVa/._amos_0207.nii.gz",
+  "offset": 24233242748,
+  "compressed": 153,
+  "size": 310,
+  "crc": 1806501199,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsVa/amos_0556.nii.gz",
+  "offset": 24233243022,
+  "compressed": 35903,
+  "size": 40668,
+  "crc": 3128391896,
+  "method": 8
+ },
+ {
+  "path": "__MACOSX/amos22/labelsVa/._amos_0556.nii.gz",
+  "offset": 24233279035,
+  "compressed": 153,
+  "size": 310,
+  "crc": 1806501199,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsVa/amos_0368.nii.gz",
+  "offset": 24233279309,
+  "compressed": 52730,
+  "size": 97046,
+  "crc": 2893667039,
+  "method": 8
+ },
+ {
+  "path": "__MACOSX/amos22/labelsVa/._amos_0368.nii.gz",
+  "offset": 24233332149,
+  "compressed": 153,
+  "size": 310,
+  "crc": 1806501199,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsVa/amos_0544.nii.gz",
+  "offset": 24233332423,
+  "compressed": 78868,
+  "size": 97435,
+  "crc": 75822607,
+  "method": 8
+ },
+ {
+  "path": "__MACOSX/amos22/labelsVa/._amos_0544.nii.gz",
+  "offset": 24233411401,
+  "compressed": 153,
+  "size": 310,
+  "crc": 1806501199,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsVa/amos_0008.nii.gz",
+  "offset": 24233411675,
+  "compressed": 61000,
+  "size": 175621,
+  "crc": 3504665823,
+  "method": 8
+ },
+ {
+  "path": "__MACOSX/amos22/labelsVa/._amos_0008.nii.gz",
+  "offset": 24233472785,
+  "compressed": 153,
+  "size": 310,
+  "crc": 1806501199,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsVa/amos_0108.nii.gz",
+  "offset": 24233473059,
+  "compressed": 68133,
+  "size": 125150,
+  "crc": 1171747791,
+  "method": 8
+ },
+ {
+  "path": "__MACOSX/amos22/labelsVa/._amos_0108.nii.gz",
+  "offset": 24233541302,
+  "compressed": 153,
+  "size": 310,
+  "crc": 1806501199,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsVa/amos_0167.nii.gz",
+  "offset": 24233541576,
+  "compressed": 55396,
+  "size": 78373,
+  "crc": 3339604486,
+  "method": 8
+ },
+ {
+  "path": "__MACOSX/amos22/labelsVa/._amos_0167.nii.gz",
+  "offset": 24233597082,
+  "compressed": 153,
+  "size": 310,
+  "crc": 1806501199,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsVa/amos_0581.nii.gz",
+  "offset": 24233597356,
+  "compressed": 92864,
+  "size": 111864,
+  "crc": 3487262553,
+  "method": 8
+ },
+ {
+  "path": "__MACOSX/amos22/labelsVa/._amos_0581.nii.gz",
+  "offset": 24233690330,
+  "compressed": 153,
+  "size": 310,
+  "crc": 1806501199,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsVa/amos_0051.nii.gz",
+  "offset": 24233690604,
+  "compressed": 49944,
+  "size": 95368,
+  "crc": 3381798988,
+  "method": 8
+ },
+ {
+  "path": "__MACOSX/amos22/labelsVa/._amos_0051.nii.gz",
+  "offset": 24233740658,
+  "compressed": 153,
+  "size": 310,
+  "crc": 1806501199,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsVa/amos_0132.nii.gz",
+  "offset": 24233740932,
+  "compressed": 38734,
+  "size": 72277,
+  "crc": 3660352185,
+  "method": 8
+ },
+ {
+  "path": "__MACOSX/amos22/labelsVa/._amos_0132.nii.gz",
+  "offset": 24233779776,
+  "compressed": 153,
+  "size": 310,
+  "crc": 1806501199,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsVa/amos_0385.nii.gz",
+  "offset": 24233780050,
+  "compressed": 68563,
+  "size": 167650,
+  "crc": 485098102,
+  "method": 8
+ },
+ {
+  "path": "__MACOSX/amos22/labelsVa/._amos_0385.nii.gz",
+  "offset": 24233848723,
+  "compressed": 153,
+  "size": 310,
+  "crc": 1806501199,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsVa/amos_0032.nii.gz",
+  "offset": 24233848997,
+  "compressed": 54534,
+  "size": 112288,
+  "crc": 2015926338,
+  "method": 8
+ },
+ {
+  "path": "__MACOSX/amos22/labelsVa/._amos_0032.nii.gz",
+  "offset": 24233903641,
+  "compressed": 153,
+  "size": 310,
+  "crc": 1806501199,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsVa/amos_0289.nii.gz",
+  "offset": 24233903915,
+  "compressed": 142697,
+  "size": 205688,
+  "crc": 314379755,
+  "method": 8
+ },
+ {
+  "path": "__MACOSX/amos22/labelsVa/._amos_0289.nii.gz",
+  "offset": 24234046722,
+  "compressed": 153,
+  "size": 310,
+  "crc": 1806501199,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsVa/amos_0397.nii.gz",
+  "offset": 24234046996,
+  "compressed": 79415,
+  "size": 169380,
+  "crc": 3276569061,
+  "method": 8
+ },
+ {
+  "path": "__MACOSX/amos22/labelsVa/._amos_0397.nii.gz",
+  "offset": 24234126521,
+  "compressed": 153,
+  "size": 310,
+  "crc": 1806501199,
+  "method": 8
+ },
+ {
+  "path": "amos22/labelsVa/amos_0120.nii.gz",
+  "offset": 24234126795,
+  "compressed": 64534,
+  "size": 110856,
+  "crc": 593676111,
+  "method": 8
+ },
+ {
+  "path": "__MACOSX/amos22/labelsVa/._amos_0120.nii.gz",
+  "offset": 24234191439,
+  "compressed": 153,
+  "size": 310,
+  "crc": 1806501199,
+  "method": 8
+ }
+]

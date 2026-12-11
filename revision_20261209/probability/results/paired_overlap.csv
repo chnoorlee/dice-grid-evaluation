@@ -1,0 +1,13 @@
+family,level,first,second,both,first_only,second_only,neither_native_eligible
+2x2x2,volume_label,nearest,probability,5418,5774,8597,116851
+2x2x2,volume_label,nearest,logit,4472,6720,12811,112637
+2x2x2,volume_label,probability,logit,8052,5963,9231,113394
+2x2x4,volume_label,nearest,probability,9876,8020,9899,108845
+2x2x4,volume_label,nearest,logit,8033,9863,14601,104143
+2x2x4,volume_label,probability,logit,11884,7891,10750,106115
+2x2x2,cohort,nearest,probability,0,0,0,192
+2x2x2,cohort,nearest,logit,0,0,0,192
+2x2x2,cohort,probability,logit,0,0,0,192
+2x2x4,cohort,nearest,probability,0,0,0,192
+2x2x4,cohort,nearest,logit,0,0,0,192
+2x2x4,cohort,probability,logit,0,0,0,192

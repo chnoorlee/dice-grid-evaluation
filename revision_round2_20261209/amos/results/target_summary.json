@@ -1,0 +1,20 @@
+{
+  "selected_ct_cases": 9,
+  "historical_reversal_targets": 9,
+  "both_native_masks_exact_matches": 0,
+  "all_reference_positive_organs_in_selected_cts": 107,
+  "target_outcomes": {
+    "nearest": {
+      "reversal": 9
+    },
+    "probability": {
+      "native-direction": 2,
+      "sampled-neutral": 2,
+      "reversal": 5
+    },
+    "logit": {
+      "reversal": 7,
+      "native-direction": 2
+    }
+  }
+}

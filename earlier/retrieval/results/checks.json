@@ -1,0 +1,9 @@
+{
+  "n": 530880,
+  "unique": 7584,
+  "max_score_or_gap_error": 6.206146707654625e-13,
+  "wrong": 0,
+  "hard_amos_patients": 189,
+  "hard_amos_median_fraction": 0.44612068965517243,
+  "uncertified_eligible_at_full": 0
+}

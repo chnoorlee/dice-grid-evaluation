@@ -1,0 +1,139 @@
+{
+  "reference_grid": {
+    "rows": 3572,
+    "eligible": 3449,
+    "reversed": 9,
+    "neutral": 38
+  },
+  "reference_reversed_labels": {
+    "left adrenal gland": 4,
+    "right adrenal gland": 3,
+    "gallbladder": 1,
+    "right kidney": 1
+  },
+  "2x": {
+    "rows": 14288,
+    "eligible": 13796,
+    "reversed": 382,
+    "neutral": 327,
+    "patients_with_reversals": 160,
+    "unique_reversed_pairs": 310,
+    "joint_among_reversed": 2,
+    "close_rows": 1336,
+    "joint_among_close": 8
+  },
+  "2x-2x-4x": {
+    "rows": 14288,
+    "eligible": 13796,
+    "reversed": 451,
+    "neutral": 346,
+    "patients_with_reversals": 189,
+    "unique_reversed_pairs": 351,
+    "joint_among_reversed": 3,
+    "close_rows": 1336,
+    "joint_among_close": 0
+  },
+  "MRI_cohort_2x2x2": {
+    "phases": 64,
+    "eligible_model_pairs": 3,
+    "phase_pair_tests": 192,
+    "strict_by_phase": 0
+  },
+  "MRI_cohort_2x2x4": {
+    "phases": 64,
+    "eligible_model_pairs": 3,
+    "phase_pair_tests": 192,
+    "strict_by_phase": 0
+  },
+  "amos_rev_completion": {
+    "n": 351,
+    "transferred": 447416,
+    "complete_encoding": 452507,
+    "extra_exchanges": 540
+  },
+  "hippocampus_completion": {
+    "n": 3000,
+    "transferred": 1265244,
+    "complete_encoding": 1181325,
+    "extra_exchanges": 5082
+  },
+  "retrieval": {
+    "disagreement_0": {
+      "n": 351,
+      "certified": 9,
+      "close_n": 122,
+      "close_certified": 1
+    },
+    "disagreement_25": {
+      "n": 351,
+      "certified": 55,
+      "close_n": 122,
+      "close_certified": 1
+    },
+    "paired_0": {
+      "n": 351,
+      "certified": 9,
+      "close_n": 122,
+      "close_certified": 1
+    },
+    "paired_25": {
+      "n": 351,
+      "certified": 66,
+      "close_n": 122,
+      "close_certified": 1
+    },
+    "random_0": {
+      "n": 351,
+      "certified": 9,
+      "close_n": 122,
+      "close_certified": 1
+    },
+    "random_25": {
+      "n": 351,
+      "certified": 16,
+      "close_n": 122,
+      "close_certified": 1
+    }
+  },
+  "MRI_bytes": {
+    "2x2x2_joint": 206312,
+    "2x2x2_marginal": 83599,
+    "2x2x2_native": 42297,
+    "2x2x4_joint": 142000,
+    "2x2x4_marginal": 62112,
+    "2x2x4_native": 42297
+  },
+  "MRI_decisions": [
+    {
+      "panel": "MRI",
+      "family": "2x2x2",
+      "n": 6,
+      "rows": 300,
+      "exact_decisive": 221,
+      "marginal": 0,
+      "joint": 0
+    },
+    {
+      "panel": "MRI",
+      "family": "2x2x4",
+      "n": 6,
+      "rows": 300,
+      "exact_decisive": 221,
+      "marginal": 0,
+      "joint": 0
+    }
+  ],
+  "invariants": {
+    "witness_Dice_gap_if_R_equals_A": 0.01,
+    "witness_Dice_gap_if_R_equals_B": -0.01
+  },
+  "source_files": [
+    "outputs/amos22_run/amos22_scores.csv",
+    "revision_20261208\\results\\phase_means.csv",
+    "revision_20261208\\results\\cost_rows.csv",
+    "revision_20261208\\results\\matched_cost_decisions.csv",
+    "utility_20261208\\results\\metadata.csv",
+    "utility_20261208\\results\\complete.csv",
+    "utility_20261208\\results\\shards\\AMOS_*.csv.gz"
+  ]
+}

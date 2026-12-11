@@ -1,0 +1,11 @@
+{
+  "source_record": "https://zenodo.org/records/22070005",
+  "source_record_license": "CC BY 4.0",
+  "outer_archive_url": "https://zenodo.org/records/22070005/files/Mindboggle101_release3.zip?download=1",
+  "outer_archive_size_bytes": 5232272873,
+  "member_path": "Mindboggle101_release3/Mindboggle101_volumes/Extra-18_volumes.tar.gz",
+  "member_crc32": "aa57840d",
+  "member_size_bytes": 732010650,
+  "local_member_sha256": "0346e3e78f9e79c2f0770e88aa9ac63aa94ee48c81d7ea6e3e059db0cfba4484",
+  "identity_check": "ZIP central-directory CRC-32 and exact byte length agree with the locally archived OSF release 3 cohort file. SHA-256 shown is calculated locally."
+}

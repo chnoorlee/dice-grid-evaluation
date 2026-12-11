@@ -1,0 +1,20 @@
+{
+  "frozen_at_utc": "2026-12-04T13:44:47.869Z",
+  "before_outcome_access": true,
+  "protocol_sha256": "2ee2a5a6cbd8deaffc3ac76e7e7ec222314e4fa70efeb8a44b42f68831a2cec9",
+  "checked_cohort_membership_sha256": "08307bdcc7213bfdc585edeb20f8eb12dc4fb6b18abfe1a5001fceaf2f4da270",
+  "official_amos_zip_md5": "67717b2a483ac0744c89c3016b7aaef7",
+  "official_scanner_metadata_md5": "524fdc33d32ca06b37ae4b5ff4ddf5f4",
+  "identified_labeled_ct_counts": {
+    "training": 200,
+    "validation": 100
+  },
+  "gzq2_clock_offset_seconds": 4150103,
+  "clock_anchor_remote_unix_seconds": 1792201235,
+  "clock_anchor_round_trip_ms": 352.4362,
+  "protocol_version": 2,
+  "supersedes_protocol_sha256": "6749ff421c4e22721fb1482426aefaac6000e44b6097bc4972434dfc7738ed99",
+  "supersedes_freeze_sha256": "3ac9eb953744e5b59c633b3348e0f15a037b0c13c162d92d6de2d8cda1e52b94",
+  "change_basis": "300 source headers were LAS before inference. Normalize Swin inputs to training/validation RAS axes, lock disjoint computational shards, and record sampled reference emptiness alongside unchanged primary endpoints.",
+  "outcome_exposure_at_amendment": "None. No AMOS22 prediction or execution lock existed on gzq2."
+}

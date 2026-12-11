@@ -1,0 +1,81 @@
+{
+  "enumeration": {
+    "total": 45040,
+    "strict": 14165,
+    "equal": 30875,
+    "groups": 5000
+  },
+  "all": {
+    "n": 3572,
+    "queries": 2658,
+    "cheaper": 2957,
+    "saved": 7111276,
+    "break_even": 2675.423626787058,
+    "paired": [
+      2626,
+      460745,
+      9744783
+    ],
+    "random": [
+      2242,
+      460745,
+      9666905
+    ],
+    "separate_priority": [
+      2410,
+      460745,
+      9463416
+    ],
+    "disagreement": [
+      2508,
+      460745,
+      9730819
+    ],
+    "marginal": [
+      2124,
+      649793,
+      9968243
+    ]
+  },
+  "reversed": {
+    "n": 351,
+    "queries": 540,
+    "cheaper": 147,
+    "saved": 5091,
+    "break_even": 9.427777777777777,
+    "paired": [
+      66,
+      30681,
+      367418
+    ],
+    "random": [
+      16,
+      30681,
+      360196
+    ],
+    "separate_priority": [
+      41,
+      30681,
+      348694
+    ],
+    "disagreement": [
+      55,
+      30681,
+      365739
+    ],
+    "marginal": [
+      27,
+      31583,
+      351966
+    ]
+  },
+  "MRI_shared": [
+    200,
+    200
+  ],
+  "Kvasir_shared": [
+    29,
+    100
+  ],
+  "max_individual_score_error": 2.220446049250313e-16
+}

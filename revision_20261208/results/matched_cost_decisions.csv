@@ -1,0 +1,9 @@
+panel,family,n,rows,exact_decisive,marginal,joint
+Kvasir,16x16,2,20,15,8,11
+Kvasir,16x16,4,120,99,57,70
+Kvasir,8x8,2,20,15,10,13
+Kvasir,8x8,4,120,99,72,82
+MRI,2x2x2,2,20,15,0,0
+MRI,2x2x2,6,300,221,0,0
+MRI,2x2x4,2,20,15,0,0
+MRI,2x2x4,6,300,221,0,0

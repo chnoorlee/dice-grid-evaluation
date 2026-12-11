@@ -1,0 +1,62 @@
+[
+  {
+    "case": "Afterthought-1",
+    "display_spacing_mm": 0.25,
+    "axial_z_mm": 28,
+    "coronal_y_mm": 23,
+    "intensity_low": 34.075803661346434,
+    "intensity_high": 188.6416233825684,
+    "extent_axial_mm": [
+      -64.0,
+      77.75,
+      -58.0,
+      109.75
+    ],
+    "extent_coronal_mm": [
+      -67.0,
+      76.75,
+      -26.0,
+      91.75
+    ]
+  },
+  {
+    "case": "Twins-2-1",
+    "display_spacing_mm": 0.25,
+    "axial_z_mm": 14,
+    "coronal_y_mm": -1,
+    "intensity_low": 140.4428790283203,
+    "intensity_high": 793.2034252929687,
+    "extent_axial_mm": [
+      -67.0,
+      67.75,
+      -77.0,
+      90.75
+    ],
+    "extent_coronal_mm": [
+      -70.0,
+      70.75,
+      -40.0,
+      77.75
+    ]
+  },
+  {
+    "case": "Twins-2-2",
+    "display_spacing_mm": 0.25,
+    "axial_z_mm": 7,
+    "coronal_y_mm": -3,
+    "intensity_low": 96.52445373535156,
+    "intensity_high": 496.6858428955079,
+    "extent_axial_mm": [
+      -70.0,
+      67.75,
+      -79.0,
+      84.75
+    ],
+    "extent_coronal_mm": [
+      -72.0,
+      69.75,
+      -49.0,
+      71.75
+    ]
+  }
+]

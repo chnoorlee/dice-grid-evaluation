@@ -1,0 +1,37 @@
+# Mindboggle-101 external analysis protocol
+
+This protocol was fixed before any Dice score was computed on the Mindboggle-101 predictions. It defines the cohort, the two candidate model families, the binary endpoints, the comparison grids, and the analysis. The predictions and the scoring are produced only after this file is hashed. No case is selected, excluded, or reweighted on the basis of prediction quality.
+
+## Cohort and independence
+
+The cohort is the official Mindboggle-101 release 3 (2019-04-03), archived at Zenodo record 22070005 (DOI 10.5281/zenodo.22070005). The volumetric T1 and label files were obtained from the MedOtter/Mindboggle-101 Hugging Face mirror at revision `d7f19a94c8d93488d345bd36a3fa41ef39f8c589`, which documents its derivation from the Zenodo release and carries the upstream CC BY-NC-SA 3.0 terms. The input manifest pins the SHA-256 digest of all 202 files. The release contains 101 native-space T1-weighted brain volumes from five source cohorts (NKI-RS-22, MMRR-21, NKI-TRT-20, OASIS-TRT-20, Extra-18) with manual Desikan-Killiany-Tourville (DKT31) cortical labels. The data are independent of UltraCortex and of both candidate models. The release includes repeat sessions in the NKI-TRT-20 and OASIS-TRT-20 cohorts; the released labeled volume is the source unit. A sensitivity analysis restricted to the three single-session cohorts (NKI-RS-22, MMRR-21, Extra-18; 61 volumes) is reported separately.
+
+Each subject contributes `t1weighted.nii.gz` and `labels.DKT31.manual.nii.gz` in native space. The T1 and label affines must agree to within $10^{-4}$ mm and their shapes must match. Labels are stored as float32 and are cast to integers only after checking that every value is finite and integral. A subject is excluded only if the T1 or label is missing, the affines disagree, the label contains an unsupported value, the reference cortex is empty for either hemisphere, or the affine frame fails the checks below. Exclusions are counted and reported; they are not replaced.
+
+FastSurfer writes its segmentation on an axis-aligned conformed grid. Three native references (Afterthought-1, Twins-2-1, and Twins-2-2) have a rotated native frame relative to that grid, so the signed-axis-permutation check fails before any Dice score is computed. These three volumes are excluded from the paired analysis, which therefore contains 98 volumes. SynthSeg predictions for the three excluded volumes are retained but are not scored because the analysis is paired.
+
+## Binary endpoints
+
+The reference left cortex is the union of the 31 valid left DKT31 parcel codes (1002, 1003, 1005-1031, 1034, 1035). The reference right cortex is the union of the corresponding right codes (2002, 2003, 2005-2031, 2034, 2035). Other integer values, including stray aseg codes and 1000/1001/2000/2001/1004/2004, are background. The two hemispheres are separate binary endpoints. A missing candidate label is scored as an empty mask. The union definition matches the cortical-ribbon reduction used by the candidate pipelines, so the endpoint is the manually labeled cortex rather than an arbitrary parcel subset.
+
+## Candidate models
+
+Candidate A is SynthSeg v1.0, inferred with the public SynthSeg source at commit `2a2aa3bbfccb83f8253a51ca8b329b9938a2646d` and the released `synthseg_1.0.h5` checkpoint (SHA-256 `7d2e32d298fe38dc51ea38e6a8e8fc5c665d56b63cddb409e8b199535f8b5298`), using the official `--v1` configuration. Candidate B is FastSurfer v2.6.1 (tag `v2.6.1`, commit `6fa0b027267b9557414d23d8986b3aaf1e22022c`) with the released FastSurferVINN v2.0.0 weights (`aparc_vinn_{axial,coronal,sagittal}_v2.0.0.pkl`), run with `run_fastsurfer.sh --seg_only --no_cc --no_cereb --no_hypothal`. FastSurfer's `aseg.auto_noCCseg.mgz` is converted to NIfTI with its written affine and the voxel values are checked to be integers; labels 3 and 42 are the candidate cortex. No candidate output is resampled, smoothed, thresholded, or edited by the evaluator. The native prediction files and their affines are retained.
+
+The two candidates belong to different model families: SynthSeg is a contrast-agnostic TensorFlow/Keras segmentation network trained on synthetic intensities; FastSurferVINN is a PyTorch multi-view CNN trained on FreeSurfer labels. Both are applied with their official preprocessing and postprocessing. FastSurfer was executed with PyTorch 2.8.0 and CUDA 12.8 because the host driver supports CUDA 12.8; the released code and weights are unchanged, and the run log records FastSurfer's numerical fingerprint. SynthSeg was executed with TensorFlow 2.21.0 and a NumPy 1.26 compatibility overlay, matching the UltraCortex inference configuration.
+
+## Geometry and comparison grids
+
+The analysis uses the same geometric model and code as the primary study. Masks are unions of half-open rectangular cells in a common orthogonal frame. Relative affines are reduced to signed axis permutations; a neglected off-diagonal term is accepted only if it displaces no field-of-view corner by more than 0.005 mm. The spatial unit must be millimetres or unspecified. The exact geometric Dice is computed by separable conservative remapping. Count Dice is computed after center sampling on the reference lattice and on two coarser families with scale factors (2,2,2) and (2,2,4) relative to the reference spacing. Each coarse family uses four diagonal origins at fractions 1/8, 3/8, 5/8, and 7/8 of a cell. All comparison grids cover the full foreground support.
+
+No candidate is required to have a native spacing different from the reference. The native lattice of every input and output is recorded. If a prediction lattice coincides with the reference lattice, that is reported; center sampling then reproduces the prediction exactly by construction and is not presented as independent evidence.
+
+## Endpoints and analysis
+
+For every subject, hemisphere, and grid, the analysis records exact Dice for A and B, reference-lattice center Dice, coarse center Dice, the min-occupancy score, the marginal Dice-margin interval, and the joint Dice-margin interval. A strict reversal requires opposite signs of the exact and sampled margins with both absolute values above 0.005 Dice units. Interval certification uses the same float64 tolerance as the primary analysis. The primary summaries are the mean absolute center-sampling error, strict-reversal counts among eligible comparisons, the median marginal and joint interval widths, and the number of comparisons whose sign is certified. Each subject contributes one native contrast and eight coarse comparisons per hemisphere.
+
+All results are descriptive for the fixed cohort, models, and grids. No population inference is made. The sensitivity analysis uses the 61 volumes from the three single-session cohorts. The repeat-session cohorts remain in the primary analysis because the release defines labeled volumes, not unique participants.
+
+## Prerequisite checks
+
+Before scoring, the analysis verifies input and output SHA-256 digests, label integrality, T1/label affine agreement, and the absence of evaluator-resampled inputs. During scoring it checks foreground mass conservation on every grid, containment of the exact margin in both intervals, nesting of the joint interval in the marginal interval, and agreement of every reported certificate with its interval. The exact and sampled scores are recomputed for one subject by an independent direct-intersection implementation. Any failure stops the analysis.

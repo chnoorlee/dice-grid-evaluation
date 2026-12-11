@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Please cite this version if you use the study code or results."
+title: "When does the evaluation grid change a Dice ranking? Study code and numerical results"
+authors:
+  - family-names: Li
+    given-names: Yongzhi
+    affiliation: Wenzhou-Kean University
+version: 1.0.0
+date-released: 2026-12-11
+repository-code: "https://github.com/chnoorlee/dice-grid-evaluation"

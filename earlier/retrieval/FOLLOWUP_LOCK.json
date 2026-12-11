@@ -1,0 +1,10 @@
+{
+  "utc": "2026-12-08T07:55:43.570860+00:00",
+  "sha256": {
+    "LOCK.json": "3008ad9c9a6eba257d290d32e75767c2ba5e59b35a943a946316b87099bae3f2",
+    "results/receipt.json": "6bdc18c56b913b3d2371c742be92b6a8ff82981f3b93db5efc771e84acc0596a",
+    "results/primary.csv": "bc5683a1576a9893c7332b4c522a94ff76ce71957ddbdb3d90a7c1253b207c19",
+    "results/budget.csv": "712dbb1bfe2f26c1c5f7e83829270aa1c6dd2108d3ada95c270bae2101db1d0d",
+    "FOLLOWUP.md": "f3bc7ce71ce9b2864b22c49487420b2eb6cba57b4bbf503e909f683881308ba4"
+  }
+}

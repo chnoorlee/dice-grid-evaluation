@@ -1,0 +1,5402 @@
+[
+  {
+    "case": "amos_0001",
+    "role": "label",
+    "split": "training",
+    "path": "amos22/labelsTr/amos_0001.nii.gz",
+    "bytes": 189140,
+    "zip_crc32": "8adbd59c",
+    "sha256": "3c0fae3f082bead60d60193042712026a4b12b1de30e017bffedeacac6d6a4af"
+  },
+  {
+    "case": "amos_0162",
+    "role": "label",
+    "split": "training",
+    "path": "amos22/labelsTr/amos_0162.nii.gz",
+    "bytes": 98149,
+    "zip_crc32": "260fbaec",
+    "sha256": "d05a02984b4d0cb6b8109fccfb8770c13be08fc895462d6a8c599da0be5b646f"
+  },
+  {
+    "case": "amos_0113",
+    "role": "label",
+    "split": "training",
+    "path": "amos22/labelsTr/amos_0113.nii.gz",
+    "bytes": 178506,
+    "zip_crc32": "69bc3241",
+    "sha256": "47fba9303c23fabb4024ee5e0f9da673986f4308b2311067ab9cfbad0c068ea8"
+  },
+  {
+    "case": "amos_0170",
+    "role": "label",
+    "split": "training",
+    "path": "amos22/labelsTr/amos_0170.nii.gz",
+    "bytes": 111354,
+    "zip_crc32": "536a02a2",
+    "sha256": "3763c0e1811d4b837265f6e03aae516596e1e7819ae9b9ea4473fb9baf35b950"
+  },
+  {
+    "case": "amos_0158",
+    "role": "label",
+    "split": "training",
+    "path": "amos22/labelsTr/amos_0158.nii.gz",
+    "bytes": 111112,
+    "zip_crc32": "6b7896b0",
+    "sha256": "4d40f3a6b9a5ea63ef8b6b58bfd6dece11a90ce64bf91fc55a1b12473312dbae"
+  },
+  {
+    "case": "amos_0058",
+    "role": "label",
+    "split": "training",
+    "path": "amos22/labelsTr/amos_0058.nii.gz",
+    "bytes": 188183,
+    "zip_crc32": "f75a1436",
+    "sha256": "ca4bf0a96680a4a27b986dd4eee17b87d9ed96413079835ff813df5db1013188"
+  },
+  {
+    "case": "amos_0392",
+    "role": "label",
+    "split": "training",
+    "path": "amos22/labelsTr/amos_0392.nii.gz",
+    "bytes": 174233,
+    "zip_crc32": "74d3660e",
+    "sha256": "bb1b6cb43fcf73335a82c0d38859b57e8199c077885afd330f02f1f0ce443bcd"
+  },
+  {
+    "case": "amos_0125",
+    "role": "label",
+    "split": "training",
+    "path": "amos22/labelsTr/amos_0125.nii.gz",
+    "bytes": 224025,
+    "zip_crc32": "73c1a93a",
+    "sha256": "c3560ef77d6726fcdebe3a9ff4e27c00aaae4048d48e160dda59d0ce51a3baf7"
+  },
+  {
+    "case": "amos_0025",
+    "role": "label",
+    "split": "training",
+    "path": "amos22/labelsTr/amos_0025.nii.gz",
+    "bytes": 78834,
+    "zip_crc32": "be9e6da5",
+    "sha256": "e448ff4e4aff564757f241f3126fc92232f1cc7f5f0d8d39203326f521e8697b"
+  },
+  {
+    "case": "amos_0137",
+    "role": "label",
+    "split": "training",
+    "path": "amos22/labelsTr/amos_0137.nii.gz",
+    "bytes": 111981,
+    "zip_crc32": "8f6ab486",
+    "sha256": "c21757ed75dc6709f0f7a890d2977f34f2425e1478980a637215a31a99e71e33"
+  },
+  {
+    "case": "amos_0380",
+    "role": "label",
+    "split": "training",
+    "path": "amos22/labelsTr/amos_0380.nii.gz",
+    "bytes": 172954,
+    "zip_crc32": "ca30eab2",
+    "sha256": "77058f9167067f3865520276127576b0c54e893550b67466d218dbe690bf3849"
+  },
+  {
+    "case": "amos_0054",
+    "role": "label",
+    "split": "training",
+    "path": "amos22/labelsTr/amos_0054.nii.gz",
+    "bytes": 163714,
+    "zip_crc32": "467eaae5",
+    "sha256": "0a2ff1f851e8da260b99efdf88544a40feb70bcf5437b589ff5b45f6900f45fa"
+  },
+  {
+    "case": "amos_0154",
+    "role": "label",
+    "split": "training",
+    "path": "amos22/labelsTr/amos_0154.nii.gz",
+    "bytes": 99053,
+    "zip_crc32": "e80f1dab",
+    "sha256": "6ad9e2351513692b2dbf6bfabd20cd993a7764d840a0e43b63e580ae9d2bcfc9"
+  },
+  {
+    "case": "amos_0129",
+    "role": "label",
+    "split": "training",
+    "path": "amos22/labelsTr/amos_0129.nii.gz",
+    "bytes": 120210,
+    "zip_crc32": "0fc44671",
+    "sha256": "910eb35921266b77abaa851c6d77ae03271a991d377e04d7b5eb13d14d89257e"
+  },
+  {
+    "case": "amos_0249",
+    "role": "label",
+    "split": "training",
+    "path": "amos22/labelsTr/amos_0249.nii.gz",
+    "bytes": 331291,
+    "zip_crc32": "71550749",
+    "sha256": "351f3e01ab88d79021ae7a16f803c8c9f2a9b0668d1fb9558764936469ea8eb3"
+  },
+  {
+    "case": "amos_0349",
+    "role": "label",
+    "split": "training",
+    "path": "amos22/labelsTr/amos_0349.nii.gz",
+    "bytes": 129309,
+    "zip_crc32": "d2836a17",
+    "sha256": "1b36a11831dd59e55f8d847233c54fb8ce57a8cdcfd6e0bfd685d7a86f218f77"
+  },
+  {
+    "case": "amos_0083",
+    "role": "label",
+    "split": "training",
+    "path": "amos22/labelsTr/amos_0083.nii.gz",
+    "bytes": 117134,
+    "zip_crc32": "c56810bb",
+    "sha256": "b1a0e8bc8a387f78da190c8ec602726fb100552f8f330ee6ca40a5c1c1f744de"
+  },
+  {
+    "case": "amos_0406",
+    "role": "label",
+    "split": "training",
+    "path": "amos22/labelsTr/amos_0406.nii.gz",
+    "bytes": 161727,
+    "zip_crc32": "819cbd4a",
+    "sha256": "d0a8f6a23ddbc3f9dfa15ac797b05e7464a2f5032c83c3060123dc1bf3a5f391"
+  },
+  {
+    "case": "amos_0226",
+    "role": "label",
+    "split": "training",
+    "path": "amos22/labelsTr/amos_0226.nii.gz",
+    "bytes": 345046,
+    "zip_crc32": "3f901ba2",
+    "sha256": "2f7a7a47674aea22bea72819b166bb9fcf9bdffbb911435f336cb9a07d23d2b7"
+  },
+  {
+    "case": "amos_0245",
+    "role": "label",
+    "split": "training",
+    "path": "amos22/labelsTr/amos_0245.nii.gz",
+    "bytes": 199322,
+    "zip_crc32": "fd3c393a",
+    "sha256": "9fa4e0b602c0da8159e3eb4ef54fd63a752ee4d95dc899eaad2ef7d8deb0ca16"
+  },
+  {
+    "case": "amos_0273",
+    "role": "label",
+    "split": "training",
+    "path": "amos22/labelsTr/amos_0273.nii.gz",
+    "bytes": 284614,
+    "zip_crc32": "2e2a41e8",
+    "sha256": "d46af44144385aa85567c6dd563fe2f93a66b9e32e4d5b1db04b472cf7013383"
+  },
+  {
+    "case": "amos_0302",
+    "role": "label",
+    "split": "training",
+    "path": "amos22/labelsTr/amos_0302.nii.gz",
+    "bytes": 101984,
+    "zip_crc32": "a2a484ef",
+    "sha256": "a4d0d60d141a8aed96837ac9ffc2e0d19d27b313e13d6bd19bbbcfbafe58f087"
+  },
+  {
+    "case": "amos_0361",
+    "role": "label",
+    "split": "training",
+    "path": "amos22/labelsTr/amos_0361.nii.gz",
+    "bytes": 175542,
+    "zip_crc32": "3a821305",
+    "sha256": "668ff873176f82b9f8db0904150e5c2f97fca8a241f642e68fb2e6319f057b31"
+  },
+  {
+    "case": "amos_0408",
+    "role": "label",
+    "split": "training",
+    "path": "amos22/labelsTr/amos_0408.nii.gz",
+    "bytes": 200291,
+    "zip_crc32": "7f866d79",
+    "sha256": "7d3e1956bb603893f0db50fb5b5ee8b296498e6ac38bd814ea8cda16b1fec55d"
+  },
+  {
+    "case": "amos_0259",
+    "role": "label",
+    "split": "training",
+    "path": "amos22/labelsTr/amos_0259.nii.gz",
+    "bytes": 103971,
+    "zip_crc32": "4c96d9f2",
+    "sha256": "26702eb2cd9c06f19b0aa6abe1ef84a2fb0e14c0be78cd9cf9ac3094b61648cc"
+  },
+  {
+    "case": "amos_0193",
+    "role": "label",
+    "split": "training",
+    "path": "amos22/labelsTr/amos_0193.nii.gz",
+    "bytes": 116046,
+    "zip_crc32": "850746e8",
+    "sha256": "22833ecfd2091475a0457dc885fd6610f178e5d545c6681710d06f45293186d0"
+  },
+  {
+    "case": "amos_0224",
+    "role": "label",
+    "split": "training",
+    "path": "amos22/labelsTr/amos_0224.nii.gz",
+    "bytes": 251095,
+    "zip_crc32": "5bdce2a3",
+    "sha256": "b3903b9a5a3fff1276fe4d2beb4ec9a7cc334cc4e4d5097b04c7d448e8bbf530"
+  },
+  {
+    "case": "amos_0404",
+    "role": "label",
+    "split": "training",
+    "path": "amos22/labelsTr/amos_0404.nii.gz",
+    "bytes": 164991,
+    "zip_crc32": "fa6070b1",
+    "sha256": "fe193d2ea1e6d07d190e3bf79176eff501a93f8584676847db17421fb73c2e0a"
+  },
+  {
+    "case": "amos_0081",
+    "role": "label",
+    "split": "training",
+    "path": "amos22/labelsTr/amos_0081.nii.gz",
+    "bytes": 183784,
+    "zip_crc32": "cb319c5b",
+    "sha256": "76f122c0ac540e749d6cce8f2fde4cbfbc140c3a2d621414f80f2b2cc74319e4"
+  },
+  {
+    "case": "amos_0181",
+    "role": "label",
+    "split": "training",
+    "path": "amos22/labelsTr/amos_0181.nii.gz",
+    "bytes": 107376,
+    "zip_crc32": "48eebaea",
+    "sha256": "b1d2749ae78c3889cf42ab89e84e2f1cbff09ded5a1d0e98c24972c5130bad30"
+  },
+  {
+    "case": "amos_0336",
+    "role": "label",
+    "split": "training",
+    "path": "amos22/labelsTr/amos_0336.nii.gz",
+    "bytes": 312809,
+    "zip_crc32": "50bc743f",
+    "sha256": "5a7c7cbafdbadf32016f0c9ece673069e1802b8dba3bf81fa5d2a04be9faf4ad"
+  },
+  {
+    "case": "amos_0263",
+    "role": "label",
+    "split": "training",
+    "path": "amos22/labelsTr/amos_0263.nii.gz",
+    "bytes": 156019,
+    "zip_crc32": "251a4f17",
+    "sha256": "5b352a746d1e899b3dcef6c48889309b26bf7a58e69ed298758746a67da5990e"
+  },
+  {
+    "case": "amos_0371",
+    "role": "label",
+    "split": "training",
+    "path": "amos22/labelsTr/amos_0371.nii.gz",
+    "bytes": 188925,
+    "zip_crc32": "ddda275c",
+    "sha256": "383e1e7f216c17f2f5a5f59274bb86b8c776a86060590cd608887df8282f08ec"
+  },
+  {
+    "case": "amos_0212",
+    "role": "label",
+    "split": "training",
+    "path": "amos22/labelsTr/amos_0212.nii.gz",
+    "bytes": 315388,
+    "zip_crc32": "f9050a02",
+    "sha256": "35c866b8c337c4c6add98dd82998ee075ce622eca28ed55ba34457b3f38def2f"
+  },
+  {
+    "case": "amos_0172",
+    "role": "label",
+    "split": "training",
+    "path": "amos22/labelsTr/amos_0172.nii.gz",
+    "bytes": 192101,
+    "zip_crc32": "bc75ca8f",
+    "sha256": "36e8578c4ed276591a572ff7d12df2f6fed0effff7faa6b605bddb558e9afa10"
+  },
+  {
+    "case": "amos_0072",
+    "role": "label",
+    "split": "training",
+    "path": "amos22/labelsTr/amos_0072.nii.gz",
+    "bytes": 166213,
+    "zip_crc32": "de470ed7",
+    "sha256": "b6bcd551286bdab2b2b9b8737a637833daf65184841ad5847dcc8824b4211bb2"
+  },
+  {
+    "case": "amos_0111",
+    "role": "label",
+    "split": "training",
+    "path": "amos22/labelsTr/amos_0111.nii.gz",
+    "bytes": 109939,
+    "zip_crc32": "dde36b01",
+    "sha256": "c53408dcc17583cc5a36ed19e6686709d13189e319958e9665194e76242ae160"
+  },
+  {
+    "case": "amos_0011",
+    "role": "label",
+    "split": "training",
+    "path": "amos22/labelsTr/amos_0011.nii.gz",
+    "bytes": 97453,
+    "zip_crc32": "c1011ab7",
+    "sha256": "58da706cf19af28f72424639621377d09ca769b71f0cbf4d98bff7f7f2478c04"
+  },
+  {
+    "case": "amos_0060",
+    "role": "label",
+    "split": "training",
+    "path": "amos22/labelsTr/amos_0060.nii.gz",
+    "bytes": 219441,
+    "zip_crc32": "9667150d",
+    "sha256": "d88e0a9dcf2980ca97859cb6b293607e44b96e9f89a9bfdd863b4d0ed9ebfa3d"
+  },
+  {
+    "case": "amos_0160",
+    "role": "label",
+    "split": "training",
+    "path": "amos22/labelsTr/amos_0160.nii.gz",
+    "bytes": 80521,
+    "zip_crc32": "bf5da578",
+    "sha256": "3080035bdc4421f7b074feebe8848452a872c459873dbec3568334e69dc14e12"
+  },
+  {
+    "case": "amos_0103",
+    "role": "label",
+    "split": "training",
+    "path": "amos22/labelsTr/amos_0103.nii.gz",
+    "bytes": 166026,
+    "zip_crc32": "c56ee83e",
+    "sha256": "4c675c2cc5b44d92a8eb04de19f073d48fdc326e8bf3b705e35e4e572c5438bc"
+  },
+  {
+    "case": "amos_0156",
+    "role": "label",
+    "split": "training",
+    "path": "amos22/labelsTr/amos_0156.nii.gz",
+    "bytes": 69312,
+    "zip_crc32": "d13ee3b1",
+    "sha256": "b1f6099df829249d1c4190d5fed23e185a009bd4a9e94e2caaec26919daf074e"
+  },
+  {
+    "case": "amos_0048",
+    "role": "label",
+    "split": "training",
+    "path": "amos22/labelsTr/amos_0048.nii.gz",
+    "bytes": 204631,
+    "zip_crc32": "9183fd9b",
+    "sha256": "6abf1dc74da291708fcb18e8bab488a17eff3654d165609e61e35d6bb975c8f1"
+  },
+  {
+    "case": "amos_0035",
+    "role": "label",
+    "split": "training",
+    "path": "amos22/labelsTr/amos_0035.nii.gz",
+    "bytes": 90293,
+    "zip_crc32": "dbf70541",
+    "sha256": "393dbd05bb77ed8de80a4623f3460c59e456b5f579916a0f1fb84a11fcab0c9e"
+  },
+  {
+    "case": "amos_0282",
+    "role": "label",
+    "split": "training",
+    "path": "amos22/labelsTr/amos_0282.nii.gz",
+    "bytes": 304493,
+    "zip_crc32": "d868a36f",
+    "sha256": "657938ad1e59c4a473d1c8f2cd013c19d86ad087a34b395872269cb86f4ae41f"
+  },
+  {
+    "case": "amos_0135",
+    "role": "label",
+    "split": "training",
+    "path": "amos22/labelsTr/amos_0135.nii.gz",
+    "bytes": 120709,
+    "zip_crc32": "230f756a",
+    "sha256": "d36c667342fe51ffbfd65c59b9f1e7512147d7c150b74f20cdccc6cba17e210e"
+  },
+  {
+    "case": "amos_0044",
+    "role": "label",
+    "split": "training",
+    "path": "amos22/labelsTr/amos_0044.nii.gz",
+    "bytes": 204218,
+    "zip_crc32": "20e0f852",
+    "sha256": "bf812d04e515b62f77dbc45f323eda895e557483bebb2b80d5acfd7cfaa5b731"
+  },
+  {
+    "case": "amos_0390",
+    "role": "label",
+    "split": "training",
+    "path": "amos22/labelsTr/amos_0390.nii.gz",
+    "bytes": 176746,
+    "zip_crc32": "7d0e072a",
+    "sha256": "643a73c794c012a17d0fe5ab2081b3a0df79f6957ae0b896ae47bc29756efee6"
+  },
+  {
+    "case": "amos_0127",
+    "role": "label",
+    "split": "training",
+    "path": "amos22/labelsTr/amos_0127.nii.gz",
+    "bytes": 83190,
+    "zip_crc32": "eaa7e6e5",
+    "sha256": "98210ce6d28654bde606f3d05348a1ade8754fe576bd27817c4b0eddb45340c9"
+  },
+  {
+    "case": "amos_0027",
+    "role": "label",
+    "split": "training",
+    "path": "amos22/labelsTr/amos_0027.nii.gz",
+    "bytes": 108997,
+    "zip_crc32": "89463218",
+    "sha256": "3f57b9789329bbfd4bb3fa9cf85bae9d21e1291d2e914c2ab76102e6f8dcdfd1"
+  },
+  {
+    "case": "amos_0367",
+    "role": "label",
+    "split": "training",
+    "path": "amos22/labelsTr/amos_0367.nii.gz",
+    "bytes": 161953,
+    "zip_crc32": "37b6e845",
+    "sha256": "602f1534575c111b7497a2d8ecd03eedf72bcb31b646f6bfcfdb90bc2c8b1a04"
+  },
+  {
+    "case": "amos_0279",
+    "role": "label",
+    "split": "training",
+    "path": "amos22/labelsTr/amos_0279.nii.gz",
+    "bytes": 409679,
+    "zip_crc32": "c685c0fa",
+    "sha256": "d16ccf8e9183d67245980108bab83d38a3c9db68dad5ac922e8205e642b82980"
+  },
+  {
+    "case": "amos_0379",
+    "role": "label",
+    "split": "training",
+    "path": "amos22/labelsTr/amos_0379.nii.gz",
+    "bytes": 202028,
+    "zip_crc32": "59a16cbd",
+    "sha256": "0bcbcabc1440f7147aaf728de9deb2a9e24a8a9e252185e3123c7f272e065ac4"
+  },
+  {
+    "case": "amos_0400",
+    "role": "label",
+    "split": "training",
+    "path": "amos22/labelsTr/amos_0400.nii.gz",
+    "bytes": 153322,
+    "zip_crc32": "4ff51f26",
+    "sha256": "20c43d91a8453643387ab7aba1df9617b4adfc7ae913dee40dc0b8620a88eeea"
+  },
+  {
+    "case": "amos_0351",
+    "role": "label",
+    "split": "training",
+    "path": "amos22/labelsTr/amos_0351.nii.gz",
+    "bytes": 432162,
+    "zip_crc32": "81d5a88c",
+    "sha256": "a2420e867539d7666f154f8820d5ed57a19cf6e914b2957fee3800c21d13fb80"
+  },
+  {
+    "case": "amos_0185",
+    "role": "label",
+    "split": "training",
+    "path": "amos22/labelsTr/amos_0185.nii.gz",
+    "bytes": 106324,
+    "zip_crc32": "c0b4f8d0",
+    "sha256": "4593b2798b5d9c3d4feeeb9cfe6bb08e39648977fd1cfe94370d65461b05a693"
+  },
+  {
+    "case": "amos_0332",
+    "role": "label",
+    "split": "training",
+    "path": "amos22/labelsTr/amos_0332.nii.gz",
+    "bytes": 285839,
+    "zip_crc32": "98d0cb59",
+    "sha256": "b39a857c1ec44aa5df43d80e5206a44fec2c5c9e0952c458e5e94e9fed440812"
+  },
+  {
+    "case": "amos_0089",
+    "role": "label",
+    "split": "training",
+    "path": "amos22/labelsTr/amos_0089.nii.gz",
+    "bytes": 109528,
+    "zip_crc32": "d2c051ea",
+    "sha256": "40f0cb5c22b0bed765357764825b4c3b33fa4443f7c174bd467337f9454901d5"
+  },
+  {
+    "case": "amos_0320",
+    "role": "label",
+    "split": "training",
+    "path": "amos22/labelsTr/amos_0320.nii.gz",
+    "bytes": 399992,
+    "zip_crc32": "a1d434d4",
+    "sha256": "a2c1a72ffe9c68080f2f72d50daad3ea6c214feb17673f602bc8b957dfcbacba"
+  },
+  {
+    "case": "amos_0197",
+    "role": "label",
+    "split": "training",
+    "path": "amos22/labelsTr/amos_0197.nii.gz",
+    "bytes": 155353,
+    "zip_crc32": "b8030858",
+    "sha256": "383ebe0d75af6f00bd0f6debe1ccc8065d31f9ff319b486244ee5f2df8998a0a"
+  },
+  {
+    "case": "amos_0097",
+    "role": "label",
+    "split": "training",
+    "path": "amos22/labelsTr/amos_0097.nii.gz",
+    "bytes": 99278,
+    "zip_crc32": "1ae07678",
+    "sha256": "302ab6e9b09b7098cdf4cff28419a5dec00a0732832b9434fa4212badb8ecb5d"
+  },
+  {
+    "case": "amos_0294",
+    "role": "label",
+    "split": "training",
+    "path": "amos22/labelsTr/amos_0294.nii.gz",
+    "bytes": 328424,
+    "zip_crc32": "cda624c3",
+    "sha256": "f27cfa64396cbc4036e2d21d9385d32de2167c32df76e4456e034691284b6940"
+  },
+  {
+    "case": "amos_0023",
+    "role": "label",
+    "split": "training",
+    "path": "amos22/labelsTr/amos_0023.nii.gz",
+    "bytes": 86060,
+    "zip_crc32": "3b96fc8b",
+    "sha256": "845eb5259fc93c820d1ce3f95ae89c105641c516355b4f1f54a505c26ec6ce6d"
+  },
+  {
+    "case": "amos_0398",
+    "role": "label",
+    "split": "training",
+    "path": "amos22/labelsTr/amos_0398.nii.gz",
+    "bytes": 160915,
+    "zip_crc32": "d2261101",
+    "sha256": "cee2f6998b1180616b6820e89d8930d64d116d070d1029cded706ba692b02c6e"
+  },
+  {
+    "case": "amos_0052",
+    "role": "label",
+    "split": "training",
+    "path": "amos22/labelsTr/amos_0052.nii.gz",
+    "bytes": 179450,
+    "zip_crc32": "5a4d0ed7",
+    "sha256": "13009e924cbf7701869b25f7bb1956b2e12a432a59315733fc447f868fe68a14"
+  },
+  {
+    "case": "amos_0152",
+    "role": "label",
+    "split": "training",
+    "path": "amos22/labelsTr/amos_0152.nii.gz",
+    "bytes": 88392,
+    "zip_crc32": "1fdb79e2",
+    "sha256": "41f8de3a90b5dd6d269ed41a7c756220e349b7a72d46cd02aa223ef7e15631d1"
+  },
+  {
+    "case": "amos_0131",
+    "role": "label",
+    "split": "training",
+    "path": "amos22/labelsTr/amos_0131.nii.gz",
+    "bytes": 205858,
+    "zip_crc32": "3dd049e9",
+    "sha256": "a4e98a7586f595f9db12ed923724548b96e26e5bec5ecf5550d5d6d3216fb11e"
+  },
+  {
+    "case": "amos_0019",
+    "role": "label",
+    "split": "training",
+    "path": "amos22/labelsTr/amos_0019.nii.gz",
+    "bytes": 105561,
+    "zip_crc32": "26fcc9e6",
+    "sha256": "ae743c68b0622469113d69501033f2c6086a79ce097a89485d5e6b094578373a"
+  },
+  {
+    "case": "amos_0119",
+    "role": "label",
+    "split": "training",
+    "path": "amos22/labelsTr/amos_0119.nii.gz",
+    "bytes": 132742,
+    "zip_crc32": "bb6d6c0b",
+    "sha256": "45df47156b7be576edeb9e54683552d50363a3a3492329e2a40672e038b7b789"
+  },
+  {
+    "case": "amos_0064",
+    "role": "label",
+    "split": "training",
+    "path": "amos22/labelsTr/amos_0064.nii.gz",
+    "bytes": 95794,
+    "zip_crc32": "c2c0ac6d",
+    "sha256": "fedf3f9c24987314ac6acddf86281542b0712fd4616c625694ea2849c419fe5f"
+  },
+  {
+    "case": "amos_0007",
+    "role": "label",
+    "split": "training",
+    "path": "amos22/labelsTr/amos_0007.nii.gz",
+    "bytes": 210104,
+    "zip_crc32": "2eb1c186",
+    "sha256": "3d99e2a7ca8c203b54728d23e8448024f4c68871127ae94abe72ffb4712ee73b"
+  },
+  {
+    "case": "amos_0076",
+    "role": "label",
+    "split": "training",
+    "path": "amos22/labelsTr/amos_0076.nii.gz",
+    "bytes": 161308,
+    "zip_crc32": "0a351692",
+    "sha256": "ed1fdad853e4d3d8f38ded5ff7abf764a1c3b601e45ce5160e5f31d21ba67ab0"
+  },
+  {
+    "case": "amos_0115",
+    "role": "label",
+    "split": "training",
+    "path": "amos22/labelsTr/amos_0115.nii.gz",
+    "bytes": 187257,
+    "zip_crc32": "3e90f5a4",
+    "sha256": "05c50c0c10c673b43281215764c0ea872ca467d8435c31547a3ba48f4ff74848"
+  },
+  {
+    "case": "amos_0015",
+    "role": "label",
+    "split": "training",
+    "path": "amos22/labelsTr/amos_0015.nii.gz",
+    "bytes": 188688,
+    "zip_crc32": "7e18b968",
+    "sha256": "55eccc466fae02732d81f39044054bb46939d4e735ff83028540663b741ee016"
+  },
+  {
+    "case": "amos_0033",
+    "role": "label",
+    "split": "training",
+    "path": "amos22/labelsTr/amos_0033.nii.gz",
+    "bytes": 100514,
+    "zip_crc32": "deef2513",
+    "sha256": "51294fb6503f43e9bd0efdef3e8378da516648d6b1bb59e13a8ec32b8a0bb87e"
+  },
+  {
+    "case": "amos_0133",
+    "role": "label",
+    "split": "training",
+    "path": "amos22/labelsTr/amos_0133.nii.gz",
+    "bytes": 143914,
+    "zip_crc32": "59a23f83",
+    "sha256": "f8b364b90e9d2b437e85e792445c71310d929173a30750f24d1b017b5bb28791"
+  },
+  {
+    "case": "amos_0384",
+    "role": "label",
+    "split": "training",
+    "path": "amos22/labelsTr/amos_0384.nii.gz",
+    "bytes": 203219,
+    "zip_crc32": "06d67ba3",
+    "sha256": "12bf2843279d9c061035cf9ff276060f53366b0f133b6d058c8db634d0174840"
+  },
+  {
+    "case": "amos_0050",
+    "role": "label",
+    "split": "training",
+    "path": "amos22/labelsTr/amos_0050.nii.gz",
+    "bytes": 200860,
+    "zip_crc32": "dd46e401",
+    "sha256": "36f134732d1bedb194194faf4b6debc0a7ec98f41cab4ebd2d19f248024f1332"
+  },
+  {
+    "case": "amos_0396",
+    "role": "label",
+    "split": "training",
+    "path": "amos22/labelsTr/amos_0396.nii.gz",
+    "bytes": 170604,
+    "zip_crc32": "e6f2fbba",
+    "sha256": "6ba1d8217897de536e64b4073b44b45699380ba324ef389ddd9dd078e2ffd61d"
+  },
+  {
+    "case": "amos_0121",
+    "role": "label",
+    "split": "training",
+    "path": "amos22/labelsTr/amos_0121.nii.gz",
+    "bytes": 103915,
+    "zip_crc32": "44237e9f",
+    "sha256": "a1431f4791d09d4d65fbc4515d0faeb69d6901656914490847a481b2dc5b8bb9"
+  },
+  {
+    "case": "amos_0296",
+    "role": "label",
+    "split": "training",
+    "path": "amos22/labelsTr/amos_0296.nii.gz",
+    "bytes": 180094,
+    "zip_crc32": "9298b496",
+    "sha256": "00394949011ac3d24d9c34e60d36cfd5b2bddc47728bedfaf3a06e792a552313"
+  },
+  {
+    "case": "amos_0021",
+    "role": "label",
+    "split": "training",
+    "path": "amos22/labelsTr/amos_0021.nii.gz",
+    "bytes": 122205,
+    "zip_crc32": "3929fa7e",
+    "sha256": "89b574775a9c559ebebd4e67125173d6d4953001e7218fc989e9cc9258ab6082"
+  },
+  {
+    "case": "amos_0388",
+    "role": "label",
+    "split": "training",
+    "path": "amos22/labelsTr/amos_0388.nii.gz",
+    "bytes": 177773,
+    "zip_crc32": "404720aa",
+    "sha256": "063ebfeff61c1a7dc53c04d8f77a1c3b0dbfb213a4a4dd920747fca27f02ac3d"
+  },
+  {
+    "case": "amos_0288",
+    "role": "label",
+    "split": "training",
+    "path": "amos22/labelsTr/amos_0288.nii.gz",
+    "bytes": 136087,
+    "zip_crc32": "10ecb740",
+    "sha256": "ddfdef4c028959bf755be054d0c52e08792ed0f0ea114d1ef5ba4a156c285bbc"
+  },
+  {
+    "case": "amos_0142",
+    "role": "label",
+    "split": "training",
+    "path": "amos22/labelsTr/amos_0142.nii.gz",
+    "bytes": 168352,
+    "zip_crc32": "e40b7655",
+    "sha256": "3ab83ede6c71b9aa8bc429b20eb9ab42cd76fe23fec267386f2417c371ca6724"
+  },
+  {
+    "case": "amos_0042",
+    "role": "label",
+    "split": "training",
+    "path": "amos22/labelsTr/amos_0042.nii.gz",
+    "bytes": 99980,
+    "zip_crc32": "da741c78",
+    "sha256": "c393f5d30ec3f51ff3d5cdbfbd268d598e1569c047f63d54078e219508c3fb30"
+  },
+  {
+    "case": "amos_0017",
+    "role": "label",
+    "split": "training",
+    "path": "amos22/labelsTr/amos_0017.nii.gz",
+    "bytes": 92192,
+    "zip_crc32": "43a2eb3b",
+    "sha256": "ef89274f7816e661d51af94d22714b0c44fc3c7be5d7690996e36de5b0621e62"
+  },
+  {
+    "case": "amos_0109",
+    "role": "label",
+    "split": "training",
+    "path": "amos22/labelsTr/amos_0109.nii.gz",
+    "bytes": 161412,
+    "zip_crc32": "befae783",
+    "sha256": "3773b856d9c26b746d5728ad0ca8f59d6582da8cd3808615faeba14bd8dcd7e3"
+  },
+  {
+    "case": "amos_0009",
+    "role": "label",
+    "split": "training",
+    "path": "amos22/labelsTr/amos_0009.nii.gz",
+    "bytes": 96984,
+    "zip_crc32": "eea9c4b6",
+    "sha256": "54e7172070969684443e380f22b6ba5843d65f70402dbaa5ae7358a3688ea5e1"
+  },
+  {
+    "case": "amos_0005",
+    "role": "label",
+    "split": "training",
+    "path": "amos22/labelsTr/amos_0005.nii.gz",
+    "bytes": 174985,
+    "zip_crc32": "1263a3d5",
+    "sha256": "beab49da606f55d18d89e4d9abc7ccc2e09792a5efd2b98277fc812538811e24"
+  },
+  {
+    "case": "amos_0105",
+    "role": "label",
+    "split": "training",
+    "path": "amos22/labelsTr/amos_0105.nii.gz",
+    "bytes": 190277,
+    "zip_crc32": "3f51cf26",
+    "sha256": "545955d90c851ba6aaf76b87548e77314973893de8ce399cfa30f57b78a87530"
+  },
+  {
+    "case": "amos_0078",
+    "role": "label",
+    "split": "training",
+    "path": "amos22/labelsTr/amos_0078.nii.gz",
+    "bytes": 102368,
+    "zip_crc32": "06c936fd",
+    "sha256": "afa824e761b928175c55879269304cb8afbbc94ca9589862793f13ebaec74be1"
+  },
+  {
+    "case": "amos_0066",
+    "role": "label",
+    "split": "training",
+    "path": "amos22/labelsTr/amos_0066.nii.gz",
+    "bytes": 96180,
+    "zip_crc32": "fe1f0547",
+    "sha256": "1abc5c81ed498e85305fb26535cb8175215b701f67cab4433ab2440ab73c6f1d"
+  },
+  {
+    "case": "amos_0166",
+    "role": "label",
+    "split": "training",
+    "path": "amos22/labelsTr/amos_0166.nii.gz",
+    "bytes": 89788,
+    "zip_crc32": "64223c2f",
+    "sha256": "9557b6f617d451a04b543a849ed1e4cc281f0a681df3f3fb6efeaab0866c6b2b"
+  },
+  {
+    "case": "amos_0214",
+    "role": "label",
+    "split": "training",
+    "path": "amos22/labelsTr/amos_0214.nii.gz",
+    "bytes": 336306,
+    "zip_crc32": "941dd8c1",
+    "sha256": "c8806bdaf4b2cd4dce591ee42e93941133b993d2af3582d6b913899c76dadc31"
+  },
+  {
+    "case": "amos_0195",
+    "role": "label",
+    "split": "training",
+    "path": "amos22/labelsTr/amos_0195.nii.gz",
+    "bytes": 115899,
+    "zip_crc32": "2d946800",
+    "sha256": "b7a3c58b324d699c68ff56b08d70e6da6052fb5ab470895973a00cfd503ee7dc"
+  },
+  {
+    "case": "amos_0341",
+    "role": "label",
+    "split": "training",
+    "path": "amos22/labelsTr/amos_0341.nii.gz",
+    "bytes": 138231,
+    "zip_crc32": "8ad0912e",
+    "sha256": "57c88f3cefe9e24912284aa30633c53a9e15c92af0587929926ca55116c84bdf"
+  },
+  {
+    "case": "amos_0410",
+    "role": "label",
+    "split": "training",
+    "path": "amos22/labelsTr/amos_0410.nii.gz",
+    "bytes": 233469,
+    "zip_crc32": "c13ec5c4",
+    "sha256": "1f0f176e9c6352a3f64bfead2aa1a8fb382fec596f47b89a46a146234dcb0b1b"
+  },
+  {
+    "case": "amos_0230",
+    "role": "label",
+    "split": "training",
+    "path": "amos22/labelsTr/amos_0230.nii.gz",
+    "bytes": 259992,
+    "zip_crc32": "12574c2f",
+    "sha256": "27ea3881c5a5bd78f0637386ee29bc78e43078ed07f4743182dd8c53357f3127"
+  },
+  {
+    "case": "amos_0330",
+    "role": "label",
+    "split": "training",
+    "path": "amos22/labelsTr/amos_0330.nii.gz",
+    "bytes": 117371,
+    "zip_crc32": "dcd9df59",
+    "sha256": "4f66a6b80c668c2c5618a0f1315cf5b986b3de0ac2bfc0c781d4004434120529"
+  },
+  {
+    "case": "amos_0099",
+    "role": "label",
+    "split": "training",
+    "path": "amos22/labelsTr/amos_0099.nii.gz",
+    "bytes": 191982,
+    "zip_crc32": "79255f35",
+    "sha256": "cf35ae09269aa8782ea2b13a2b08077af5a0bdac76b411b87eb05c7e5119d6d6"
+  },
+  {
+    "case": "amos_0199",
+    "role": "label",
+    "split": "training",
+    "path": "amos22/labelsTr/amos_0199.nii.gz",
+    "bytes": 182041,
+    "zip_crc32": "d496eacb",
+    "sha256": "95801606c35f115284b6d697c3e62e95a3740c4e8143c7c90e2f7fe59eb84614"
+  },
+  {
+    "case": "amos_0402",
+    "role": "label",
+    "split": "training",
+    "path": "amos22/labelsTr/amos_0402.nii.gz",
+    "bytes": 187530,
+    "zip_crc32": "efb279ea",
+    "sha256": "70e3ea568947e89ea6a4778754247a5c230302d75ae4598512df63dbba90aab3"
+  },
+  {
+    "case": "amos_0353",
+    "role": "label",
+    "split": "training",
+    "path": "amos22/labelsTr/amos_0353.nii.gz",
+    "bytes": 310348,
+    "zip_crc32": "e15db7da",
+    "sha256": "bcbdfc4b115e7cf1e02e4fde3fc4b4e1858e2703aacdddad1dce78d0d76f4acd"
+  },
+  {
+    "case": "amos_0272",
+    "role": "label",
+    "split": "training",
+    "path": "amos22/labelsTr/amos_0272.nii.gz",
+    "bytes": 295842,
+    "zip_crc32": "fb647815",
+    "sha256": "c15d042fc6dc2ad9b5c7143921ea621b37f5e962cbc69b140dc040b0d2d8582c"
+  },
+  {
+    "case": "amos_0235",
+    "role": "label",
+    "split": "training",
+    "path": "amos22/labelsTr/amos_0235.nii.gz",
+    "bytes": 265287,
+    "zip_crc32": "344a7adf",
+    "sha256": "ce1f602cc74deff3461a9d382a7e8b9c5c884273a96ff2496102c9aa1a579e25"
+  },
+  {
+    "case": "amos_0348",
+    "role": "label",
+    "split": "training",
+    "path": "amos22/labelsTr/amos_0348.nii.gz",
+    "bytes": 347816,
+    "zip_crc32": "d0132c6d",
+    "sha256": "c3a575384b0cf1e42221ba4734c09213dc3b3ee2158239fe15643e0d4b1134ef"
+  },
+  {
+    "case": "amos_0248",
+    "role": "label",
+    "split": "training",
+    "path": "amos22/labelsTr/amos_0248.nii.gz",
+    "bytes": 295572,
+    "zip_crc32": "2d81ad79",
+    "sha256": "f3287bf7b7fe159b3f36f7f7520b9b20d381b6002aac279e56304b874b5ece0f"
+  },
+  {
+    "case": "amos_0239",
+    "role": "label",
+    "split": "training",
+    "path": "amos22/labelsTr/amos_0239.nii.gz",
+    "bytes": 291329,
+    "zip_crc32": "a24dac56",
+    "sha256": "420b8c69a607f4688a17d957fa049379aeb600609a4465ff1d850d48e44fc27e"
+  },
+  {
+    "case": "amos_0190",
+    "role": "label",
+    "split": "training",
+    "path": "amos22/labelsTr/amos_0190.nii.gz",
+    "bytes": 116885,
+    "zip_crc32": "76926b9c",
+    "sha256": "b4c9b53f751f7ff77393329f9d536dba53f5417e0440045b50c4a19fec1093c0"
+  },
+  {
+    "case": "amos_0047",
+    "role": "label",
+    "split": "training",
+    "path": "amos22/labelsTr/amos_0047.nii.gz",
+    "bytes": 196951,
+    "zip_crc32": "9cb9de68",
+    "sha256": "a2f64afaf398db049b428c4493a4955fd3b48f7e41e81541786e16fa00e3f04b"
+  },
+  {
+    "case": "amos_0147",
+    "role": "label",
+    "split": "training",
+    "path": "amos22/labelsTr/amos_0147.nii.gz",
+    "bytes": 103532,
+    "zip_crc32": "59dc42c9",
+    "sha256": "10e1e9ad29ba8761e653fafd6cb52b8a601c3f74c5ca7ee69b11d82b56b010da"
+  },
+  {
+    "case": "amos_0024",
+    "role": "label",
+    "split": "training",
+    "path": "amos22/labelsTr/amos_0024.nii.gz",
+    "bytes": 96484,
+    "zip_crc32": "d034a7a1",
+    "sha256": "d07383b827ac4d47d89b7d762b47a2d0b9f0f4390b9d6d5f49de6539f065b298"
+  },
+  {
+    "case": "amos_0124",
+    "role": "label",
+    "split": "training",
+    "path": "amos22/labelsTr/amos_0124.nii.gz",
+    "bytes": 127392,
+    "zip_crc32": "39558b34",
+    "sha256": "c5269394fced0d1b51391a8fa7f91899ff5d5c9458e4a8eb735b54cd74a9ffbe"
+  },
+  {
+    "case": "amos_0059",
+    "role": "label",
+    "split": "training",
+    "path": "amos22/labelsTr/amos_0059.nii.gz",
+    "bytes": 82574,
+    "zip_crc32": "2ed28053",
+    "sha256": "972ed6b8f7467d6adc39e39f4bd5769b2c8ed5b6c22f5919252149d06a9d27a3"
+  },
+  {
+    "case": "amos_0159",
+    "role": "label",
+    "split": "training",
+    "path": "amos22/labelsTr/amos_0159.nii.gz",
+    "bytes": 146341,
+    "zip_crc32": "8c7b37c2",
+    "sha256": "9e84088a8fec874ee2ca83a72f135a6c26925787f6a33cbd60ffb0933614af41"
+  },
+  {
+    "case": "amos_0381",
+    "role": "label",
+    "split": "training",
+    "path": "amos22/labelsTr/amos_0381.nii.gz",
+    "bytes": 158613,
+    "zip_crc32": "6007848e",
+    "sha256": "ba9d7497c135edcfbd7d94d23a03c5777b6d5b4b7ecd69fd4792225ea08f8475"
+  },
+  {
+    "case": "amos_0036",
+    "role": "label",
+    "split": "training",
+    "path": "amos22/labelsTr/amos_0036.nii.gz",
+    "bytes": 114789,
+    "zip_crc32": "8cea5350",
+    "sha256": "18c8fc1a5e19f3efcad4852afe50f1e4047da83e9d6948bc6e0e2881300aeb8b"
+  },
+  {
+    "case": "amos_0281",
+    "role": "label",
+    "split": "training",
+    "path": "amos22/labelsTr/amos_0281.nii.gz",
+    "bytes": 263638,
+    "zip_crc32": "92885111",
+    "sha256": "90fc4e31969a8ab17a422bf063791a411c06fce13f6d6ea58f4af7e5856b40b6"
+  },
+  {
+    "case": "amos_0071",
+    "role": "label",
+    "split": "training",
+    "path": "amos22/labelsTr/amos_0071.nii.gz",
+    "bytes": 120236,
+    "zip_crc32": "90b1909c",
+    "sha256": "6690be5d9e0e0e5286628a1a16cd5ae88251ecd8418329f39d9d972942cb3d3f"
+  },
+  {
+    "case": "amos_0171",
+    "role": "label",
+    "split": "training",
+    "path": "amos22/labelsTr/amos_0171.nii.gz",
+    "bytes": 170074,
+    "zip_crc32": "0afe7455",
+    "sha256": "9dd32e725392c5340e80a151a3caa7765b7e6ec44fb63a82fdeb7d5ea91b0822"
+  },
+  {
+    "case": "amos_0134",
+    "role": "label",
+    "split": "training",
+    "path": "amos22/labelsTr/amos_0134.nii.gz",
+    "bytes": 103267,
+    "zip_crc32": "73aadfe0",
+    "sha256": "de670ed557f3d63281629539be7d3230d7a58bd0cd624c01ad550c32eb08c524"
+  },
+  {
+    "case": "amos_0383",
+    "role": "label",
+    "split": "training",
+    "path": "amos22/labelsTr/amos_0383.nii.gz",
+    "bytes": 177606,
+    "zip_crc32": "ced9da0b",
+    "sha256": "b782184b70f4902e890ff425293cf87ba6e7003d733c6f74841bfd20919d7296"
+  },
+  {
+    "case": "amos_0149",
+    "role": "label",
+    "split": "training",
+    "path": "amos22/labelsTr/amos_0149.nii.gz",
+    "bytes": 107914,
+    "zip_crc32": "0e86e805",
+    "sha256": "2be8e9a2f420283219f59bacea1607a4d6776bcd4f34660ada034a8727b06f5a"
+  },
+  {
+    "case": "amos_0049",
+    "role": "label",
+    "split": "training",
+    "path": "amos22/labelsTr/amos_0049.nii.gz",
+    "bytes": 222588,
+    "zip_crc32": "e35bace4",
+    "sha256": "bc91f3c1b66f9bee163f404261c51c2b148fb5cfe9c0fb96ac23f3a850663042"
+  },
+  {
+    "case": "amos_0057",
+    "role": "label",
+    "split": "training",
+    "path": "amos22/labelsTr/amos_0057.nii.gz",
+    "bytes": 153368,
+    "zip_crc32": "58df6afc",
+    "sha256": "66a6b59d0e1978e33a0eb1cb6b77b57e1d1ef751c0a714bc9d47b0505cde4725"
+  },
+  {
+    "case": "amos_0391",
+    "role": "label",
+    "split": "training",
+    "path": "amos22/labelsTr/amos_0391.nii.gz",
+    "bytes": 89989,
+    "zip_crc32": "945a11a2",
+    "sha256": "9b537487c047327b8000aca6c51f2f257224191f45cbfa9456e3cbefa99846eb"
+  },
+  {
+    "case": "amos_0126",
+    "role": "label",
+    "split": "training",
+    "path": "amos22/labelsTr/amos_0126.nii.gz",
+    "bytes": 122636,
+    "zip_crc32": "d7680faa",
+    "sha256": "c23d695a3e1e3b1828b203fa1bdf3f6df7a3e1c1e3f5e21a3c426814f4bcd265"
+  },
+  {
+    "case": "amos_0038",
+    "role": "label",
+    "split": "training",
+    "path": "amos22/labelsTr/amos_0038.nii.gz",
+    "bytes": 112490,
+    "zip_crc32": "ab022ff3",
+    "sha256": "f1551745d94afcd38e71504ee53d6b571f413ce021cfb5ebbf00037d2d8b2038"
+  },
+  {
+    "case": "amos_0138",
+    "role": "label",
+    "split": "training",
+    "path": "amos22/labelsTr/amos_0138.nii.gz",
+    "bytes": 94465,
+    "zip_crc32": "b1e0f21a",
+    "sha256": "a975823691b0c37a9062fe3b91f698fa7f85b1fda9c38df98638cdc12b1bd7e1"
+  },
+  {
+    "case": "amos_0045",
+    "role": "label",
+    "split": "training",
+    "path": "amos22/labelsTr/amos_0045.nii.gz",
+    "bytes": 173625,
+    "zip_crc32": "cad67e85",
+    "sha256": "6273347e6c06093db66297d29592c8ca703a22cf558113ae92514b2fd0d0a94a"
+  },
+  {
+    "case": "amos_0010",
+    "role": "label",
+    "split": "training",
+    "path": "amos22/labelsTr/amos_0010.nii.gz",
+    "bytes": 114764,
+    "zip_crc32": "a7cbd539",
+    "sha256": "50c2d7bd6e4b9ad34a6c5d7387bb5b6c04e9242b68968a704f230cb675edf684"
+  },
+  {
+    "case": "amos_0110",
+    "role": "label",
+    "split": "training",
+    "path": "amos22/labelsTr/amos_0110.nii.gz",
+    "bytes": 123533,
+    "zip_crc32": "4441547d",
+    "sha256": "8970fd993f28e88b8f436b495f9405baaf8f31c064dc4080864f1cee4d23cc08"
+  },
+  {
+    "case": "amos_0173",
+    "role": "label",
+    "split": "training",
+    "path": "amos22/labelsTr/amos_0173.nii.gz",
+    "bytes": 255724,
+    "zip_crc32": "1b428155",
+    "sha256": "f67a53886586d7ac0740e195ef6ba19022bd01312263720d35517170b6323aa6"
+  },
+  {
+    "case": "amos_0102",
+    "role": "label",
+    "split": "training",
+    "path": "amos22/labelsTr/amos_0102.nii.gz",
+    "bytes": 202331,
+    "zip_crc32": "84fa0bb7",
+    "sha256": "55ff7e50e0331bb73b02d10e9836553fb65c2518720a99551030840efddd9710"
+  },
+  {
+    "case": "amos_0161",
+    "role": "label",
+    "split": "training",
+    "path": "amos22/labelsTr/amos_0161.nii.gz",
+    "bytes": 107060,
+    "zip_crc32": "07e1d51e",
+    "sha256": "4ced4d2ec8c5c96a333ab7e065218c25d291149c79f2bc9b2959b7db3ac752d9"
+  },
+  {
+    "case": "amos_0301",
+    "role": "label",
+    "split": "training",
+    "path": "amos22/labelsTr/amos_0301.nii.gz",
+    "bytes": 224720,
+    "zip_crc32": "2e5909fe",
+    "sha256": "c804fdd385251aa375d7c3b49fc060005ed72b8ca0365232035aeb17f38a3217"
+  },
+  {
+    "case": "amos_0362",
+    "role": "label",
+    "split": "training",
+    "path": "amos22/labelsTr/amos_0362.nii.gz",
+    "bytes": 204502,
+    "zip_crc32": "1730c475",
+    "sha256": "f489cb9be72269b1d9710b36fe8c97cea0508a4978ac83bd551e4825a9ed7083"
+  },
+  {
+    "case": "amos_0370",
+    "role": "label",
+    "split": "training",
+    "path": "amos22/labelsTr/amos_0370.nii.gz",
+    "bytes": 195675,
+    "zip_crc32": "cb37203d",
+    "sha256": "992979afa963f970b6f57c5669ce1c2c9dd42607fd514998b10272675c6d5152"
+  },
+  {
+    "case": "amos_0225",
+    "role": "label",
+    "split": "training",
+    "path": "amos22/labelsTr/amos_0225.nii.gz",
+    "bytes": 265391,
+    "zip_crc32": "a94eed93",
+    "sha256": "1fd9182e151caf688b6730c38f38c45285843142701251612019e0744b8c700e"
+  },
+  {
+    "case": "amos_0092",
+    "role": "label",
+    "split": "training",
+    "path": "amos22/labelsTr/amos_0092.nii.gz",
+    "bytes": 120231,
+    "zip_crc32": "53f035f9",
+    "sha256": "865a0374a54156e078ab1023e2b7b431d3277806f5b66c0c121af11ca47f2cd6"
+  },
+  {
+    "case": "amos_0192",
+    "role": "label",
+    "split": "training",
+    "path": "amos22/labelsTr/amos_0192.nii.gz",
+    "bytes": 102324,
+    "zip_crc32": "11b6ca82",
+    "sha256": "bb117e73c52aacc19cc12a9a8ba3d186adafb649738812b3dc691aa4af24fc9c"
+  },
+  {
+    "case": "amos_0358",
+    "role": "label",
+    "split": "training",
+    "path": "amos22/labelsTr/amos_0358.nii.gz",
+    "bytes": 427475,
+    "zip_crc32": "3a1f3cfb",
+    "sha256": "7a5109302b9ad0be158ecfc6bed71641ac4d9bce8ac7ce9ccbd616c3b14e5477"
+  },
+  {
+    "case": "amos_0180",
+    "role": "label",
+    "split": "training",
+    "path": "amos22/labelsTr/amos_0180.nii.gz",
+    "bytes": 170303,
+    "zip_crc32": "7b09e09d",
+    "sha256": "6b5fffe9ab4bba474fd0a5e16389d2ff364b2f0d2678d8be241ddaf3b13e9bbf"
+  },
+  {
+    "case": "amos_0337",
+    "role": "label",
+    "split": "training",
+    "path": "amos22/labelsTr/amos_0337.nii.gz",
+    "bytes": 262802,
+    "zip_crc32": "880e4e04",
+    "sha256": "a4493a94aa3eee9175a069ba284283c290d31bb35f96cb7bf9fb012fb4ae8cfc"
+  },
+  {
+    "case": "amos_0237",
+    "role": "label",
+    "split": "training",
+    "path": "amos22/labelsTr/amos_0237.nii.gz",
+    "bytes": 347513,
+    "zip_crc32": "8755cb94",
+    "sha256": "e5ec95fa48e1889dcc7b1f93c7a94426493d624e41c0f65d36d086bff520ca0f"
+  },
+  {
+    "case": "amos_0405",
+    "role": "label",
+    "split": "training",
+    "path": "amos22/labelsTr/amos_0405.nii.gz",
+    "bytes": 186303,
+    "zip_crc32": "1c918e02",
+    "sha256": "5c624bc1ed3ab9ec2857333b9e47acb8d002b3c6e3c0dd7d60dc675da9d7a135"
+  },
+  {
+    "case": "amos_0254",
+    "role": "label",
+    "split": "training",
+    "path": "amos22/labelsTr/amos_0254.nii.gz",
+    "bytes": 131452,
+    "zip_crc32": "98aa559f",
+    "sha256": "49787031f6240f7a7a40669d43ab9913e88376578f5ff1d2a9a23f848c76aaca"
+  },
+  {
+    "case": "amos_0006",
+    "role": "label",
+    "split": "training",
+    "path": "amos22/labelsTr/amos_0006.nii.gz",
+    "bytes": 117758,
+    "zip_crc32": "2aae6b63",
+    "sha256": "a8d5d45e11aac907b96e5e5c65f2697d102ca8afd3b14dbcb4eef455202a22d5"
+  },
+  {
+    "case": "amos_0118",
+    "role": "label",
+    "split": "training",
+    "path": "amos22/labelsTr/amos_0118.nii.gz",
+    "bytes": 87394,
+    "zip_crc32": "3dd8c894",
+    "sha256": "364fdd2ed0a2d08018628972be376ebb8be9f1462be898e9dbbf2bb97e476e74"
+  },
+  {
+    "case": "amos_0069",
+    "role": "label",
+    "split": "training",
+    "path": "amos22/labelsTr/amos_0069.nii.gz",
+    "bytes": 107391,
+    "zip_crc32": "0901d78f",
+    "sha256": "c63f9391ad2e04ece59419502ef7836922bdf7709c732f2e0e96b1d283645400"
+  },
+  {
+    "case": "amos_0014",
+    "role": "label",
+    "split": "training",
+    "path": "amos22/labelsTr/amos_0014.nii.gz",
+    "bytes": 88757,
+    "zip_crc32": "1d2a14bb",
+    "sha256": "374f6a7a4aad978139153f7125e65bf20220231d3ad321bde2477c3c37f41949"
+  },
+  {
+    "case": "amos_0077",
+    "role": "label",
+    "split": "training",
+    "path": "amos22/labelsTr/amos_0077.nii.gz",
+    "bytes": 191407,
+    "zip_crc32": "d1bc9ad6",
+    "sha256": "acb28e49aa31e82ffcdab1f6e784d0dfb0598535956f3ca9d8638a75c78e27dc"
+  },
+  {
+    "case": "amos_0177",
+    "role": "label",
+    "split": "training",
+    "path": "amos22/labelsTr/amos_0177.nii.gz",
+    "bytes": 126524,
+    "zip_crc32": "12e2d23a",
+    "sha256": "c512c95608b90d3e6839f6fe1bde4ba151b639ce36c0bcf09536036cfa924acb"
+  },
+  {
+    "case": "amos_0395",
+    "role": "label",
+    "split": "training",
+    "path": "amos22/labelsTr/amos_0395.nii.gz",
+    "bytes": 188862,
+    "zip_crc32": "4aeb55b1",
+    "sha256": "5df117aff890b2a21528933ed6a0fe0a074ec7ca07a8e7470cbfbe331825d9ca"
+  },
+  {
+    "case": "amos_0141",
+    "role": "label",
+    "split": "training",
+    "path": "amos22/labelsTr/amos_0141.nii.gz",
+    "bytes": 88445,
+    "zip_crc32": "44eed95a",
+    "sha256": "ecbb99a7ed1d333e25df09fff5e85abb3b79539ca41599900cb5252f0f46e376"
+  },
+  {
+    "case": "amos_0387",
+    "role": "label",
+    "split": "training",
+    "path": "amos22/labelsTr/amos_0387.nii.gz",
+    "bytes": 198404,
+    "zip_crc32": "969cf0a4",
+    "sha256": "b82a46133554e1261d6c674c06c9594416032ec284205574d621e499691c9de3"
+  },
+  {
+    "case": "amos_0030",
+    "role": "label",
+    "split": "training",
+    "path": "amos22/labelsTr/amos_0030.nii.gz",
+    "bytes": 111873,
+    "zip_crc32": "1ce02caa",
+    "sha256": "b56f5ef0139458d02b550f4111a135baf1ab18390d5c405975b3b422599324ce"
+  },
+  {
+    "case": "amos_0153",
+    "role": "label",
+    "split": "training",
+    "path": "amos22/labelsTr/amos_0153.nii.gz",
+    "bytes": 103594,
+    "zip_crc32": "c6379e45",
+    "sha256": "462aff10a059e054ef3fb109b3e500d48e7c9de0620ff668f58f6e7ddcf1bb81"
+  },
+  {
+    "case": "amos_0299",
+    "role": "label",
+    "split": "training",
+    "path": "amos22/labelsTr/amos_0299.nii.gz",
+    "bytes": 167029,
+    "zip_crc32": "8f2dbc52",
+    "sha256": "6a28deb4f346c946b6767aa1580d277162c6916c7f29324591be42c98a02b409"
+  },
+  {
+    "case": "amos_0184",
+    "role": "label",
+    "split": "training",
+    "path": "amos22/labelsTr/amos_0184.nii.gz",
+    "bytes": 92434,
+    "zip_crc32": "86f1c3c0",
+    "sha256": "7490180f59bd27683941508c7dda1a7c79ec9fa8c971868a045cbdc9081bd6ff"
+  },
+  {
+    "case": "amos_0084",
+    "role": "label",
+    "split": "training",
+    "path": "amos22/labelsTr/amos_0084.nii.gz",
+    "bytes": 95841,
+    "zip_crc32": "f06f5b65",
+    "sha256": "d5452616b211d20bf5f22b2a43d4f7536e6e13276b147b6f8020dc87d099973c"
+  },
+  {
+    "case": "amos_0401",
+    "role": "label",
+    "split": "training",
+    "path": "amos22/labelsTr/amos_0401.nii.gz",
+    "bytes": 178054,
+    "zip_crc32": "9a48f35e",
+    "sha256": "8b05a527f1736bb5b3950967554bc0f3492f2a981d420bcb9ed3551176dffc4b"
+  },
+  {
+    "case": "amos_0350",
+    "role": "label",
+    "split": "training",
+    "path": "amos22/labelsTr/amos_0350.nii.gz",
+    "bytes": 298941,
+    "zip_crc32": "cb3606ac",
+    "sha256": "88b20b6df7ce65c85ab86a9e2d18e298cedbac724679c70d7a797df36583923f"
+  },
+  {
+    "case": "amos_0321",
+    "role": "label",
+    "split": "training",
+    "path": "amos22/labelsTr/amos_0321.nii.gz",
+    "bytes": 226352,
+    "zip_crc32": "e06bda8c",
+    "sha256": "1c9972d5385d95181d2f697e5a0863b566f9e1d4c59ce3d14983ba83f3ba8ea6"
+  },
+  {
+    "case": "amos_0196",
+    "role": "label",
+    "split": "training",
+    "path": "amos22/labelsTr/amos_0196.nii.gz",
+    "bytes": 94428,
+    "zip_crc32": "8c57865f",
+    "sha256": "e826260717e9f28e9663b78bcacdce962d0e87d3f10c7970f270ae9b6de82bcb"
+  },
+  {
+    "case": "amos_0242",
+    "role": "label",
+    "split": "training",
+    "path": "amos22/labelsTr/amos_0242.nii.gz",
+    "bytes": 323374,
+    "zip_crc32": "7eccbb6c",
+    "sha256": "2ddfa80002d6519dfcfee50069ff445af8e90a503b3ca61a35036994449718da"
+  },
+  {
+    "case": "amos_0088",
+    "role": "label",
+    "split": "training",
+    "path": "amos22/labelsTr/amos_0088.nii.gz",
+    "bytes": 69452,
+    "zip_crc32": "43b2b6f5",
+    "sha256": "e11b4fda234d2a5d5bc134294954aa361b52ebc11961b129262ee463e5d0145b"
+  },
+  {
+    "case": "amos_0188",
+    "role": "label",
+    "split": "training",
+    "path": "amos22/labelsTr/amos_0188.nii.gz",
+    "bytes": 116448,
+    "zip_crc32": "faf3cf28",
+    "sha256": "f59d53fe46dd16c7e8fb11b195c880eeafc1187964d13c306a06a00ccc991a19"
+  },
+  {
+    "case": "amos_0217",
+    "role": "label",
+    "split": "training",
+    "path": "amos22/labelsTr/amos_0217.nii.gz",
+    "bytes": 333914,
+    "zip_crc32": "0c093311",
+    "sha256": "755244475b2bed237411f0c10462eb92c710c6f2e65d8364de3d262bb7c03b09"
+  },
+  {
+    "case": "amos_0317",
+    "role": "label",
+    "split": "training",
+    "path": "amos22/labelsTr/amos_0317.nii.gz",
+    "bytes": 312159,
+    "zip_crc32": "0301d83a",
+    "sha256": "eeb8d6f9e071ada7878383e7b464c61b46368adbce0c8acb149e989af8796381"
+  },
+  {
+    "case": "amos_0274",
+    "role": "label",
+    "split": "training",
+    "path": "amos22/labelsTr/amos_0274.nii.gz",
+    "bytes": 325903,
+    "zip_crc32": "203b299c",
+    "sha256": "b5b4fd5d07eeb1d09f453242b72f9cd7d78ede33486e3eda9a5242ce03b1ecf7"
+  },
+  {
+    "case": "amos_0374",
+    "role": "label",
+    "split": "training",
+    "path": "amos22/labelsTr/amos_0374.nii.gz",
+    "bytes": 163929,
+    "zip_crc32": "7aed542c",
+    "sha256": "a6e58a7ead41da1c88db39790893a7662bf8a774e49c1b1446fa1fb8e646cbb4"
+  },
+  {
+    "case": "amos_0378",
+    "role": "label",
+    "split": "training",
+    "path": "amos22/labelsTr/amos_0378.nii.gz",
+    "bytes": 186360,
+    "zip_crc32": "9b7c60a4",
+    "sha256": "197b8a47d000945ccfa76a2c75b4acf91d3253d1a23d4df70767f7dd56b28127"
+  },
+  {
+    "case": "amos_0366",
+    "role": "label",
+    "split": "training",
+    "path": "amos22/labelsTr/amos_0366.nii.gz",
+    "bytes": 167240,
+    "zip_crc32": "cd07b58a",
+    "sha256": "ff4253bc7c4bea346be7bafdfe2f09a1863b2e4456c1ec82a9259b9929f556ec"
+  },
+  {
+    "case": "amos_0094",
+    "role": "label",
+    "split": "training",
+    "path": "amos22/labelsTr/amos_0094.nii.gz",
+    "bytes": 91643,
+    "zip_crc32": "481f4cf0",
+    "sha256": "cb2178025c2963d8e8b5d1b7782835d5e337582b72ca9c821127ab23b95772f9"
+  },
+  {
+    "case": "amos_0403",
+    "role": "label",
+    "split": "training",
+    "path": "amos22/labelsTr/amos_0403.nii.gz",
+    "bytes": 184873,
+    "zip_crc32": "38e879e8",
+    "sha256": "d977b057db842945b47a28d86cac8de78e6211ca99ba41ebc88162d9e4acbdd0"
+  },
+  {
+    "case": "amos_0198",
+    "role": "label",
+    "split": "training",
+    "path": "amos22/labelsTr/amos_0198.nii.gz",
+    "bytes": 92019,
+    "zip_crc32": "b32bcf26",
+    "sha256": "77a108606810b3ebd5c4f1eecf38f850ea28d7749a493008c5ed4f9c044fcfaf"
+  },
+  {
+    "case": "amos_0098",
+    "role": "label",
+    "split": "training",
+    "path": "amos22/labelsTr/amos_0098.nii.gz",
+    "bytes": 96012,
+    "zip_crc32": "8d4c6f4a",
+    "sha256": "42d4edd4724e27a629ea288ef5fbc7282eb191fbb39f2f6f24c27173230dea9e"
+  },
+  {
+    "case": "amos_0186",
+    "role": "label",
+    "split": "training",
+    "path": "amos22/labelsTr/amos_0186.nii.gz",
+    "bytes": 176007,
+    "zip_crc32": "240f8a9a",
+    "sha256": "a2db77530bfc7de6538a4483758887938e2cdff70a650a519c81c3db6239f413"
+  },
+  {
+    "case": "amos_0086",
+    "role": "label",
+    "split": "training",
+    "path": "amos22/labelsTr/amos_0086.nii.gz",
+    "bytes": 86095,
+    "zip_crc32": "6c727a3b",
+    "sha256": "ee6e907a4da9161e965be9985b7bd33d69feb0c8cc86811f0ebecb9f7a0d1278"
+  },
+  {
+    "case": "amos_0231",
+    "role": "label",
+    "split": "training",
+    "path": "amos22/labelsTr/amos_0231.nii.gz",
+    "bytes": 108511,
+    "zip_crc32": "667fa3ff",
+    "sha256": "1ec88f3cf3724bb6e6e4d6658db8dd41b31764b5b83c4ca2e547ece4a3ffe371"
+  },
+  {
+    "case": "amos_0264",
+    "role": "label",
+    "split": "training",
+    "path": "amos22/labelsTr/amos_0264.nii.gz",
+    "bytes": 283054,
+    "zip_crc32": "84b6827a",
+    "sha256": "96612acaf994758b22f8f66aa4de33555b534be771fa6266e1c5ccb0f7ef93a1"
+  },
+  {
+    "case": "amos_0307",
+    "role": "label",
+    "split": "training",
+    "path": "amos22/labelsTr/amos_0307.nii.gz",
+    "bytes": 310170,
+    "zip_crc32": "a8ec6c7e",
+    "sha256": "cc9c5786f5a5e7a600add6f7e4c53770a032490ba84464ba7564f7332aec8225"
+  },
+  {
+    "case": "amos_0276",
+    "role": "label",
+    "split": "training",
+    "path": "amos22/labelsTr/amos_0276.nii.gz",
+    "bytes": 266871,
+    "zip_crc32": "5c468470",
+    "sha256": "720ec6f71804da8909ab3bb1c9b393f7308b84f76f6eae759fba93f9fb855c25"
+  },
+  {
+    "case": "amos_0376",
+    "role": "label",
+    "split": "training",
+    "path": "amos22/labelsTr/amos_0376.nii.gz",
+    "bytes": 151644,
+    "zip_crc32": "53d66878",
+    "sha256": "0631155f98f4940e8b1dd359fa70986b47b3caf37b3118375c7c44a86c19fd10"
+  },
+  {
+    "case": "amos_0268",
+    "role": "label",
+    "split": "training",
+    "path": "amos22/labelsTr/amos_0268.nii.gz",
+    "bytes": 333990,
+    "zip_crc32": "6117b1e5",
+    "sha256": "67b4869186f259de1307b0dad68e8d5ff5683b882b9f6b3d8ff0ad418d25d9c8"
+  },
+  {
+    "case": "amos_0215",
+    "role": "label",
+    "split": "training",
+    "path": "amos22/labelsTr/amos_0215.nii.gz",
+    "bytes": 272881,
+    "zip_crc32": "662c871e",
+    "sha256": "caa213cf58c3f6bf931c690158a93730c8a381cb6fbaafd5962263e70bc44d63"
+  },
+  {
+    "case": "amos_0075",
+    "role": "label",
+    "split": "training",
+    "path": "amos22/labelsTr/amos_0075.nii.gz",
+    "bytes": 80000,
+    "zip_crc32": "63df8d1b",
+    "sha256": "a386fd9dfd26355f096ef1cff048c8f7aac756859a109c7d6e166516100c0c3b"
+  },
+  {
+    "case": "amos_0175",
+    "role": "label",
+    "split": "training",
+    "path": "amos22/labelsTr/amos_0175.nii.gz",
+    "bytes": 116811,
+    "zip_crc32": "4a01efcf",
+    "sha256": "e47652bbae77bcf8a2c1a08538b6ccb861ed04b93137387783c57de20cbb7224"
+  },
+  {
+    "case": "amos_0016",
+    "role": "label",
+    "split": "training",
+    "path": "amos22/labelsTr/amos_0016.nii.gz",
+    "bytes": 97823,
+    "zip_crc32": "5e07eb8a",
+    "sha256": "a3f7700627bf891d5de932cd64e3dfa721e2da466df51cc6f13b271746d90b74"
+  },
+  {
+    "case": "amos_0116",
+    "role": "label",
+    "split": "training",
+    "path": "amos22/labelsTr/amos_0116.nii.gz",
+    "bytes": 110468,
+    "zip_crc32": "af1e7328",
+    "sha256": "99efd28afa7dd0bdeb64249f625e79039cae28beeacc6447269e8ef0bbf61d85"
+  },
+  {
+    "case": "amos_0067",
+    "role": "label",
+    "split": "training",
+    "path": "amos22/labelsTr/amos_0067.nii.gz",
+    "bytes": 104341,
+    "zip_crc32": "005caf38",
+    "sha256": "2dd74b1e1153bef1c41ed4e8b7dde6e857c3e97c4cfec34d7fc32d85be7126aa"
+  },
+  {
+    "case": "amos_0179",
+    "role": "label",
+    "split": "training",
+    "path": "amos22/labelsTr/amos_0179.nii.gz",
+    "bytes": 125610,
+    "zip_crc32": "46bdb8b1",
+    "sha256": "57b50c07e3588c4d88f0d4bfa93d07662e744526e986a49c3c0f14359b402e69"
+  },
+  {
+    "case": "amos_0079",
+    "role": "label",
+    "split": "training",
+    "path": "amos22/labelsTr/amos_0079.nii.gz",
+    "bytes": 180218,
+    "zip_crc32": "91df3a7d",
+    "sha256": "327eaa4696c41e86f1c61f847517b55485c9967f2a0e79535beb091d8017ca36"
+  },
+  {
+    "case": "amos_0104",
+    "role": "label",
+    "split": "training",
+    "path": "amos22/labelsTr/amos_0104.nii.gz",
+    "bytes": 114973,
+    "zip_crc32": "fa2fe7a3",
+    "sha256": "a9e5e24e73b9473f590b5615c434fd0a396ff83d227f9346436c83303858d235"
+  },
+  {
+    "case": "amos_0004",
+    "role": "label",
+    "split": "training",
+    "path": "amos22/labelsTr/amos_0004.nii.gz",
+    "bytes": 72645,
+    "zip_crc32": "5d2116df",
+    "sha256": "cb8bac8e724ccff8842285f460c0d5ab361aa15c4bab25bd371a25fef9cf79b3"
+  },
+  {
+    "case": "amos_0043",
+    "role": "label",
+    "split": "training",
+    "path": "amos22/labelsTr/amos_0043.nii.gz",
+    "bytes": 88940,
+    "zip_crc32": "2df7e5fd",
+    "sha256": "b2f2d47b81d67e3c28d4e7106038ecac3796ac77d7d730913c201e565d651990"
+  },
+  {
+    "case": "amos_0143",
+    "role": "label",
+    "split": "training",
+    "path": "amos22/labelsTr/amos_0143.nii.gz",
+    "bytes": 163308,
+    "zip_crc32": "a0dc2516",
+    "sha256": "c0759e7846af46d428877218770f0115817e5458c22b94a894d7291f9d1b08ac"
+  },
+  {
+    "case": "amos_0297",
+    "role": "label",
+    "split": "training",
+    "path": "amos22/labelsTr/amos_0297.nii.gz",
+    "bytes": 362614,
+    "zip_crc32": "d5af3a88",
+    "sha256": "0e91c108b0043f9f30c0d4a88da11ac1ab3334bbd07f4a732522947eaa42f119"
+  },
+  {
+    "case": "amos_0001",
+    "role": "image",
+    "split": "training",
+    "path": "amos22/imagesTr/amos_0001.nii.gz",
+    "bytes": 45595967,
+    "zip_crc32": "46c8dcdc",
+    "sha256": "0a47b12e7ffd0cd5b11cd97ab7727c1a0b555e24281763cbc68d851fa6706803"
+  },
+  {
+    "case": "amos_0162",
+    "role": "image",
+    "split": "training",
+    "path": "amos22/imagesTr/amos_0162.nii.gz",
+    "bytes": 18216391,
+    "zip_crc32": "61ef2376",
+    "sha256": "a11e3867a4627c6daad34d0ff02167b3edc0f0ec231b36f748a567dc115fdc8c"
+  },
+  {
+    "case": "amos_0113",
+    "role": "image",
+    "split": "training",
+    "path": "amos22/imagesTr/amos_0113.nii.gz",
+    "bytes": 42005140,
+    "zip_crc32": "3f4fd551",
+    "sha256": "126a2728930f8c6857c9b395b9007b2c04f1d690ad1d4175c886264dae27a947"
+  },
+  {
+    "case": "amos_0170",
+    "role": "image",
+    "split": "training",
+    "path": "amos22/imagesTr/amos_0170.nii.gz",
+    "bytes": 27992830,
+    "zip_crc32": "d2caafbb",
+    "sha256": "54d448052753e83389e61eff8cf2f56668a58274af9fb1ce90fc54e2989d31ad"
+  },
+  {
+    "case": "amos_0158",
+    "role": "image",
+    "split": "training",
+    "path": "amos22/imagesTr/amos_0158.nii.gz",
+    "bytes": 19782563,
+    "zip_crc32": "c2d1651b",
+    "sha256": "f40245eef728a9540cb5a338011903d2a7f5af8db6f858f6574b397981a66361"
+  },
+  {
+    "case": "amos_0058",
+    "role": "image",
+    "split": "training",
+    "path": "amos22/imagesTr/amos_0058.nii.gz",
+    "bytes": 44187026,
+    "zip_crc32": "97c7e834",
+    "sha256": "d8fe730647d059b7c007a9d7c532f30c04973e66d12110b55f8f0bc570b45357"
+  },
+  {
+    "case": "amos_0392",
+    "role": "image",
+    "split": "training",
+    "path": "amos22/imagesTr/amos_0392.nii.gz",
+    "bytes": 43102338,
+    "zip_crc32": "f4cf484b",
+    "sha256": "472521416101b1aae1529fda6173ef452282dad352df9ff08a9d8cd83e6356a3"
+  },
+  {
+    "case": "amos_0125",
+    "role": "image",
+    "split": "training",
+    "path": "amos22/imagesTr/amos_0125.nii.gz",
+    "bytes": 52651528,
+    "zip_crc32": "b3f02be9",
+    "sha256": "6f77a1d81eb6fa59b21fc227efc95ee51450ba9088a2ec0010734986a55630c3"
+  },
+  {
+    "case": "amos_0025",
+    "role": "image",
+    "split": "training",
+    "path": "amos22/imagesTr/amos_0025.nii.gz",
+    "bytes": 17311635,
+    "zip_crc32": "b02b9a07",
+    "sha256": "a0c6be5a17412f7fcc9ac668caa7a5b5f7385382d450b0979c6aec81be64e92a"
+  },
+  {
+    "case": "amos_0137",
+    "role": "image",
+    "split": "training",
+    "path": "amos22/imagesTr/amos_0137.nii.gz",
+    "bytes": 27058903,
+    "zip_crc32": "5969bdbb",
+    "sha256": "d29356acf7c0cd3cfda1f567c4e5921f19db046d055ebfb347ce8989df17adca"
+  },
+  {
+    "case": "amos_0380",
+    "role": "image",
+    "split": "training",
+    "path": "amos22/imagesTr/amos_0380.nii.gz",
+    "bytes": 47694091,
+    "zip_crc32": "7d2093c2",
+    "sha256": "6ccb8113ef6209fcf7bcd93a16d511d02d473f3000b3ec1e08be89377b09695f"
+  },
+  {
+    "case": "amos_0054",
+    "role": "image",
+    "split": "training",
+    "path": "amos22/imagesTr/amos_0054.nii.gz",
+    "bytes": 43843394,
+    "zip_crc32": "e9c66009",
+    "sha256": "81d33919ae5d219a93d4980d8e9d28724c6ed77aa1782902e404cc00d485b5ba"
+  },
+  {
+    "case": "amos_0154",
+    "role": "image",
+    "split": "training",
+    "path": "amos22/imagesTr/amos_0154.nii.gz",
+    "bytes": 19388204,
+    "zip_crc32": "f79f3f1e",
+    "sha256": "a73b027bc210e43a67db0d1dd473e93dc15ff995f52b438231b67e5610fdd4cb"
+  },
+  {
+    "case": "amos_0129",
+    "role": "image",
+    "split": "training",
+    "path": "amos22/imagesTr/amos_0129.nii.gz",
+    "bytes": 29298120,
+    "zip_crc32": "393ab6b0",
+    "sha256": "350e1d16ebd7cdeca79b7e27e8dcb96fc470d17680c3f5278875e09d93fe6fd9"
+  },
+  {
+    "case": "amos_0249",
+    "role": "image",
+    "split": "training",
+    "path": "amos22/imagesTr/amos_0249.nii.gz",
+    "bytes": 86620544,
+    "zip_crc32": "29f675b0",
+    "sha256": "82125630c45c600479785294c15a378f2d21df911454825853f191114534915f"
+  },
+  {
+    "case": "amos_0349",
+    "role": "image",
+    "split": "training",
+    "path": "amos22/imagesTr/amos_0349.nii.gz",
+    "bytes": 27462489,
+    "zip_crc32": "36c8a49a",
+    "sha256": "b686cf92840bf4235acdd4a22c49ae0439ac9b4eb9c480481b81795c5ff9a5aa"
+  },
+  {
+    "case": "amos_0083",
+    "role": "image",
+    "split": "training",
+    "path": "amos22/imagesTr/amos_0083.nii.gz",
+    "bytes": 22869083,
+    "zip_crc32": "84b24db7",
+    "sha256": "35b7bb963cd626f3702153d16ac1c62710319535fc5ba4748818666b7ae29510"
+  },
+  {
+    "case": "amos_0406",
+    "role": "image",
+    "split": "training",
+    "path": "amos22/imagesTr/amos_0406.nii.gz",
+    "bytes": 41092106,
+    "zip_crc32": "5f97ae60",
+    "sha256": "a5263092e56b41c1a138effff5d2d1bcaea35f5a3910b53270a74370a70560c2"
+  },
+  {
+    "case": "amos_0226",
+    "role": "image",
+    "split": "training",
+    "path": "amos22/imagesTr/amos_0226.nii.gz",
+    "bytes": 89312096,
+    "zip_crc32": "6ccb48bd",
+    "sha256": "e0a6468e148ed3837f16bb501470d2f6f29d92a9646c383ac3a5eb210d055439"
+  },
+  {
+    "case": "amos_0245",
+    "role": "image",
+    "split": "training",
+    "path": "amos22/imagesTr/amos_0245.nii.gz",
+    "bytes": 53087571,
+    "zip_crc32": "92611ff4",
+    "sha256": "52fcc4cd8c35d139b7433cefd1bbb1229a764ed01f4e1ca716082e30b529f832"
+  },
+  {
+    "case": "amos_0273",
+    "role": "image",
+    "split": "training",
+    "path": "amos22/imagesTr/amos_0273.nii.gz",
+    "bytes": 67878625,
+    "zip_crc32": "170a745b",
+    "sha256": "38c8665f400454d6d71627ac5da27ef9f1895ea82c4d1c05d5c93aa8b4c99abf"
+  },
+  {
+    "case": "amos_0302",
+    "role": "image",
+    "split": "training",
+    "path": "amos22/imagesTr/amos_0302.nii.gz",
+    "bytes": 23360279,
+    "zip_crc32": "6a252991",
+    "sha256": "41637d736c034c250591c8eb33ae6876783d97bd3c1e8333ae32791d9b62f07e"
+  },
+  {
+    "case": "amos_0361",
+    "role": "image",
+    "split": "training",
+    "path": "amos22/imagesTr/amos_0361.nii.gz",
+    "bytes": 49550472,
+    "zip_crc32": "7c657378",
+    "sha256": "a06dc8ff9772df4ba586a86d3b38755449a34794a926d78b1b9adfdceebb0b00"
+  },
+  {
+    "case": "amos_0408",
+    "role": "image",
+    "split": "training",
+    "path": "amos22/imagesTr/amos_0408.nii.gz",
+    "bytes": 50564085,
+    "zip_crc32": "6014ebdd",
+    "sha256": "fc8d9186ccad5f12557266d21d45a94b40f175aa8db925f9167c908f83561786"
+  },
+  {
+    "case": "amos_0259",
+    "role": "image",
+    "split": "training",
+    "path": "amos22/imagesTr/amos_0259.nii.gz",
+    "bytes": 16622488,
+    "zip_crc32": "0ca92e30",
+    "sha256": "9c613016a98e62605a97439f28b30423aa0df74d61420b699a051e61af484106"
+  },
+  {
+    "case": "amos_0193",
+    "role": "image",
+    "split": "training",
+    "path": "amos22/imagesTr/amos_0193.nii.gz",
+    "bytes": 25032948,
+    "zip_crc32": "a1f51323",
+    "sha256": "df6fdef5c4cc73de853d05976412162294e68455b4ed3fe3bd4c87162fef7c9b"
+  },
+  {
+    "case": "amos_0224",
+    "role": "image",
+    "split": "training",
+    "path": "amos22/imagesTr/amos_0224.nii.gz",
+    "bytes": 61424596,
+    "zip_crc32": "7961e133",
+    "sha256": "9381583da12fb040e13a428b7d1e1d4e46cb7c7ef1a1813099e5d89c43b2c5d9"
+  },
+  {
+    "case": "amos_0404",
+    "role": "image",
+    "split": "training",
+    "path": "amos22/imagesTr/amos_0404.nii.gz",
+    "bytes": 43160842,
+    "zip_crc32": "95e55dcb",
+    "sha256": "aaf09b72de9d35887b0663aa7a3385698a005cda1d62571b2d5f9f2462780ae9"
+  },
+  {
+    "case": "amos_0081",
+    "role": "image",
+    "split": "training",
+    "path": "amos22/imagesTr/amos_0081.nii.gz",
+    "bytes": 49118772,
+    "zip_crc32": "0649c359",
+    "sha256": "871c60c5a0eacbc3a250e8d162bdd26c50f65b05f1a57d075dfdac6c7b74030c"
+  },
+  {
+    "case": "amos_0181",
+    "role": "image",
+    "split": "training",
+    "path": "amos22/imagesTr/amos_0181.nii.gz",
+    "bytes": 25548686,
+    "zip_crc32": "d98c424c",
+    "sha256": "c85daa672561c5c82107d45f90ab689ee464c7c7b51d7e97780b708d375ea6da"
+  },
+  {
+    "case": "amos_0336",
+    "role": "image",
+    "split": "training",
+    "path": "amos22/imagesTr/amos_0336.nii.gz",
+    "bytes": 84792828,
+    "zip_crc32": "0827ba49",
+    "sha256": "661573bca1bc03543fae09b9e1c83dd20f3504404ae5678c369313e017d690dc"
+  },
+  {
+    "case": "amos_0263",
+    "role": "image",
+    "split": "training",
+    "path": "amos22/imagesTr/amos_0263.nii.gz",
+    "bytes": 34723943,
+    "zip_crc32": "a1414ac5",
+    "sha256": "bbb2a0e3200a79533279c4b106eb0b6a49348bbe8730636e4e9f9c168ea0751f"
+  },
+  {
+    "case": "amos_0371",
+    "role": "image",
+    "split": "training",
+    "path": "amos22/imagesTr/amos_0371.nii.gz",
+    "bytes": 49646704,
+    "zip_crc32": "2c0c40c5",
+    "sha256": "ff8b220d6e64e0593e71fb5bd9dd6ba0a4e42ca45efbb85a2dedc55ea374a175"
+  },
+  {
+    "case": "amos_0212",
+    "role": "image",
+    "split": "training",
+    "path": "amos22/imagesTr/amos_0212.nii.gz",
+    "bytes": 60489318,
+    "zip_crc32": "1eb16549",
+    "sha256": "7f7e8c35dae7d1fcc67e414c008c8b60e9006a8af5674655f4ca41befdddaaec"
+  },
+  {
+    "case": "amos_0172",
+    "role": "image",
+    "split": "training",
+    "path": "amos22/imagesTr/amos_0172.nii.gz",
+    "bytes": 48373507,
+    "zip_crc32": "0c89b413",
+    "sha256": "73edc7611d245f9d646685ef38adc41229b9fe3bfad912066ecb88b521863583"
+  },
+  {
+    "case": "amos_0072",
+    "role": "image",
+    "split": "training",
+    "path": "amos22/imagesTr/amos_0072.nii.gz",
+    "bytes": 43856465,
+    "zip_crc32": "9433c121",
+    "sha256": "f12c010719ea0ec86d86bc18aed9d707526094afd5f7fb994d292c8389ef6b3f"
+  },
+  {
+    "case": "amos_0111",
+    "role": "image",
+    "split": "training",
+    "path": "amos22/imagesTr/amos_0111.nii.gz",
+    "bytes": 24017471,
+    "zip_crc32": "b13b3e7e",
+    "sha256": "18965ee51f78a46b45539650f9aa70719df1e30d88b196c59bb5c2fc28b4fd1e"
+  },
+  {
+    "case": "amos_0011",
+    "role": "image",
+    "split": "training",
+    "path": "amos22/imagesTr/amos_0011.nii.gz",
+    "bytes": 20161385,
+    "zip_crc32": "ef06cd47",
+    "sha256": "e6daf96e922f67f990bbd829d46e092e5dd2b61e87bca31c545780b0ad2854ff"
+  },
+  {
+    "case": "amos_0060",
+    "role": "image",
+    "split": "training",
+    "path": "amos22/imagesTr/amos_0060.nii.gz",
+    "bytes": 65188537,
+    "zip_crc32": "ad58f83f",
+    "sha256": "f3e853577ffc84005febc9024aa6db4b6d7e2340180c7a58bbdae9c5d7dbe3d9"
+  },
+  {
+    "case": "amos_0160",
+    "role": "image",
+    "split": "training",
+    "path": "amos22/imagesTr/amos_0160.nii.gz",
+    "bytes": 18084510,
+    "zip_crc32": "4e8bd2c0",
+    "sha256": "0898d3ffbb8634d007e66c1e2334986fe6e06732c8da8a3e861b0eac38afb385"
+  },
+  {
+    "case": "amos_0103",
+    "role": "image",
+    "split": "training",
+    "path": "amos22/imagesTr/amos_0103.nii.gz",
+    "bytes": 41120502,
+    "zip_crc32": "afe06d94",
+    "sha256": "c2e488fcc2a0e41aff555243d893162d4ad4f18d55f866ff77636237ac6db1c1"
+  },
+  {
+    "case": "amos_0156",
+    "role": "image",
+    "split": "training",
+    "path": "amos22/imagesTr/amos_0156.nii.gz",
+    "bytes": 15097288,
+    "zip_crc32": "18062a15",
+    "sha256": "bbf356bdf4af888070f32e3f3ecce3ffaef7486cc7ad008df455dfbfc46d8746"
+  },
+  {
+    "case": "amos_0048",
+    "role": "image",
+    "split": "training",
+    "path": "amos22/imagesTr/amos_0048.nii.gz",
+    "bytes": 55453645,
+    "zip_crc32": "f6f2a09f",
+    "sha256": "66aa8362cbb29fc2df9ce4dc6b7d5a483aa8b0a4dc5a61d784eab7c04c3279e6"
+  },
+  {
+    "case": "amos_0035",
+    "role": "image",
+    "split": "training",
+    "path": "amos22/imagesTr/amos_0035.nii.gz",
+    "bytes": 20435703,
+    "zip_crc32": "6cd499f2",
+    "sha256": "813b6ba2bbcbd5d65d60e0a8f3a647ec0b5487b2796ca5e19f0759b0a59fb5d5"
+  },
+  {
+    "case": "amos_0282",
+    "role": "image",
+    "split": "training",
+    "path": "amos22/imagesTr/amos_0282.nii.gz",
+    "bytes": 73173278,
+    "zip_crc32": "d3e387c8",
+    "sha256": "5cae85beb7bbdb90e42c469f5918da34591b5aaa5e55fcaae4c4adbd0857922b"
+  },
+  {
+    "case": "amos_0135",
+    "role": "image",
+    "split": "training",
+    "path": "amos22/imagesTr/amos_0135.nii.gz",
+    "bytes": 29055709,
+    "zip_crc32": "e7c5d733",
+    "sha256": "fc6e2e56d620504b7418f6e6f59d99cf42406b6a19fa15f3ff014210d6a7df7f"
+  },
+  {
+    "case": "amos_0044",
+    "role": "image",
+    "split": "training",
+    "path": "amos22/imagesTr/amos_0044.nii.gz",
+    "bytes": 57170136,
+    "zip_crc32": "eb0f7871",
+    "sha256": "f3775ac96ea2616ce872530f09b7bca7c7b8a83dbc55ed7b91d67c49d7c7408c"
+  },
+  {
+    "case": "amos_0390",
+    "role": "image",
+    "split": "training",
+    "path": "amos22/imagesTr/amos_0390.nii.gz",
+    "bytes": 46363141,
+    "zip_crc32": "ad261861",
+    "sha256": "f4bce81fd29d2fbd9e64f6865abafb4d579523862676200509de46018fbdbc4f"
+  },
+  {
+    "case": "amos_0127",
+    "role": "image",
+    "split": "training",
+    "path": "amos22/imagesTr/amos_0127.nii.gz",
+    "bytes": 16875440,
+    "zip_crc32": "6052de28",
+    "sha256": "790b314d6dd39fd648e9bd7af0768686eee6efc0fb4bc7528d69b7fda35458a1"
+  },
+  {
+    "case": "amos_0027",
+    "role": "image",
+    "split": "training",
+    "path": "amos22/imagesTr/amos_0027.nii.gz",
+    "bytes": 27414802,
+    "zip_crc32": "6b2b96db",
+    "sha256": "781dde86c59804b7e135c75dd09b0e96d3f278dd4df05d5b7e3a6ae12aef3b61"
+  },
+  {
+    "case": "amos_0367",
+    "role": "image",
+    "split": "training",
+    "path": "amos22/imagesTr/amos_0367.nii.gz",
+    "bytes": 40368898,
+    "zip_crc32": "843f021d",
+    "sha256": "9714829412083d318d9c196ea1d48789a9e75e2536e75561eb9dcdd6c0829c5c"
+  },
+  {
+    "case": "amos_0279",
+    "role": "image",
+    "split": "training",
+    "path": "amos22/imagesTr/amos_0279.nii.gz",
+    "bytes": 83445854,
+    "zip_crc32": "8170f080",
+    "sha256": "642f7f8b153ee485a73ee200f3054680a2f8bd5928d5ee42fa4f7058970388c1"
+  },
+  {
+    "case": "amos_0379",
+    "role": "image",
+    "split": "training",
+    "path": "amos22/imagesTr/amos_0379.nii.gz",
+    "bytes": 53737414,
+    "zip_crc32": "fe28aaf7",
+    "sha256": "e90e21816f0f7e4e11de8a75ab2f6d56a922907800b83a705ae0e168c8734ab0"
+  },
+  {
+    "case": "amos_0400",
+    "role": "image",
+    "split": "training",
+    "path": "amos22/imagesTr/amos_0400.nii.gz",
+    "bytes": 40631497,
+    "zip_crc32": "356fc6c6",
+    "sha256": "10f043132e3cc40a6a12984e4624ac54b562d9d151eff1d39d7d1a3461287e39"
+  },
+  {
+    "case": "amos_0351",
+    "role": "image",
+    "split": "training",
+    "path": "amos22/imagesTr/amos_0351.nii.gz",
+    "bytes": 81499139,
+    "zip_crc32": "7a3b6583",
+    "sha256": "854854d749a59c2d9edea28556b8d1151f24ad89b9a0b221eb9c699813398534"
+  },
+  {
+    "case": "amos_0185",
+    "role": "image",
+    "split": "training",
+    "path": "amos22/imagesTr/amos_0185.nii.gz",
+    "bytes": 25032892,
+    "zip_crc32": "f9c4aff9",
+    "sha256": "e5bbae97ddc99b8bc9006fa530c09bd9e805266dbf12766eefb5e42a98b94390"
+  },
+  {
+    "case": "amos_0332",
+    "role": "image",
+    "split": "training",
+    "path": "amos22/imagesTr/amos_0332.nii.gz",
+    "bytes": 65289104,
+    "zip_crc32": "58168307",
+    "sha256": "a2ebeef6eab4837915ae080641ded4254c846e3b2aebe0cc76e696be43763c45"
+  },
+  {
+    "case": "amos_0089",
+    "role": "image",
+    "split": "training",
+    "path": "amos22/imagesTr/amos_0089.nii.gz",
+    "bytes": 25672797,
+    "zip_crc32": "57b7434f",
+    "sha256": "359687200db773a6973c73267ec59286d216cda21fad96d6f2a581cc0458a02c"
+  },
+  {
+    "case": "amos_0320",
+    "role": "image",
+    "split": "training",
+    "path": "amos22/imagesTr/amos_0320.nii.gz",
+    "bytes": 95905919,
+    "zip_crc32": "4e18a4fd",
+    "sha256": "49e81c9dbe493d72806b523c898b411b4905b048c8fdb2d21639dd725f651646"
+  },
+  {
+    "case": "amos_0197",
+    "role": "image",
+    "split": "training",
+    "path": "amos22/imagesTr/amos_0197.nii.gz",
+    "bytes": 32273615,
+    "zip_crc32": "2e736fc8",
+    "sha256": "6f196b178bcd65179077bbef858c2a2cf5c9078b541ad8946b963989da81a99b"
+  },
+  {
+    "case": "amos_0097",
+    "role": "image",
+    "split": "training",
+    "path": "amos22/imagesTr/amos_0097.nii.gz",
+    "bytes": 23235907,
+    "zip_crc32": "ea692046",
+    "sha256": "626525b24c55c27e657993a892c06fcaf1374771781825bb5d08a9f8a84862f0"
+  },
+  {
+    "case": "amos_0294",
+    "role": "image",
+    "split": "training",
+    "path": "amos22/imagesTr/amos_0294.nii.gz",
+    "bytes": 70513646,
+    "zip_crc32": "36490533",
+    "sha256": "933d89f0dd58d2e2c467cb94659afbeb7fc484f87dce66e4265464dbc7047ab5"
+  },
+  {
+    "case": "amos_0023",
+    "role": "image",
+    "split": "training",
+    "path": "amos22/imagesTr/amos_0023.nii.gz",
+    "bytes": 18991682,
+    "zip_crc32": "88def79b",
+    "sha256": "787f5107e638f14302e6e0b181cbd941d17ceadc880001ada6151ffc50edfc4a"
+  },
+  {
+    "case": "amos_0398",
+    "role": "image",
+    "split": "training",
+    "path": "amos22/imagesTr/amos_0398.nii.gz",
+    "bytes": 42044578,
+    "zip_crc32": "75c82181",
+    "sha256": "737be546c58c248058e07167088cdec0f0de0ad2777f27e4b2d376e617c1e446"
+  },
+  {
+    "case": "amos_0052",
+    "role": "image",
+    "split": "training",
+    "path": "amos22/imagesTr/amos_0052.nii.gz",
+    "bytes": 50134829,
+    "zip_crc32": "5f2b752b",
+    "sha256": "dc351f39ea966d7fd6f77e49606fe63adb68cb933dbdbcd398681dc6d3431a09"
+  },
+  {
+    "case": "amos_0152",
+    "role": "image",
+    "split": "training",
+    "path": "amos22/imagesTr/amos_0152.nii.gz",
+    "bytes": 17641650,
+    "zip_crc32": "dc4a0004",
+    "sha256": "91af7ff69e19ec724fe6ec9e20c7a1c8cb8f198612a2afee66fe7366f846541f"
+  },
+  {
+    "case": "amos_0131",
+    "role": "image",
+    "split": "training",
+    "path": "amos22/imagesTr/amos_0131.nii.gz",
+    "bytes": 53950352,
+    "zip_crc32": "824ef9f3",
+    "sha256": "5945d7105286da50bcd8a40ccbc7a2eb039b8a28e961bf7415b712236e4ffbc4"
+  },
+  {
+    "case": "amos_0019",
+    "role": "image",
+    "split": "training",
+    "path": "amos22/imagesTr/amos_0019.nii.gz",
+    "bytes": 22189321,
+    "zip_crc32": "476cefe6",
+    "sha256": "8b506435b88962769a0663892edcdbcadbe962da666c5b8d4195983317e99ae7"
+  },
+  {
+    "case": "amos_0119",
+    "role": "image",
+    "split": "training",
+    "path": "amos22/imagesTr/amos_0119.nii.gz",
+    "bytes": 31106344,
+    "zip_crc32": "97854e17",
+    "sha256": "f890aff657e26bbde912f1f3b290d9ba23862ccf56fc7a7d98b98474507c962e"
+  },
+  {
+    "case": "amos_0064",
+    "role": "image",
+    "split": "training",
+    "path": "amos22/imagesTr/amos_0064.nii.gz",
+    "bytes": 19908322,
+    "zip_crc32": "f58ff2c4",
+    "sha256": "9d1836a0fdada744697f9f5e3814ef1dd6d9823289a6a2c896839216b58c4353"
+  },
+  {
+    "case": "amos_0007",
+    "role": "image",
+    "split": "training",
+    "path": "amos22/imagesTr/amos_0007.nii.gz",
+    "bytes": 60168890,
+    "zip_crc32": "ac316e02",
+    "sha256": "3eacad82bdc61fd84415bbdf3ed694abcdd4a62aade2863c771fbe14d8d42ed6"
+  },
+  {
+    "case": "amos_0076",
+    "role": "image",
+    "split": "training",
+    "path": "amos22/imagesTr/amos_0076.nii.gz",
+    "bytes": 43968241,
+    "zip_crc32": "95bd7085",
+    "sha256": "faa57ae514f6e1ac541c18bdcc3be48bb20bfad772a1dae109580e17910e74ea"
+  },
+  {
+    "case": "amos_0115",
+    "role": "image",
+    "split": "training",
+    "path": "amos22/imagesTr/amos_0115.nii.gz",
+    "bytes": 45156882,
+    "zip_crc32": "5832e5b3",
+    "sha256": "d8bb2c856f8e400a6e5e2a8b2a73301413d7931e3a3ced1983e6b1912c0443fa"
+  },
+  {
+    "case": "amos_0015",
+    "role": "image",
+    "split": "training",
+    "path": "amos22/imagesTr/amos_0015.nii.gz",
+    "bytes": 48026474,
+    "zip_crc32": "e140cf4e",
+    "sha256": "f8a3a97c0f4424a89eb42cd230a7c7e5fcf275ccd2b1bd55998bf1f9f2941310"
+  },
+  {
+    "case": "amos_0033",
+    "role": "image",
+    "split": "training",
+    "path": "amos22/imagesTr/amos_0033.nii.gz",
+    "bytes": 23927655,
+    "zip_crc32": "e79099cf",
+    "sha256": "d8b95198cd63ac9b392d04292b0e40f45c68b415a69401c878f71c5305a8d33c"
+  },
+  {
+    "case": "amos_0133",
+    "role": "image",
+    "split": "training",
+    "path": "amos22/imagesTr/amos_0133.nii.gz",
+    "bytes": 36546287,
+    "zip_crc32": "bc5fd047",
+    "sha256": "d1e59bcb51710e02fd18a872cad2b4c14b196489d6f77c984a47427434c2fb86"
+  },
+  {
+    "case": "amos_0384",
+    "role": "image",
+    "split": "training",
+    "path": "amos22/imagesTr/amos_0384.nii.gz",
+    "bytes": 49461289,
+    "zip_crc32": "f3f54dd7",
+    "sha256": "a24319d7b8823c99850ba29cfea3610d7aa770c260a94c70f8806e53d1a5bfcd"
+  },
+  {
+    "case": "amos_0050",
+    "role": "image",
+    "split": "training",
+    "path": "amos22/imagesTr/amos_0050.nii.gz",
+    "bytes": 46756686,
+    "zip_crc32": "5e8041ce",
+    "sha256": "8fd6f6bd4ee873bba2e1a5f770d8683ce01daf2455e286029eef49083cce83b9"
+  },
+  {
+    "case": "amos_0396",
+    "role": "image",
+    "split": "training",
+    "path": "amos22/imagesTr/amos_0396.nii.gz",
+    "bytes": 42594375,
+    "zip_crc32": "18e5ad24",
+    "sha256": "f80cee9be0ab652f02a64757bdea0af8829456dd5b2786377c1d09b086114004"
+  },
+  {
+    "case": "amos_0121",
+    "role": "image",
+    "split": "training",
+    "path": "amos22/imagesTr/amos_0121.nii.gz",
+    "bytes": 26476478,
+    "zip_crc32": "17ab72e6",
+    "sha256": "9300cf39077cc15e5be9a0cfebf988996cdecb6830564dcded265e051e031fed"
+  },
+  {
+    "case": "amos_0296",
+    "role": "image",
+    "split": "training",
+    "path": "amos22/imagesTr/amos_0296.nii.gz",
+    "bytes": 44510623,
+    "zip_crc32": "769f40c0",
+    "sha256": "6c72e73161ccc85b754d6b6e5cb81a1cf1c68af22ded260c96054ad18f1f454b"
+  },
+  {
+    "case": "amos_0021",
+    "role": "image",
+    "split": "training",
+    "path": "amos22/imagesTr/amos_0021.nii.gz",
+    "bytes": 27208232,
+    "zip_crc32": "620fac35",
+    "sha256": "b8c200445388bdeccb31b3b875ae376954664e9427f9fa9f9b200da718a0ad5f"
+  },
+  {
+    "case": "amos_0388",
+    "role": "image",
+    "split": "training",
+    "path": "amos22/imagesTr/amos_0388.nii.gz",
+    "bytes": 44920675,
+    "zip_crc32": "ff17fc75",
+    "sha256": "c52d9ee54e901acca930c422e36d2032ca60619fd7d7e951984b9048c6c440b1"
+  },
+  {
+    "case": "amos_0288",
+    "role": "image",
+    "split": "training",
+    "path": "amos22/imagesTr/amos_0288.nii.gz",
+    "bytes": 31898640,
+    "zip_crc32": "3f48a9ee",
+    "sha256": "ed848ba1c60f510d6651d6d9bf1df9c80afc15325545c7b33a6f3f85bce2eecc"
+  },
+  {
+    "case": "amos_0142",
+    "role": "image",
+    "split": "training",
+    "path": "amos22/imagesTr/amos_0142.nii.gz",
+    "bytes": 45657567,
+    "zip_crc32": "28cb57bb",
+    "sha256": "a91b3f1d99181abec663598248bd53adb023fc2e1b912bf448e9a7751021bef0"
+  },
+  {
+    "case": "amos_0042",
+    "role": "image",
+    "split": "training",
+    "path": "amos22/imagesTr/amos_0042.nii.gz",
+    "bytes": 19521880,
+    "zip_crc32": "330f25b7",
+    "sha256": "f9db43779ffbc8f45e4958854ef2ae4d9c04a0b2533d5345cf7ec6525125ca81"
+  },
+  {
+    "case": "amos_0017",
+    "role": "image",
+    "split": "training",
+    "path": "amos22/imagesTr/amos_0017.nii.gz",
+    "bytes": 21262985,
+    "zip_crc32": "bd0922c2",
+    "sha256": "d02d349a51ee650a0d965dc587440d7a7c68523d8bd3a70a2967aba772306fc3"
+  },
+  {
+    "case": "amos_0109",
+    "role": "image",
+    "split": "training",
+    "path": "amos22/imagesTr/amos_0109.nii.gz",
+    "bytes": 39231852,
+    "zip_crc32": "278e94af",
+    "sha256": "c4f0f51a1f0791a2ebd9499c54240df83c67035d35c4338803bf3d2782fa5cd4"
+  },
+  {
+    "case": "amos_0009",
+    "role": "image",
+    "split": "training",
+    "path": "amos22/imagesTr/amos_0009.nii.gz",
+    "bytes": 20386737,
+    "zip_crc32": "d73c2559",
+    "sha256": "f4d31e5c22715a939f36a5094a4d23c0389d2c50db93527a2575cabb9bb4e843"
+  },
+  {
+    "case": "amos_0005",
+    "role": "image",
+    "split": "training",
+    "path": "amos22/imagesTr/amos_0005.nii.gz",
+    "bytes": 39339247,
+    "zip_crc32": "83a6b8fe",
+    "sha256": "c8f27631729edbc9a516f74ea29b9a250ccc8611219811f168ef0e9993f090a6"
+  },
+  {
+    "case": "amos_0105",
+    "role": "image",
+    "split": "training",
+    "path": "amos22/imagesTr/amos_0105.nii.gz",
+    "bytes": 50529561,
+    "zip_crc32": "06e88439",
+    "sha256": "8bf373960c8b074dfdee1b30986057fe28614431cd81d94bc34a5f8c0284cc3d"
+  },
+  {
+    "case": "amos_0078",
+    "role": "image",
+    "split": "training",
+    "path": "amos22/imagesTr/amos_0078.nii.gz",
+    "bytes": 21756122,
+    "zip_crc32": "afa1f6c0",
+    "sha256": "a9d33187c963bc4e8428dbccb84cc3d89bee973bffc6fe7f31c372379eabfd5e"
+  },
+  {
+    "case": "amos_0066",
+    "role": "image",
+    "split": "training",
+    "path": "amos22/imagesTr/amos_0066.nii.gz",
+    "bytes": 20115507,
+    "zip_crc32": "faee63aa",
+    "sha256": "7363096b0f0939d1ed1b5b345cc2a3107c4cd7e19b7df6fc078c7d6073c7d26c"
+  },
+  {
+    "case": "amos_0166",
+    "role": "image",
+    "split": "training",
+    "path": "amos22/imagesTr/amos_0166.nii.gz",
+    "bytes": 18452310,
+    "zip_crc32": "317abe95",
+    "sha256": "4bbf8c3d350f949190d6daa89bbf32038bd261a95755f356ed6c69df419f2ecf"
+  },
+  {
+    "case": "amos_0214",
+    "role": "image",
+    "split": "training",
+    "path": "amos22/imagesTr/amos_0214.nii.gz",
+    "bytes": 87863743,
+    "zip_crc32": "1ec7cab6",
+    "sha256": "a2e053178ba20b11fad3aa0462de99c613d81c767d3f77f9ca9c300c638535d0"
+  },
+  {
+    "case": "amos_0195",
+    "role": "image",
+    "split": "training",
+    "path": "amos22/imagesTr/amos_0195.nii.gz",
+    "bytes": 28495274,
+    "zip_crc32": "7d32e8ab",
+    "sha256": "43b5f168d3dc147f914e6e3068bc7c1d6bc46a3d3a04d65c3c268313663e5c02"
+  },
+  {
+    "case": "amos_0341",
+    "role": "image",
+    "split": "training",
+    "path": "amos22/imagesTr/amos_0341.nii.gz",
+    "bytes": 32388162,
+    "zip_crc32": "98f561b2",
+    "sha256": "beda8e3339665ebae8a8daba884216455c6caf4d3ab9ce5c70b0103f9c775480"
+  },
+  {
+    "case": "amos_0410",
+    "role": "image",
+    "split": "training",
+    "path": "amos22/imagesTr/amos_0410.nii.gz",
+    "bytes": 57613227,
+    "zip_crc32": "8f525c7f",
+    "sha256": "c13b8383e5f12e76bd21d1ad17d13c48a7a4dfa29aaf8ca83ec8e88138479a19"
+  },
+  {
+    "case": "amos_0230",
+    "role": "image",
+    "split": "training",
+    "path": "amos22/imagesTr/amos_0230.nii.gz",
+    "bytes": 56980059,
+    "zip_crc32": "df0dee64",
+    "sha256": "68c07a4f4fa4d7741290a623b4d394e07eb5d2b3480fde41e84d3f9a548982b2"
+  },
+  {
+    "case": "amos_0330",
+    "role": "image",
+    "split": "training",
+    "path": "amos22/imagesTr/amos_0330.nii.gz",
+    "bytes": 24682484,
+    "zip_crc32": "6e140424",
+    "sha256": "1f4c25c265f85aa9294c7a40bc2bfb2cd9f28aa79a18583e1555849527cdfd56"
+  },
+  {
+    "case": "amos_0099",
+    "role": "image",
+    "split": "training",
+    "path": "amos22/imagesTr/amos_0099.nii.gz",
+    "bytes": 49143468,
+    "zip_crc32": "de39b805",
+    "sha256": "4b4e10f8d69f7840f0897cf5af54c96373af4dadc04ae5694844e4c0b066fee1"
+  },
+  {
+    "case": "amos_0199",
+    "role": "image",
+    "split": "training",
+    "path": "amos22/imagesTr/amos_0199.nii.gz",
+    "bytes": 51977760,
+    "zip_crc32": "705068c2",
+    "sha256": "93028187b3bf9731975c289224f94ff43ec61af81f288a74e139b3455d3f8ddd"
+  },
+  {
+    "case": "amos_0402",
+    "role": "image",
+    "split": "training",
+    "path": "amos22/imagesTr/amos_0402.nii.gz",
+    "bytes": 51599736,
+    "zip_crc32": "9dbc6ea4",
+    "sha256": "94023f67635142117d767d4245e1efe12e3dea0649bf04cffabe9666867fc6da"
+  },
+  {
+    "case": "amos_0353",
+    "role": "image",
+    "split": "training",
+    "path": "amos22/imagesTr/amos_0353.nii.gz",
+    "bytes": 65336743,
+    "zip_crc32": "d7827b64",
+    "sha256": "10d481082e66ba4acc7105fbf8fa13ad53add92e65ffe0c169d2a3dce452bb79"
+  },
+  {
+    "case": "amos_0272",
+    "role": "image",
+    "split": "training",
+    "path": "amos22/imagesTr/amos_0272.nii.gz",
+    "bytes": 58179532,
+    "zip_crc32": "45eb1a16",
+    "sha256": "864fb802245a589cb31e49702e2f1dcb610631bc7bafdb0eb8bb943f69f42808"
+  },
+  {
+    "case": "amos_0235",
+    "role": "image",
+    "split": "training",
+    "path": "amos22/imagesTr/amos_0235.nii.gz",
+    "bytes": 57213157,
+    "zip_crc32": "db08959c",
+    "sha256": "d7c504ed4404509ac3a3f47825288de3f17df589c30bdb3b0166a8f8e70f7753"
+  },
+  {
+    "case": "amos_0348",
+    "role": "image",
+    "split": "training",
+    "path": "amos22/imagesTr/amos_0348.nii.gz",
+    "bytes": 90599847,
+    "zip_crc32": "0b825a3f",
+    "sha256": "80fac61ca70bfd23e0e2c06143409ecd29133c4ccc358fcbfddcec718ef0327d"
+  },
+  {
+    "case": "amos_0248",
+    "role": "image",
+    "split": "training",
+    "path": "amos22/imagesTr/amos_0248.nii.gz",
+    "bytes": 74055297,
+    "zip_crc32": "4d677723",
+    "sha256": "e8ae47549601b71533b63a1998c42f567ab5e0e73bbe4d38aee4235120ca8cb8"
+  },
+  {
+    "case": "amos_0239",
+    "role": "image",
+    "split": "training",
+    "path": "amos22/imagesTr/amos_0239.nii.gz",
+    "bytes": 84568123,
+    "zip_crc32": "4eaf44c4",
+    "sha256": "f627a1b4303ab0a1eed8039ccc84d381c032ef583c522b6f3e62b9ae72418c63"
+  },
+  {
+    "case": "amos_0190",
+    "role": "image",
+    "split": "training",
+    "path": "amos22/imagesTr/amos_0190.nii.gz",
+    "bytes": 28546981,
+    "zip_crc32": "aa92e32a",
+    "sha256": "b8fc092bb53662c2e3a2b2bb5a9ccb1f35a83e0b68659eb1e8ac459ea570e0ad"
+  },
+  {
+    "case": "amos_0047",
+    "role": "image",
+    "split": "training",
+    "path": "amos22/imagesTr/amos_0047.nii.gz",
+    "bytes": 47109001,
+    "zip_crc32": "ce87493c",
+    "sha256": "31d3a65768f54e74b44ffa7b3d40874051df702ede48cd7e3334e60bc5b34f85"
+  },
+  {
+    "case": "amos_0147",
+    "role": "image",
+    "split": "training",
+    "path": "amos22/imagesTr/amos_0147.nii.gz",
+    "bytes": 22531011,
+    "zip_crc32": "901cf1ed",
+    "sha256": "95533a3000ebc3b4c3964502e79ad803bfba19a2be8548e88ed0812c47305fdb"
+  },
+  {
+    "case": "amos_0024",
+    "role": "image",
+    "split": "training",
+    "path": "amos22/imagesTr/amos_0024.nii.gz",
+    "bytes": 18897883,
+    "zip_crc32": "56c934f3",
+    "sha256": "75ec4566ba74dd45ea23008f3d0191b8f72c83910d5277dd297330f9982420fc"
+  },
+  {
+    "case": "amos_0124",
+    "role": "image",
+    "split": "training",
+    "path": "amos22/imagesTr/amos_0124.nii.gz",
+    "bytes": 29091820,
+    "zip_crc32": "594fefc4",
+    "sha256": "5e297e3af3243da69c31083621aa6218d858354fd37473aa5052413953f63c78"
+  },
+  {
+    "case": "amos_0059",
+    "role": "image",
+    "split": "training",
+    "path": "amos22/imagesTr/amos_0059.nii.gz",
+    "bytes": 18256384,
+    "zip_crc32": "213b0ab9",
+    "sha256": "554bd0b38c4bc3737f1762ca02491818a0962385d45ead012c5fe8b61d6d7f34"
+  },
+  {
+    "case": "amos_0159",
+    "role": "image",
+    "split": "training",
+    "path": "amos22/imagesTr/amos_0159.nii.gz",
+    "bytes": 29803622,
+    "zip_crc32": "0e5966f5",
+    "sha256": "3094b033c7420698c3c5a45fbb47512375a854b33fcd5db974597a119829631d"
+  },
+  {
+    "case": "amos_0381",
+    "role": "image",
+    "split": "training",
+    "path": "amos22/imagesTr/amos_0381.nii.gz",
+    "bytes": 37862450,
+    "zip_crc32": "8b55d56f",
+    "sha256": "4720dc60a15ee8fee5779dbf495e1a81b865035fb7463e975deae586bc809c74"
+  },
+  {
+    "case": "amos_0036",
+    "role": "image",
+    "split": "training",
+    "path": "amos22/imagesTr/amos_0036.nii.gz",
+    "bytes": 27905945,
+    "zip_crc32": "372aea19",
+    "sha256": "86f60e627b599cf4ed34d8770547909f35794875ba00d17e50d7323bc4ac0f99"
+  },
+  {
+    "case": "amos_0281",
+    "role": "image",
+    "split": "training",
+    "path": "amos22/imagesTr/amos_0281.nii.gz",
+    "bytes": 56390715,
+    "zip_crc32": "1b8fe6d3",
+    "sha256": "d67f5c383c4e5ad52c2ca23b8ce3a6beb268176701296f24c4ad3fa9f9c6f97c"
+  },
+  {
+    "case": "amos_0071",
+    "role": "image",
+    "split": "training",
+    "path": "amos22/imagesTr/amos_0071.nii.gz",
+    "bytes": 30654886,
+    "zip_crc32": "713537fc",
+    "sha256": "b1c64d30ae3b4054dae18b0d73ded3533a65ed689ad76a4c5ea5126c342edf53"
+  },
+  {
+    "case": "amos_0171",
+    "role": "image",
+    "split": "training",
+    "path": "amos22/imagesTr/amos_0171.nii.gz",
+    "bytes": 46964512,
+    "zip_crc32": "7c577b69",
+    "sha256": "965054651a40119f298ab5f6c64180f4285f48e935669becd004bf4155729bc2"
+  },
+  {
+    "case": "amos_0134",
+    "role": "image",
+    "split": "training",
+    "path": "amos22/imagesTr/amos_0134.nii.gz",
+    "bytes": 24373401,
+    "zip_crc32": "052a838b",
+    "sha256": "71ade720ade6e1266ba07e7108e1351b18dcbb4fcc8b61283c1636a57504e548"
+  },
+  {
+    "case": "amos_0383",
+    "role": "image",
+    "split": "training",
+    "path": "amos22/imagesTr/amos_0383.nii.gz",
+    "bytes": 49351572,
+    "zip_crc32": "28c0b734",
+    "sha256": "16ed6b241baafdb9eba1eeb030065905aa36c20bd34a89088fd4355d5d0413ce"
+  },
+  {
+    "case": "amos_0149",
+    "role": "image",
+    "split": "training",
+    "path": "amos22/imagesTr/amos_0149.nii.gz",
+    "bytes": 21961085,
+    "zip_crc32": "fa6509f7",
+    "sha256": "54784c3d706148a2583af67972d6d420280238d92ce35e87353730a8dc9c4dac"
+  },
+  {
+    "case": "amos_0049",
+    "role": "image",
+    "split": "training",
+    "path": "amos22/imagesTr/amos_0049.nii.gz",
+    "bytes": 54697162,
+    "zip_crc32": "fbe7580a",
+    "sha256": "65527f2661692702759960f17571535c8a797b568d431e0ebc865de2beccfb76"
+  },
+  {
+    "case": "amos_0057",
+    "role": "image",
+    "split": "training",
+    "path": "amos22/imagesTr/amos_0057.nii.gz",
+    "bytes": 36178269,
+    "zip_crc32": "82b25f33",
+    "sha256": "41bf041eefcc2a6bf06c9ebb8d1d506b2797cd32c8b9fb2aeb17f43af4305735"
+  },
+  {
+    "case": "amos_0391",
+    "role": "image",
+    "split": "training",
+    "path": "amos22/imagesTr/amos_0391.nii.gz",
+    "bytes": 18213452,
+    "zip_crc32": "8848dd3c",
+    "sha256": "3de8c89f731edd63a18f797f57418847bcaa2550e55f52e697ff449dbeb292a9"
+  },
+  {
+    "case": "amos_0126",
+    "role": "image",
+    "split": "training",
+    "path": "amos22/imagesTr/amos_0126.nii.gz",
+    "bytes": 27393670,
+    "zip_crc32": "89bf43ce",
+    "sha256": "c28c5d2df0d5c1a2e31337b56c5435d5991df44ac3acb64548bf2477a7664c6f"
+  },
+  {
+    "case": "amos_0038",
+    "role": "image",
+    "split": "training",
+    "path": "amos22/imagesTr/amos_0038.nii.gz",
+    "bytes": 26782952,
+    "zip_crc32": "7ecbb36e",
+    "sha256": "052e1c1e1d42803c1dfd49fcab483e515fbe66f08ba3ecf78b0f7fa351e60905"
+  },
+  {
+    "case": "amos_0138",
+    "role": "image",
+    "split": "training",
+    "path": "amos22/imagesTr/amos_0138.nii.gz",
+    "bytes": 18559271,
+    "zip_crc32": "e3d51fe9",
+    "sha256": "c310f0443867d139fcfb394ef2638486c4f0f821c6564a04112298570fa35c33"
+  },
+  {
+    "case": "amos_0045",
+    "role": "image",
+    "split": "training",
+    "path": "amos22/imagesTr/amos_0045.nii.gz",
+    "bytes": 42079197,
+    "zip_crc32": "6ae7397b",
+    "sha256": "dca0cca50efdab81a3b8337a5b8a9e6e3f2c5faef420690c0cde0798f1668387"
+  },
+  {
+    "case": "amos_0010",
+    "role": "image",
+    "split": "training",
+    "path": "amos22/imagesTr/amos_0010.nii.gz",
+    "bytes": 29804795,
+    "zip_crc32": "3a5ff744",
+    "sha256": "6449187729d167a2e0a9a3cb31d4c276496cc74ba369c8c50f777511a7b5ed98"
+  },
+  {
+    "case": "amos_0110",
+    "role": "image",
+    "split": "training",
+    "path": "amos22/imagesTr/amos_0110.nii.gz",
+    "bytes": 27419731,
+    "zip_crc32": "1faa3628",
+    "sha256": "f7656a5c7ca42eebd3d03eec401b1032cb6551187c756f910a4c69a177deaada"
+  },
+  {
+    "case": "amos_0173",
+    "role": "image",
+    "split": "training",
+    "path": "amos22/imagesTr/amos_0173.nii.gz",
+    "bytes": 51252388,
+    "zip_crc32": "35635976",
+    "sha256": "79769197afd8393bcfb39fd7a4a75b532e5c1a6ad1c818999e5786ecc20730ba"
+  },
+  {
+    "case": "amos_0102",
+    "role": "image",
+    "split": "training",
+    "path": "amos22/imagesTr/amos_0102.nii.gz",
+    "bytes": 45139506,
+    "zip_crc32": "6a55b08f",
+    "sha256": "506916a98e1a706cf1dc658aa3e563b8d88034ab7e6a1a4528fb83b9dc2406fc"
+  },
+  {
+    "case": "amos_0161",
+    "role": "image",
+    "split": "training",
+    "path": "amos22/imagesTr/amos_0161.nii.gz",
+    "bytes": 24014351,
+    "zip_crc32": "c30f4018",
+    "sha256": "1ef47350317e1085b4fa05672f0d4141f1236e83939731e6fffa3bc45bd8814b"
+  },
+  {
+    "case": "amos_0301",
+    "role": "image",
+    "split": "training",
+    "path": "amos22/imagesTr/amos_0301.nii.gz",
+    "bytes": 46852424,
+    "zip_crc32": "138565be",
+    "sha256": "3ee6881e7db8c7fd52924de6b74f79a899a02739423d02016053de68527deaab"
+  },
+  {
+    "case": "amos_0362",
+    "role": "image",
+    "split": "training",
+    "path": "amos22/imagesTr/amos_0362.nii.gz",
+    "bytes": 50316432,
+    "zip_crc32": "c48f5458",
+    "sha256": "2318040632adcbea7faea06967686d399d15afd17fe8e542f34a95b9a36c7959"
+  },
+  {
+    "case": "amos_0370",
+    "role": "image",
+    "split": "training",
+    "path": "amos22/imagesTr/amos_0370.nii.gz",
+    "bytes": 46102003,
+    "zip_crc32": "f7ece8a1",
+    "sha256": "72138bdccc885dcea1263f3c95ee3ec8e70dae6f2157003430aa5367f9aa63ee"
+  },
+  {
+    "case": "amos_0225",
+    "role": "image",
+    "split": "training",
+    "path": "amos22/imagesTr/amos_0225.nii.gz",
+    "bytes": 63479226,
+    "zip_crc32": "1dba8db2",
+    "sha256": "4317438a656c5d315ce91a76627a645d169fd2d129fcd790311c4bf593b398ba"
+  },
+  {
+    "case": "amos_0092",
+    "role": "image",
+    "split": "training",
+    "path": "amos22/imagesTr/amos_0092.nii.gz",
+    "bytes": 29091468,
+    "zip_crc32": "d1de5c83",
+    "sha256": "0d85bc2cd7ede5978627eb543d84a8993cd60e7be9ea17b4fa6bed38d2742b68"
+  },
+  {
+    "case": "amos_0192",
+    "role": "image",
+    "split": "training",
+    "path": "amos22/imagesTr/amos_0192.nii.gz",
+    "bytes": 26671312,
+    "zip_crc32": "3e6b36a1",
+    "sha256": "4823a8c4f9557890aff10bb1d121d164a4d66483b7338461e239a306b1ee859e"
+  },
+  {
+    "case": "amos_0358",
+    "role": "image",
+    "split": "training",
+    "path": "amos22/imagesTr/amos_0358.nii.gz",
+    "bytes": 74803419,
+    "zip_crc32": "b2ef6dcf",
+    "sha256": "7396e93a8c6cedfc662c09ea5b9931e67341a91b0e6f6e808cc17d8a122dc305"
+  },
+  {
+    "case": "amos_0180",
+    "role": "image",
+    "split": "training",
+    "path": "amos22/imagesTr/amos_0180.nii.gz",
+    "bytes": 45649711,
+    "zip_crc32": "55458032",
+    "sha256": "00d8421fbcc60016cd3df06b14eca1721ba4cf3f0eeee2543cc5d52371f85765"
+  },
+  {
+    "case": "amos_0337",
+    "role": "image",
+    "split": "training",
+    "path": "amos22/imagesTr/amos_0337.nii.gz",
+    "bytes": 64574110,
+    "zip_crc32": "ac29cc32",
+    "sha256": "038b550501c0ce862bc718d90d5f8d71f2929d35e0006b72cfb7d848c2a21257"
+  },
+  {
+    "case": "amos_0237",
+    "role": "image",
+    "split": "training",
+    "path": "amos22/imagesTr/amos_0237.nii.gz",
+    "bytes": 85661249,
+    "zip_crc32": "4bc23b01",
+    "sha256": "1b27fe560b8deb3b88f47aaff8ef95d73cc486b9324e68fe5ea06b9e3d1b0561"
+  },
+  {
+    "case": "amos_0405",
+    "role": "image",
+    "split": "training",
+    "path": "amos22/imagesTr/amos_0405.nii.gz",
+    "bytes": 46673981,
+    "zip_crc32": "88f7f5ee",
+    "sha256": "776d0e5ebbc1cd94365a91b00e855205013496b2dd920beca18d647f1e6af333"
+  },
+  {
+    "case": "amos_0254",
+    "role": "image",
+    "split": "training",
+    "path": "amos22/imagesTr/amos_0254.nii.gz",
+    "bytes": 34338483,
+    "zip_crc32": "a1344c42",
+    "sha256": "c15fa184fd8292cd20c9475a7d51e80898169625cd504434c597418d879f2605"
+  },
+  {
+    "case": "amos_0006",
+    "role": "image",
+    "split": "training",
+    "path": "amos22/imagesTr/amos_0006.nii.gz",
+    "bytes": 22564208,
+    "zip_crc32": "5eec350e",
+    "sha256": "1e61578470e7ae549b7bd512535a687ad767e9cb0342fd383f6569f576ff2635"
+  },
+  {
+    "case": "amos_0118",
+    "role": "image",
+    "split": "training",
+    "path": "amos22/imagesTr/amos_0118.nii.gz",
+    "bytes": 18662843,
+    "zip_crc32": "eb2e3235",
+    "sha256": "1dd5e14afc4463b344a47b828bde41e25fdb635f71f1c481722a379070162977"
+  },
+  {
+    "case": "amos_0069",
+    "role": "image",
+    "split": "training",
+    "path": "amos22/imagesTr/amos_0069.nii.gz",
+    "bytes": 21722683,
+    "zip_crc32": "009a8908",
+    "sha256": "a97bcb5be53b4f3b70401e291a34353573c657f3a0dd120767a528ce2d541284"
+  },
+  {
+    "case": "amos_0014",
+    "role": "image",
+    "split": "training",
+    "path": "amos22/imagesTr/amos_0014.nii.gz",
+    "bytes": 21174459,
+    "zip_crc32": "2d986eac",
+    "sha256": "535cc8e6e88b77633f3c1b400635dd8100800bf178944f2241b260dd8c999393"
+  },
+  {
+    "case": "amos_0077",
+    "role": "image",
+    "split": "training",
+    "path": "amos22/imagesTr/amos_0077.nii.gz",
+    "bytes": 46098621,
+    "zip_crc32": "624ceee6",
+    "sha256": "1dd54d9ee736c8b73da5921b935f2d2c916ca8eff485cd34f671b8fee54936fa"
+  },
+  {
+    "case": "amos_0177",
+    "role": "image",
+    "split": "training",
+    "path": "amos22/imagesTr/amos_0177.nii.gz",
+    "bytes": 29514778,
+    "zip_crc32": "6f1ff884",
+    "sha256": "29eeb7c8493a68a005d4fa7af0eeae9c5fea915d3ee4c6cc14f7572e8231e9bc"
+  },
+  {
+    "case": "amos_0395",
+    "role": "image",
+    "split": "training",
+    "path": "amos22/imagesTr/amos_0395.nii.gz",
+    "bytes": 46597129,
+    "zip_crc32": "0e206688",
+    "sha256": "33aed66ce140b879a07b82ff6d4f7781978e7f683719eb69c981360ad7dd4d0d"
+  },
+  {
+    "case": "amos_0141",
+    "role": "image",
+    "split": "training",
+    "path": "amos22/imagesTr/amos_0141.nii.gz",
+    "bytes": 20122553,
+    "zip_crc32": "48aa8e19",
+    "sha256": "8850f4cadfb724049c42640f3d1567c808eceaa3856c81167fbedce82204cb64"
+  },
+  {
+    "case": "amos_0387",
+    "role": "image",
+    "split": "training",
+    "path": "amos22/imagesTr/amos_0387.nii.gz",
+    "bytes": 55667037,
+    "zip_crc32": "ea965015",
+    "sha256": "352d38eaec09c7650f374e0d7bb01ccbde100cc345fd23e92c19edee985df82b"
+  },
+  {
+    "case": "amos_0030",
+    "role": "image",
+    "split": "training",
+    "path": "amos22/imagesTr/amos_0030.nii.gz",
+    "bytes": 27246902,
+    "zip_crc32": "4cb1f9e3",
+    "sha256": "1f8977ff9cf3eb4dc4cfd981d26ed53b942e11fa2ba47a195cd4c518a340c3d0"
+  },
+  {
+    "case": "amos_0153",
+    "role": "image",
+    "split": "training",
+    "path": "amos22/imagesTr/amos_0153.nii.gz",
+    "bytes": 20380167,
+    "zip_crc32": "8fc139fe",
+    "sha256": "6165ad9b2eca08e855166a0636074170ba59ab4f529ca9394b4a63db0946e2e0"
+  },
+  {
+    "case": "amos_0299",
+    "role": "image",
+    "split": "training",
+    "path": "amos22/imagesTr/amos_0299.nii.gz",
+    "bytes": 40081700,
+    "zip_crc32": "57c5ee5f",
+    "sha256": "92cb6283a9673d606d5885a02fae2e2d7473b72f6a95a706268ff07a4118bb06"
+  },
+  {
+    "case": "amos_0184",
+    "role": "image",
+    "split": "training",
+    "path": "amos22/imagesTr/amos_0184.nii.gz",
+    "bytes": 21001613,
+    "zip_crc32": "ca0d7eee",
+    "sha256": "23e8cfb562522c58b81618f728a62c861a4b2c7a396eba2bb656db443cb8624b"
+  },
+  {
+    "case": "amos_0084",
+    "role": "image",
+    "split": "training",
+    "path": "amos22/imagesTr/amos_0084.nii.gz",
+    "bytes": 19938151,
+    "zip_crc32": "94747a8e",
+    "sha256": "913521739a6c56c6fd66d9f196157c139bee1433b8a08dfb04b5d289312f0049"
+  },
+  {
+    "case": "amos_0401",
+    "role": "image",
+    "split": "training",
+    "path": "amos22/imagesTr/amos_0401.nii.gz",
+    "bytes": 49388124,
+    "zip_crc32": "76abee7a",
+    "sha256": "9778a98fc8cfa6ccdbfed522cbeceb143ebdc2af17662e89c5a3c7c6cf260afc"
+  },
+  {
+    "case": "amos_0350",
+    "role": "image",
+    "split": "training",
+    "path": "amos22/imagesTr/amos_0350.nii.gz",
+    "bytes": 69033224,
+    "zip_crc32": "3325094a",
+    "sha256": "3a43a2f8b855fdec28f5fe143beac04674e5b51d83a6da10f8c431c28773bb2c"
+  },
+  {
+    "case": "amos_0321",
+    "role": "image",
+    "split": "training",
+    "path": "amos22/imagesTr/amos_0321.nii.gz",
+    "bytes": 53775110,
+    "zip_crc32": "6ff007bf",
+    "sha256": "647e67304efd3e82eec2e78c6a91170a85572fed7ca2841ce305817cae767e54"
+  },
+  {
+    "case": "amos_0196",
+    "role": "image",
+    "split": "training",
+    "path": "amos22/imagesTr/amos_0196.nii.gz",
+    "bytes": 19368057,
+    "zip_crc32": "fa4af89e",
+    "sha256": "dfcdd8e4a0198305ea628b962159e1dd48b338f52d3b734a3fb33d128728b57f"
+  },
+  {
+    "case": "amos_0242",
+    "role": "image",
+    "split": "training",
+    "path": "amos22/imagesTr/amos_0242.nii.gz",
+    "bytes": 71482111,
+    "zip_crc32": "1819cdc3",
+    "sha256": "4876851b866d1a6d3fcd89f87eb4d24f252a8c876fae93a9f729e4dff298f3f4"
+  },
+  {
+    "case": "amos_0088",
+    "role": "image",
+    "split": "training",
+    "path": "amos22/imagesTr/amos_0088.nii.gz",
+    "bytes": 14684129,
+    "zip_crc32": "3327a180",
+    "sha256": "6948c143220d7abdb876d22cd5b47349e1edbbcbba04ee953271f04fc6662ac7"
+  },
+  {
+    "case": "amos_0188",
+    "role": "image",
+    "split": "training",
+    "path": "amos22/imagesTr/amos_0188.nii.gz",
+    "bytes": 27524598,
+    "zip_crc32": "2f1057a3",
+    "sha256": "5703b3db27a0deecd260fa4819984606cfa19e1f07cc882d8c123bef1d4ef276"
+  },
+  {
+    "case": "amos_0217",
+    "role": "image",
+    "split": "training",
+    "path": "amos22/imagesTr/amos_0217.nii.gz",
+    "bytes": 89965049,
+    "zip_crc32": "c2d9b126",
+    "sha256": "37ffbca24e3f2d253fc53e2b8604a004716b389dd17de0bdf40e75ac5104f853"
+  },
+  {
+    "case": "amos_0317",
+    "role": "image",
+    "split": "training",
+    "path": "amos22/imagesTr/amos_0317.nii.gz",
+    "bytes": 60876267,
+    "zip_crc32": "affda0bb",
+    "sha256": "d32972ea72f64668ccd4eeb48c41bfe9bdc94b1c0eedc75e27bcc075bac13c52"
+  },
+  {
+    "case": "amos_0274",
+    "role": "image",
+    "split": "training",
+    "path": "amos22/imagesTr/amos_0274.nii.gz",
+    "bytes": 84401711,
+    "zip_crc32": "eef9b87f",
+    "sha256": "2cf746cb58d410218de44df619110b54e27f7142ae59914d0963e42861e31d7e"
+  },
+  {
+    "case": "amos_0374",
+    "role": "image",
+    "split": "training",
+    "path": "amos22/imagesTr/amos_0374.nii.gz",
+    "bytes": 37294875,
+    "zip_crc32": "fbca515e",
+    "sha256": "5feb69adb579fccead546f8037fcb679ea0f3c1138df90fc7edf393233ff4eb2"
+  },
+  {
+    "case": "amos_0378",
+    "role": "image",
+    "split": "training",
+    "path": "amos22/imagesTr/amos_0378.nii.gz",
+    "bytes": 45436084,
+    "zip_crc32": "65e30ed4",
+    "sha256": "4778bc252fc341f4e1e4b4822cd8d06aefacc677ad190d2b5646e8fabcead18b"
+  },
+  {
+    "case": "amos_0366",
+    "role": "image",
+    "split": "training",
+    "path": "amos22/imagesTr/amos_0366.nii.gz",
+    "bytes": 45049972,
+    "zip_crc32": "48f9d823",
+    "sha256": "702712981a65b4718cd2707bf24e22160db85807659095a3fdd9c5563b44e789"
+  },
+  {
+    "case": "amos_0094",
+    "role": "image",
+    "split": "training",
+    "path": "amos22/imagesTr/amos_0094.nii.gz",
+    "bytes": 20807629,
+    "zip_crc32": "d9ab3504",
+    "sha256": "cbaf3328890b42c4bb2c48f219fe602cf07a091464313ac1891eb3afc2d7a587"
+  },
+  {
+    "case": "amos_0403",
+    "role": "image",
+    "split": "training",
+    "path": "amos22/imagesTr/amos_0403.nii.gz",
+    "bytes": 49486821,
+    "zip_crc32": "31d83f5b",
+    "sha256": "fa8fee606e8266a412d47a2e022805d02eab75c95e93a65e6de75cf48ce71165"
+  },
+  {
+    "case": "amos_0198",
+    "role": "image",
+    "split": "training",
+    "path": "amos22/imagesTr/amos_0198.nii.gz",
+    "bytes": 18061105,
+    "zip_crc32": "b3940004",
+    "sha256": "cdc7edce9f930176e865b1affda07ec8fd8971b40897da4ae9483c752091b68b"
+  },
+  {
+    "case": "amos_0098",
+    "role": "image",
+    "split": "training",
+    "path": "amos22/imagesTr/amos_0098.nii.gz",
+    "bytes": 22165314,
+    "zip_crc32": "b5ec73cf",
+    "sha256": "bc672d4480a4576ad3f992f46cc2a51705e307fe01f2ce94dd7a23e427c0de05"
+  },
+  {
+    "case": "amos_0186",
+    "role": "image",
+    "split": "training",
+    "path": "amos22/imagesTr/amos_0186.nii.gz",
+    "bytes": 46229087,
+    "zip_crc32": "d120af52",
+    "sha256": "43ca4850ac5ef69edd7a0e9adea608584841a97026361b1ed49fec919b766cbe"
+  },
+  {
+    "case": "amos_0086",
+    "role": "image",
+    "split": "training",
+    "path": "amos22/imagesTr/amos_0086.nii.gz",
+    "bytes": 17563438,
+    "zip_crc32": "cc31a3b3",
+    "sha256": "4236f152992a0ded40c8b7af7868762b9924b2a3f77510f84bd37c0c4da06bc6"
+  },
+  {
+    "case": "amos_0231",
+    "role": "image",
+    "split": "training",
+    "path": "amos22/imagesTr/amos_0231.nii.gz",
+    "bytes": 22383565,
+    "zip_crc32": "b9ae2773",
+    "sha256": "a3a93f9cde2d7e9ff92c0b0e739c41450b2b42a6bcca46a5bef0de2198be42df"
+  },
+  {
+    "case": "amos_0264",
+    "role": "image",
+    "split": "training",
+    "path": "amos22/imagesTr/amos_0264.nii.gz",
+    "bytes": 67486129,
+    "zip_crc32": "44460fde",
+    "sha256": "9484a9080a80bf3ef88847a0e334106cf94a17fdbd9ee5bd5364ddc30105e24b"
+  },
+  {
+    "case": "amos_0307",
+    "role": "image",
+    "split": "training",
+    "path": "amos22/imagesTr/amos_0307.nii.gz",
+    "bytes": 73255502,
+    "zip_crc32": "0c87bf3f",
+    "sha256": "1fbfc5b54a513070644b60977b57c638f2a95c97bf8d9152416b8754b1907aa7"
+  },
+  {
+    "case": "amos_0276",
+    "role": "image",
+    "split": "training",
+    "path": "amos22/imagesTr/amos_0276.nii.gz",
+    "bytes": 54605125,
+    "zip_crc32": "468b851f",
+    "sha256": "46ba32cb5bfb2ee5a50503c775e72f66b972198cae5e8b8691c9c20cf669d425"
+  },
+  {
+    "case": "amos_0376",
+    "role": "image",
+    "split": "training",
+    "path": "amos22/imagesTr/amos_0376.nii.gz",
+    "bytes": 39958384,
+    "zip_crc32": "3ff47e0a",
+    "sha256": "bcb72774fa9af3faa225deef2afac28ac38eb5b57c1571a8ba840a0cb7a62b97"
+  },
+  {
+    "case": "amos_0268",
+    "role": "image",
+    "split": "training",
+    "path": "amos22/imagesTr/amos_0268.nii.gz",
+    "bytes": 56316164,
+    "zip_crc32": "2795abcb",
+    "sha256": "c67546ce9a4b914fe775ff933426ec3fff3d8a768da51099886720e0c3b5cf80"
+  },
+  {
+    "case": "amos_0215",
+    "role": "image",
+    "split": "training",
+    "path": "amos22/imagesTr/amos_0215.nii.gz",
+    "bytes": 65166725,
+    "zip_crc32": "f9632cb6",
+    "sha256": "f1a404aad3828ef4b51fb4fa02978e077598ba9a406726428c964030090f6f14"
+  },
+  {
+    "case": "amos_0075",
+    "role": "image",
+    "split": "training",
+    "path": "amos22/imagesTr/amos_0075.nii.gz",
+    "bytes": 18684736,
+    "zip_crc32": "2ed16c2a",
+    "sha256": "b7651c56df41eaf203f8877588da71d9e156eb4b4add1dd4f436a32d61c983e1"
+  },
+  {
+    "case": "amos_0175",
+    "role": "image",
+    "split": "training",
+    "path": "amos22/imagesTr/amos_0175.nii.gz",
+    "bytes": 28552102,
+    "zip_crc32": "2de1ca09",
+    "sha256": "d48d26c695b27a4d509fb23f2f8059d5e76d243b924fc4fd0a555e44e9cc1b2d"
+  },
+  {
+    "case": "amos_0016",
+    "role": "image",
+    "split": "training",
+    "path": "amos22/imagesTr/amos_0016.nii.gz",
+    "bytes": 20534501,
+    "zip_crc32": "5207ba3a",
+    "sha256": "b861622988c5626d82fc82c476f7fcb6975c7b252ce81ad78ee9c7eaa13670c6"
+  },
+  {
+    "case": "amos_0116",
+    "role": "image",
+    "split": "training",
+    "path": "amos22/imagesTr/amos_0116.nii.gz",
+    "bytes": 26461949,
+    "zip_crc32": "86e5b47c",
+    "sha256": "f406dcce1069e9dccd2697e7136a525f127a3fe31315fe0be0ef5237db90d5f2"
+  },
+  {
+    "case": "amos_0067",
+    "role": "image",
+    "split": "training",
+    "path": "amos22/imagesTr/amos_0067.nii.gz",
+    "bytes": 26632727,
+    "zip_crc32": "6e730187",
+    "sha256": "bcc9339781329360a4b5736ed26093dc12a64200ae71668d73edb1e3c1402fae"
+  },
+  {
+    "case": "amos_0179",
+    "role": "image",
+    "split": "training",
+    "path": "amos22/imagesTr/amos_0179.nii.gz",
+    "bytes": 30237298,
+    "zip_crc32": "5cb82d55",
+    "sha256": "e45d47c3cd0c1639c33b7392a50fb620c2318a6c10d9ee26d1780b7cd3eba4f1"
+  },
+  {
+    "case": "amos_0079",
+    "role": "image",
+    "split": "training",
+    "path": "amos22/imagesTr/amos_0079.nii.gz",
+    "bytes": 47082836,
+    "zip_crc32": "c36a9f01",
+    "sha256": "c9b71794f039d1bafe683ef8832c2d7688254ea06f07fd5386d7559325201566"
+  },
+  {
+    "case": "amos_0104",
+    "role": "image",
+    "split": "training",
+    "path": "amos22/imagesTr/amos_0104.nii.gz",
+    "bytes": 20469401,
+    "zip_crc32": "2ad82e79",
+    "sha256": "9f3c46aad9c6990d1b19d91ef9a790f4b231c0052771a24e050530cf5518b6a4"
+  },
+  {
+    "case": "amos_0004",
+    "role": "image",
+    "split": "training",
+    "path": "amos22/imagesTr/amos_0004.nii.gz",
+    "bytes": 16974388,
+    "zip_crc32": "25550c56",
+    "sha256": "0c65994c6c53182ef0fe8e1d86e597b843cb99db2dc1ac8f27876e34319ca9d9"
+  },
+  {
+    "case": "amos_0043",
+    "role": "image",
+    "split": "training",
+    "path": "amos22/imagesTr/amos_0043.nii.gz",
+    "bytes": 19551592,
+    "zip_crc32": "8de6c4bb",
+    "sha256": "014699267d79de33c41ac03960e065aa40ab7d2e6214e475e568a67cd771fced"
+  },
+  {
+    "case": "amos_0143",
+    "role": "image",
+    "split": "training",
+    "path": "amos22/imagesTr/amos_0143.nii.gz",
+    "bytes": 37868189,
+    "zip_crc32": "d61719df",
+    "sha256": "94c708b81f63a17c890a7dbd1c08425b808180cab8abb6018ae86e148077c4cc"
+  },
+  {
+    "case": "amos_0297",
+    "role": "image",
+    "split": "training",
+    "path": "amos22/imagesTr/amos_0297.nii.gz",
+    "bytes": 96998442,
+    "zip_crc32": "b08acfa7",
+    "sha256": "203133651d3038149646016b47c226d6c8964d8f3451caddfc656c2e03c3ca6c"
+  },
+  {
+    "case": "amos_0013",
+    "role": "image",
+    "split": "validation",
+    "path": "amos22/imagesVa/amos_0013.nii.gz",
+    "bytes": 18077696,
+    "zip_crc32": "250f6a2e",
+    "sha256": "eb32b1d2f7a705ca9cbb3af3576edc98405657f95fc8fc1f90b8b8614936aba2"
+  },
+  {
+    "case": "amos_0070",
+    "role": "image",
+    "split": "validation",
+    "path": "amos22/imagesVa/amos_0070.nii.gz",
+    "bytes": 63034581,
+    "zip_crc32": "05bdcb8d",
+    "sha256": "d07cb22b8c061a07beb4039551c3bf5e3d6dbdb0f49226345b3329da4f05c4de"
+  },
+  {
+    "case": "amos_0292",
+    "role": "image",
+    "split": "validation",
+    "path": "amos22/imagesVa/amos_0292.nii.gz",
+    "bytes": 23719612,
+    "zip_crc32": "d66529a0",
+    "sha256": "06df4c804c96cfa8b6289807afb25df3da48e84474cd3a945a8e06d34974306c"
+  },
+  {
+    "case": "amos_0280",
+    "role": "image",
+    "split": "validation",
+    "path": "amos22/imagesVa/amos_0280.nii.gz",
+    "bytes": 39972382,
+    "zip_crc32": "879d0e35",
+    "sha256": "2b24effef9c1d853aae72186f28103c356e2ab191b11fe36f225f1d2ae017cdc"
+  },
+  {
+    "case": "amos_0029",
+    "role": "image",
+    "split": "validation",
+    "path": "amos22/imagesVa/amos_0029.nii.gz",
+    "bytes": 29101936,
+    "zip_crc32": "a59c7e0d",
+    "sha256": "f093b83d9bb567bc65e0a432173c17f2227f87b6e8c3fc945078185ac940cfc8"
+  },
+  {
+    "case": "amos_0334",
+    "role": "image",
+    "split": "validation",
+    "path": "amos22/imagesVa/amos_0334.nii.gz",
+    "bytes": 33488922,
+    "zip_crc32": "fd12d89b",
+    "sha256": "e82168a20959af66d9285197165689a76259cd3a81cfa174317de39c402e4b10"
+  },
+  {
+    "case": "amos_0257",
+    "role": "image",
+    "split": "validation",
+    "path": "amos22/imagesVa/amos_0257.nii.gz",
+    "bytes": 27760025,
+    "zip_crc32": "236d9da1",
+    "sha256": "3f06294740e274cc7dc046e8fa7a83e331ff3559fb20c29743dc6f3bf440fbc5"
+  },
+  {
+    "case": "amos_0357",
+    "role": "image",
+    "split": "validation",
+    "path": "amos22/imagesVa/amos_0357.nii.gz",
+    "bytes": 88565491,
+    "zip_crc32": "9c33c730",
+    "sha256": "48600b87532095f1e0530e777edaec6979b2a1bafc1cde297111b06dea2c1c26"
+  },
+  {
+    "case": "amos_0326",
+    "role": "image",
+    "split": "validation",
+    "path": "amos22/imagesVa/amos_0326.nii.gz",
+    "bytes": 30918814,
+    "zip_crc32": "fc0ca3ed",
+    "sha256": "a59d55165a6c84c943facef55590a2420fc229ec2646a0347de95a824b820a3e"
+  },
+  {
+    "case": "amos_0191",
+    "role": "image",
+    "split": "validation",
+    "path": "amos22/imagesVa/amos_0191.nii.gz",
+    "bytes": 55426591,
+    "zip_crc32": "67e46e72",
+    "sha256": "04e6917ae596725f38ff6fa895ef0db36ec41b2a68da0b752df8398837158751"
+  },
+  {
+    "case": "amos_0238",
+    "role": "image",
+    "split": "validation",
+    "path": "amos22/imagesVa/amos_0238.nii.gz",
+    "bytes": 60996624,
+    "zip_crc32": "94ae8c7d",
+    "sha256": "e1e8c18c99c61347b5ab889e372fd1b3772fcb0c63b8935c8f999d220f404d51"
+  },
+  {
+    "case": "amos_0310",
+    "role": "image",
+    "split": "validation",
+    "path": "amos22/imagesVa/amos_0310.nii.gz",
+    "bytes": 83754001,
+    "zip_crc32": "b830e9a5",
+    "sha256": "dd49a148d4a0589e23c3b2c87795bb654f8d63c031fd14f41fa55143fe36731f"
+  },
+  {
+    "case": "amos_0373",
+    "role": "image",
+    "split": "validation",
+    "path": "amos22/imagesVa/amos_0373.nii.gz",
+    "bytes": 46226674,
+    "zip_crc32": "91a43100",
+    "sha256": "460d5cafd95083a5bd3cab7d44af19433d41af878bfff08d8fcf606a7a942fa7"
+  },
+  {
+    "case": "amos_0202",
+    "role": "image",
+    "split": "validation",
+    "path": "amos22/imagesVa/amos_0202.nii.gz",
+    "bytes": 20677236,
+    "zip_crc32": "a271da50",
+    "sha256": "ad983649398ce40cae7ba15a6e2ec35e66ea44ff4ca9a677bcd40918281bd0fb"
+  },
+  {
+    "case": "amos_0247",
+    "role": "image",
+    "split": "validation",
+    "path": "amos22/imagesVa/amos_0247.nii.gz",
+    "bytes": 92151635,
+    "zip_crc32": "b875134f",
+    "sha256": "f8fc210a81e4d473ed090aa7cf8c5e957e9e28ccb19820b48f53d2e8653dadbc"
+  },
+  {
+    "case": "amos_0255",
+    "role": "image",
+    "split": "validation",
+    "path": "amos22/imagesVa/amos_0255.nii.gz",
+    "bytes": 79474684,
+    "zip_crc32": "805071e3",
+    "sha256": "55018760fd0cd7363d2f81b39a14c807f173df99bc6fb7ae4176d9d4d52220c8"
+  },
+  {
+    "case": "amos_0228",
+    "role": "image",
+    "split": "validation",
+    "path": "amos22/imagesVa/amos_0228.nii.gz",
+    "bytes": 87948382,
+    "zip_crc32": "7fb5f605",
+    "sha256": "d1cf354ff2642175e685d44d5fdd1e8c9423f4bc44f1e96363f9025645501b62"
+  },
+  {
+    "case": "amos_0328",
+    "role": "image",
+    "split": "validation",
+    "path": "amos22/imagesVa/amos_0328.nii.gz",
+    "bytes": 36792214,
+    "zip_crc32": "42cedf54",
+    "sha256": "ea5ef959b225a0f0e9abe3bc5d87212a1cb23b2541f1a39118f2e77ab3ade13f"
+  },
+  {
+    "case": "amos_0363",
+    "role": "image",
+    "split": "validation",
+    "path": "amos22/imagesVa/amos_0363.nii.gz",
+    "bytes": 41205206,
+    "zip_crc32": "b860bcab",
+    "sha256": "c6077670f162cd7867b461f4e5df4f9c6ee68298e841d0e31b3d7adea160ea89"
+  },
+  {
+    "case": "amos_0200",
+    "role": "image",
+    "split": "validation",
+    "path": "amos22/imagesVa/amos_0200.nii.gz",
+    "bytes": 28783410,
+    "zip_crc32": "4b352982",
+    "sha256": "d0be458272181ac9b635783d8783c36a1cfbfe9a3f6ae76df6a4e987c1fc6bd6"
+  },
+  {
+    "case": "amos_0056",
+    "role": "image",
+    "split": "validation",
+    "path": "amos22/imagesVa/amos_0056.nii.gz",
+    "bytes": 47368803,
+    "zip_crc32": "17b457c1",
+    "sha256": "a3a4e8f1e5aed76ed380e8f3f1355b11eb1dedad6470d65fbd7151c5b51e9ce5"
+  },
+  {
+    "case": "amos_0144",
+    "role": "image",
+    "split": "validation",
+    "path": "amos22/imagesVa/amos_0144.nii.gz",
+    "bytes": 29983945,
+    "zip_crc32": "8337c738",
+    "sha256": "68353c3e92895196649c825cebc73ce1ee127fa167d6944c494bcdbe63ad162c"
+  },
+  {
+    "case": "amos_0290",
+    "role": "image",
+    "split": "validation",
+    "path": "amos22/imagesVa/amos_0290.nii.gz",
+    "bytes": 58323617,
+    "zip_crc32": "3524c730",
+    "sha256": "03625f98805788d699c09c7a8151e529eac6e46d3388ebbbd4fc0d97e9d6796b"
+  },
+  {
+    "case": "amos_0308",
+    "role": "image",
+    "split": "validation",
+    "path": "amos22/imagesVa/amos_0308.nii.gz",
+    "bytes": 23361901,
+    "zip_crc32": "61fbce29",
+    "sha256": "258b931690a917b7f07903250e04b9cb82b7d1dca9a06932c21afefaa790f9b3"
+  },
+  {
+    "case": "amos_0208",
+    "role": "image",
+    "split": "validation",
+    "path": "amos22/imagesVa/amos_0208.nii.gz",
+    "bytes": 59480688,
+    "zip_crc32": "135e9dd5",
+    "sha256": "a9aec2ae67c9af1e637ea925cb185a6ef8ff9c8f40d5895d84df1c6aa02c5434"
+  },
+  {
+    "case": "amos_0316",
+    "role": "image",
+    "split": "validation",
+    "path": "amos22/imagesVa/amos_0316.nii.gz",
+    "bytes": 63518781,
+    "zip_crc32": "d8ff6243",
+    "sha256": "0ab2ab809373b80b28f91688a14196ade82e36724a7123e496aaccc04d1e8e5f"
+  },
+  {
+    "case": "amos_0216",
+    "role": "image",
+    "split": "validation",
+    "path": "amos22/imagesVa/amos_0216.nii.gz",
+    "bytes": 69428688,
+    "zip_crc32": "9d9b6f10",
+    "sha256": "452785833aa8d5b0f753c97ccd321507bf77690c0c3885e7084f5de6629b004a"
+  },
+  {
+    "case": "amos_0204",
+    "role": "image",
+    "split": "validation",
+    "path": "amos22/imagesVa/amos_0204.nii.gz",
+    "bytes": 59636985,
+    "zip_crc32": "3d3a574f",
+    "sha256": "64ca601fb18ac40bd1014dbb35b3285f0e1fe953f7ca64ac38f486f075d1c08d"
+  },
+  {
+    "case": "amos_0304",
+    "role": "image",
+    "split": "validation",
+    "path": "amos22/imagesVa/amos_0304.nii.gz",
+    "bytes": 50057274,
+    "zip_crc32": "41b1c4bc",
+    "sha256": "4315a3233f0755d446db33992e8fe1f2bb1e3882c7d8b562e5a51385ae4488a6"
+  },
+  {
+    "case": "amos_0085",
+    "role": "image",
+    "split": "validation",
+    "path": "amos22/imagesVa/amos_0085.nii.gz",
+    "bytes": 28134877,
+    "zip_crc32": "4d095345",
+    "sha256": "3248cd7f9b79fa8bd6c6ebfbca429682b227bd76843047514258732eb08109d9"
+  },
+  {
+    "case": "amos_0189",
+    "role": "image",
+    "split": "validation",
+    "path": "amos22/imagesVa/amos_0189.nii.gz",
+    "bytes": 45507411,
+    "zip_crc32": "80c180d4",
+    "sha256": "b28d9078c9eb0627dd061ae7b2a7390199797795c2db71b52f50390c592e7a5b"
+  },
+  {
+    "case": "amos_0140",
+    "role": "image",
+    "split": "validation",
+    "path": "amos22/imagesVa/amos_0140.nii.gz",
+    "bytes": 48813534,
+    "zip_crc32": "e47d6797",
+    "sha256": "47d0294eb563547f19d0b24d28d7b71d2d268b834945ba2395c982edccb4d29d"
+  },
+  {
+    "case": "amos_0040",
+    "role": "image",
+    "split": "validation",
+    "path": "amos22/imagesVa/amos_0040.nii.gz",
+    "bytes": 23390735,
+    "zip_crc32": "2b156224",
+    "sha256": "adc229c697c44f663288104ea5ec7fc974da108ba25ebe0cb74c640e1c8611aa"
+  },
+  {
+    "case": "amos_0123",
+    "role": "image",
+    "split": "validation",
+    "path": "amos22/imagesVa/amos_0123.nii.gz",
+    "bytes": 25064578,
+    "zip_crc32": "dd602168",
+    "sha256": "1bc931313a00edea298cff067e830e5ddaa73a8af8fe3352c74734daf2239363"
+  },
+  {
+    "case": "amos_0286",
+    "role": "image",
+    "split": "validation",
+    "path": "amos22/imagesVa/amos_0286.nii.gz",
+    "bytes": 67926922,
+    "zip_crc32": "26597873",
+    "sha256": "ed800242906f657724086101168ac398a8f7ba01e7ff4d49e0b868926482fe1f"
+  },
+  {
+    "case": "amos_0176",
+    "role": "image",
+    "split": "validation",
+    "path": "amos22/imagesVa/amos_0176.nii.gz",
+    "bytes": 26473568,
+    "zip_crc32": "4fa36d70",
+    "sha256": "a999b5a3abbc42352af670ecad7ba1a74626c0b369c72a8ad103dc192824df83"
+  },
+  {
+    "case": "amos_0284",
+    "role": "image",
+    "split": "validation",
+    "path": "amos22/imagesVa/amos_0284.nii.gz",
+    "bytes": 54609228,
+    "zip_crc32": "cb6f194c",
+    "sha256": "80dd64d5e258413558d4bf8cf86adcb5de7bdcfb55107b310516ccdbd0563280"
+  },
+  {
+    "case": "amos_0150",
+    "role": "image",
+    "split": "validation",
+    "path": "amos22/imagesVa/amos_0150.nii.gz",
+    "bytes": 43420408,
+    "zip_crc32": "16a2c9b0",
+    "sha256": "52c4666e041a61707482f2cf1cd445827b69bb42c3bcc7085eb08db5816622f8"
+  },
+  {
+    "case": "amos_0117",
+    "role": "image",
+    "split": "validation",
+    "path": "amos22/imagesVa/amos_0117.nii.gz",
+    "bytes": 56780710,
+    "zip_crc32": "2645bfc1",
+    "sha256": "8f1e377301ef10ccdcfc55e989e2703619f7e483242ef76422a0b6bebb41f2a5"
+  },
+  {
+    "case": "amos_0174",
+    "role": "image",
+    "split": "validation",
+    "path": "amos22/imagesVa/amos_0174.nii.gz",
+    "bytes": 27567426,
+    "zip_crc32": "df128253",
+    "sha256": "a11a3a086ac9377c677b6114f6cd323225b31a337318b15d67d6072eb9233ae7"
+  },
+  {
+    "case": "amos_0206",
+    "role": "image",
+    "split": "validation",
+    "path": "amos22/imagesVa/amos_0206.nii.gz",
+    "bytes": 90151935,
+    "zip_crc32": "370143a2",
+    "sha256": "f3597bc13fe6e60c9f1295b05ea11b9fda2c510a959fdb55611f27267c3ed036"
+  },
+  {
+    "case": "amos_0218",
+    "role": "image",
+    "split": "validation",
+    "path": "amos22/imagesVa/amos_0218.nii.gz",
+    "bytes": 41409843,
+    "zip_crc32": "15f09dc8",
+    "sha256": "c12a25838bdb06c0081e35f4dd3808092c66ea4e3233114abb6e653d65c0d2a5"
+  },
+  {
+    "case": "amos_0318",
+    "role": "image",
+    "split": "validation",
+    "path": "amos22/imagesVa/amos_0318.nii.gz",
+    "bytes": 25063651,
+    "zip_crc32": "bb4aab25",
+    "sha256": "9087411715ff7a773ffc79b23d65a2142821035caef60e7c4a4ffd61df115576"
+  },
+  {
+    "case": "amos_0365",
+    "role": "image",
+    "split": "validation",
+    "path": "amos22/imagesVa/amos_0365.nii.gz",
+    "bytes": 47555195,
+    "zip_crc32": "338ec8f4",
+    "sha256": "b847fbffab9eb2ceaa3c7d15e943380487e3475d85a59fefee6eb7232564586e"
+  },
+  {
+    "case": "amos_0377",
+    "role": "image",
+    "split": "validation",
+    "path": "amos22/imagesVa/amos_0377.nii.gz",
+    "bytes": 50106352,
+    "zip_crc32": "d83d3009",
+    "sha256": "51ec2dbc3018516ba4ee81daee732a351b474f51cd608499a65da71037dfd62a"
+  },
+  {
+    "case": "amos_0087",
+    "role": "image",
+    "split": "validation",
+    "path": "amos22/imagesVa/amos_0087.nii.gz",
+    "bytes": 20048265,
+    "zip_crc32": "767df6e1",
+    "sha256": "979f2a6e6588608fe904df18928ddab25746bf80075d29c6fed28dd5ff38d90a"
+  },
+  {
+    "case": "amos_0372",
+    "role": "image",
+    "split": "validation",
+    "path": "amos22/imagesVa/amos_0372.nii.gz",
+    "bytes": 52271256,
+    "zip_crc32": "fcbd806c",
+    "sha256": "172cc372220c315d2dcbe8cd2c4a0bf4281b53dc73ebb7fdab11d8eba3d5e210"
+  },
+  {
+    "case": "amos_0311",
+    "role": "image",
+    "split": "validation",
+    "path": "amos22/imagesVa/amos_0311.nii.gz",
+    "bytes": 59793776,
+    "zip_crc32": "87f30e0e",
+    "sha256": "9a5ad5c3f6852a4044d8a0b639c57a4ed41bd47def0ff1a63b9151564162ebca"
+  },
+  {
+    "case": "amos_0203",
+    "role": "image",
+    "split": "validation",
+    "path": "amos22/imagesVa/amos_0203.nii.gz",
+    "bytes": 66599432,
+    "zip_crc32": "621145c3",
+    "sha256": "1e10537ee4fca4b901e1d3904c277a13ded19ba7ebc1e93845935bb4f42eba84"
+  },
+  {
+    "case": "amos_0356",
+    "role": "image",
+    "split": "validation",
+    "path": "amos22/imagesVa/amos_0356.nii.gz",
+    "bytes": 33448919,
+    "zip_crc32": "1c5903a9",
+    "sha256": "cd9dff2d6d94046a5673207d5e43ee7a7bd81b4e9179283772450a53df58cfe5"
+  },
+  {
+    "case": "amos_0339",
+    "role": "image",
+    "split": "validation",
+    "path": "amos22/imagesVa/amos_0339.nii.gz",
+    "bytes": 63630930,
+    "zip_crc32": "3dc2a9a8",
+    "sha256": "e88585bd21327446391cceaa3a7494beddf08d8e56de0287fb36cf1182c09f21"
+  },
+  {
+    "case": "amos_0244",
+    "role": "image",
+    "split": "validation",
+    "path": "amos22/imagesVa/amos_0244.nii.gz",
+    "bytes": 86381368,
+    "zip_crc32": "38d3f660",
+    "sha256": "a9982262eea0421852f13c0186a755264c7be57d48c9ed674d29fbcfbb4da4d2"
+  },
+  {
+    "case": "amos_0344",
+    "role": "image",
+    "split": "validation",
+    "path": "amos22/imagesVa/amos_0344.nii.gz",
+    "bytes": 83893211,
+    "zip_crc32": "cd5626a3",
+    "sha256": "ac5bb180d94f5ec35269f387fbe0c864c4b43f8aad2cf5750c57e53b16d77e80"
+  },
+  {
+    "case": "amos_0090",
+    "role": "image",
+    "split": "validation",
+    "path": "amos22/imagesVa/amos_0090.nii.gz",
+    "bytes": 19748438,
+    "zip_crc32": "1036c15b",
+    "sha256": "d9333e566aa76561e8803cc7667ef1be55ac495a95cc901182aa121873d80380"
+  },
+  {
+    "case": "amos_0293",
+    "role": "image",
+    "split": "validation",
+    "path": "amos22/imagesVa/amos_0293.nii.gz",
+    "bytes": 74817459,
+    "zip_crc32": "9b7515ce",
+    "sha256": "c0b4de6c17c8f88c26eec5d8537254d404d1c55b393a895f3069b85e5c17d49e"
+  },
+  {
+    "case": "amos_0128",
+    "role": "image",
+    "split": "validation",
+    "path": "amos22/imagesVa/amos_0128.nii.gz",
+    "bytes": 55363072,
+    "zip_crc32": "ac0f9bfb",
+    "sha256": "999962bf529a623f1bdaf8a5c254acdbb40846731a96a16ec8cb5d15a3c9653e"
+  },
+  {
+    "case": "amos_0155",
+    "role": "image",
+    "split": "validation",
+    "path": "amos22/imagesVa/amos_0155.nii.gz",
+    "bytes": 28593532,
+    "zip_crc32": "7cd2f095",
+    "sha256": "113e9bf979e6911ac9b632b5b337e942846519ea6c0afc7f4a32ffb6cf6d8a4c"
+  },
+  {
+    "case": "amos_0136",
+    "role": "image",
+    "split": "validation",
+    "path": "amos22/imagesVa/amos_0136.nii.gz",
+    "bytes": 26285578,
+    "zip_crc32": "44d28da0",
+    "sha256": "8d97bb8892042a2e79c74905b4077345042d961fa67eaeba32026de4a87b13f6"
+  },
+  {
+    "case": "amos_0063",
+    "role": "image",
+    "split": "validation",
+    "path": "amos22/imagesVa/amos_0063.nii.gz",
+    "bytes": 23937374,
+    "zip_crc32": "cce202f6",
+    "sha256": "08c205212231fb353576e4861b0e69272563609f8faed60102e32264d12ff3a0"
+  },
+  {
+    "case": "amos_0112",
+    "role": "image",
+    "split": "validation",
+    "path": "amos22/imagesVa/amos_0112.nii.gz",
+    "bytes": 45918686,
+    "zip_crc32": "91b8730d",
+    "sha256": "7446291c62029d872e8718e94737f4b0b289ef0b8b02cc2a46d8561426945cee"
+  },
+  {
+    "case": "amos_0034",
+    "role": "image",
+    "split": "validation",
+    "path": "amos22/imagesVa/amos_0034.nii.gz",
+    "bytes": 23276025,
+    "zip_crc32": "a15823ae",
+    "sha256": "9acfb16d1a5c21495646022900310a776613a69ea310bc65f1eb424160fa2e61"
+  },
+  {
+    "case": "amos_0283",
+    "role": "image",
+    "split": "validation",
+    "path": "amos22/imagesVa/amos_0283.nii.gz",
+    "bytes": 63156988,
+    "zip_crc32": "82543663",
+    "sha256": "b5dbb5d7a07c0a787b070c65b42edaa2d409ef0354b03a0b916dda06f8cd08f8"
+  },
+  {
+    "case": "amos_0157",
+    "role": "image",
+    "split": "validation",
+    "path": "amos22/imagesVa/amos_0157.nii.gz",
+    "bytes": 21108711,
+    "zip_crc32": "394f335c",
+    "sha256": "449f1e9513f034d17cdcf1682511806099d91c7aa8ef74bef99f3b7bbac3e5da"
+  },
+  {
+    "case": "amos_0073",
+    "role": "image",
+    "split": "validation",
+    "path": "amos22/imagesVa/amos_0073.nii.gz",
+    "bytes": 19998473,
+    "zip_crc32": "38027fee",
+    "sha256": "3cf72824aaa0128111f7e074736cd34d86665ec9d38961bf8353170594c9aeae"
+  },
+  {
+    "case": "amos_0061",
+    "role": "image",
+    "split": "validation",
+    "path": "amos22/imagesVa/amos_0061.nii.gz",
+    "bytes": 18026868,
+    "zip_crc32": "caa13c45",
+    "sha256": "c586205452604566eaf22daae1c1a7a17a22eb48e49acccbc50bf89aab11011a"
+  },
+  {
+    "case": "amos_0313",
+    "role": "image",
+    "split": "validation",
+    "path": "amos22/imagesVa/amos_0313.nii.gz",
+    "bytes": 66322896,
+    "zip_crc32": "ceb1e882",
+    "sha256": "697d76f895bc9508a7aaea9ab1174942fb4468f9e7269822865fe3be9d69b22f"
+  },
+  {
+    "case": "amos_0325",
+    "role": "image",
+    "split": "validation",
+    "path": "amos22/imagesVa/amos_0325.nii.gz",
+    "bytes": 57478096,
+    "zip_crc32": "1a3e7bc6",
+    "sha256": "dbd964c93a2d74019fe6600667aad6338898fcdd3f3920056dfa0f501b95fb9b"
+  },
+  {
+    "case": "amos_0258",
+    "role": "image",
+    "split": "validation",
+    "path": "amos22/imagesVa/amos_0258.nii.gz",
+    "bytes": 34037970,
+    "zip_crc32": "86ce00ed",
+    "sha256": "b691ce23a0318c70971878eb28a3f12bfebfe23d09fa7670148968d59399fb65"
+  },
+  {
+    "case": "amos_0409",
+    "role": "image",
+    "split": "validation",
+    "path": "amos22/imagesVa/amos_0409.nii.gz",
+    "bytes": 40638756,
+    "zip_crc32": "ed1625f0",
+    "sha256": "9d1b35669b2f6c5a91c6aa18c2b21a8c28aaea5fda633b49cdddf5826ab43360"
+  },
+  {
+    "case": "amos_0346",
+    "role": "image",
+    "split": "validation",
+    "path": "amos22/imagesVa/amos_0346.nii.gz",
+    "bytes": 22133034,
+    "zip_crc32": "a6f2a71a",
+    "sha256": "a7d16119b48c0f4e06f963cc73bb2f216754852906652b4c629c9183b158148d"
+  },
+  {
+    "case": "amos_0106",
+    "role": "image",
+    "split": "validation",
+    "path": "amos22/imagesVa/amos_0106.nii.gz",
+    "bytes": 45650775,
+    "zip_crc32": "38259ffa",
+    "sha256": "0373fa7179f3649ece0b8912357478397b2139528104a28462fca719c400bf3f"
+  },
+  {
+    "case": "amos_0018",
+    "role": "image",
+    "split": "validation",
+    "path": "amos22/imagesVa/amos_0018.nii.gz",
+    "bytes": 22978263,
+    "zip_crc32": "26dc92dd",
+    "sha256": "1104d2d3ca471091b86a3cde9b7067004962475659e35e0f014a91fdbe3b1c8c"
+  },
+  {
+    "case": "amos_0022",
+    "role": "image",
+    "split": "validation",
+    "path": "amos22/imagesVa/amos_0022.nii.gz",
+    "bytes": 52078881,
+    "zip_crc32": "cee8a793",
+    "sha256": "232066680621d48fd48bd08a981828a2339ee9bdfd12e8b39a98ba4950e8c117"
+  },
+  {
+    "case": "amos_0041",
+    "role": "image",
+    "split": "validation",
+    "path": "amos22/imagesVa/amos_0041.nii.gz",
+    "bytes": 17973536,
+    "zip_crc32": "a32006cb",
+    "sha256": "80b1001c8227d5c5df84f88344fa73ca8ab68334a6e0f9c733d4a4e28d8c42ad"
+  },
+  {
+    "case": "amos_0287",
+    "role": "image",
+    "split": "validation",
+    "path": "amos22/imagesVa/amos_0287.nii.gz",
+    "bytes": 81987671,
+    "zip_crc32": "889b03d2",
+    "sha256": "a1b83f771babc7b455b201a2bab35fac8cd6f83dc5ba1445695b62f7eb325c51"
+  },
+  {
+    "case": "amos_0399",
+    "role": "image",
+    "split": "validation",
+    "path": "amos22/imagesVa/amos_0399.nii.gz",
+    "bytes": 51973745,
+    "zip_crc32": "f626b542",
+    "sha256": "1ac35f5010701833f37cc180d164db75b4bd21bf5f61e8ae9269909fd85676a1"
+  },
+  {
+    "case": "amos_0333",
+    "role": "image",
+    "split": "validation",
+    "path": "amos22/imagesVa/amos_0333.nii.gz",
+    "bytes": 58195657,
+    "zip_crc32": "e6f80cba",
+    "sha256": "c528bb51ff51851ea8f8890304d208abe1a2cdeefc20e8e4ae474ae5219edc31"
+  },
+  {
+    "case": "amos_0233",
+    "role": "image",
+    "split": "validation",
+    "path": "amos22/imagesVa/amos_0233.nii.gz",
+    "bytes": 89640254,
+    "zip_crc32": "ce7337a6",
+    "sha256": "e34a8fd95491ae16e73628ad977d97a7c9df8030628f995d9834dfc9e41bf19d"
+  },
+  {
+    "case": "amos_0250",
+    "role": "image",
+    "split": "validation",
+    "path": "amos22/imagesVa/amos_0250.nii.gz",
+    "bytes": 81497422,
+    "zip_crc32": "1ff2c2a1",
+    "sha256": "128e8cbc2864fda73cd5ae77ca038208e5e1d921663685c2de1b4b8cc247590a"
+  },
+  {
+    "case": "amos_0342",
+    "role": "image",
+    "split": "validation",
+    "path": "amos22/imagesVa/amos_0342.nii.gz",
+    "bytes": 34549538,
+    "zip_crc32": "da94a903",
+    "sha256": "976de57b5dfabc64ffdf53c50a582d7a64c48a387dfecf653139acdfb80c7603"
+  },
+  {
+    "case": "amos_0309",
+    "role": "image",
+    "split": "validation",
+    "path": "amos22/imagesVa/amos_0309.nii.gz",
+    "bytes": 66917971,
+    "zip_crc32": "bd2d51e6",
+    "sha256": "b56b020dbfee016985ef3508db4ed905a7c02ad91b89a6e0be95a9ed5b22f8d1"
+  },
+  {
+    "case": "amos_0278",
+    "role": "image",
+    "split": "validation",
+    "path": "amos22/imagesVa/amos_0278.nii.gz",
+    "bytes": 70925916,
+    "zip_crc32": "6f90bcbb",
+    "sha256": "65929606522bfe79adcf76b3aa21a1782273b58524ad2ae2c2611cee27ed7044"
+  },
+  {
+    "case": "amos_0223",
+    "role": "image",
+    "split": "validation",
+    "path": "amos22/imagesVa/amos_0223.nii.gz",
+    "bytes": 61127229,
+    "zip_crc32": "0237c9ec",
+    "sha256": "b7fa8bd3b637e0187da5e1293dbb632845e9c27f8fb7bbe2a247b550238334a5"
+  },
+  {
+    "case": "amos_0323",
+    "role": "image",
+    "split": "validation",
+    "path": "amos22/imagesVa/amos_0323.nii.gz",
+    "bytes": 64841285,
+    "zip_crc32": "0d073f09",
+    "sha256": "ad10fd83c2aaba1020a46f56812bc350a97b7cd73f6ad5f128b67c008fa10b9f"
+  },
+  {
+    "case": "amos_0194",
+    "role": "image",
+    "split": "validation",
+    "path": "amos22/imagesVa/amos_0194.nii.gz",
+    "bytes": 36262017,
+    "zip_crc32": "383365d7",
+    "sha256": "a204b66e589055e2c66fd25cd291fe4acfe854c82165c39d4979185981ee6a31"
+  },
+  {
+    "case": "amos_0352",
+    "role": "image",
+    "split": "validation",
+    "path": "amos22/imagesVa/amos_0352.nii.gz",
+    "bytes": 24262797,
+    "zip_crc32": "20f3ea47",
+    "sha256": "bb9ca789facbcf8f58631b0f790ff7923f8952a2d879a081a504360ac64e560c"
+  },
+  {
+    "case": "amos_0364",
+    "role": "image",
+    "split": "validation",
+    "path": "amos22/imagesVa/amos_0364.nii.gz",
+    "bytes": 59208930,
+    "zip_crc32": "69b564e0",
+    "sha256": "258482b6c6cdfd1211647044d0be44e7d3dc3073d37dc48767212bd2b1b6d263"
+  },
+  {
+    "case": "amos_0219",
+    "role": "image",
+    "split": "validation",
+    "path": "amos22/imagesVa/amos_0219.nii.gz",
+    "bytes": 59530744,
+    "zip_crc32": "cc8a5832",
+    "sha256": "6d53f0404d2ad56f148ec85a01cc0b03d318b6b00e231a377001e572bd612dc9"
+  },
+  {
+    "case": "amos_0207",
+    "role": "image",
+    "split": "validation",
+    "path": "amos22/imagesVa/amos_0207.nii.gz",
+    "bytes": 81955972,
+    "zip_crc32": "caa9c2af",
+    "sha256": "828c2e8709a068c3017678ddd9553b84ca93b5cd47513a1b58efb4bac6c3c238"
+  },
+  {
+    "case": "amos_0368",
+    "role": "image",
+    "split": "validation",
+    "path": "amos22/imagesVa/amos_0368.nii.gz",
+    "bytes": 40526967,
+    "zip_crc32": "78161a8d",
+    "sha256": "3621c7f70f1f8f87b62bd277275b7400ee2849af81abe967be275e133439a5c6"
+  },
+  {
+    "case": "amos_0008",
+    "role": "image",
+    "split": "validation",
+    "path": "amos22/imagesVa/amos_0008.nii.gz",
+    "bytes": 49146410,
+    "zip_crc32": "8ae1b93d",
+    "sha256": "e3ed0f4d7b1fcd1b785ffdb233750cc35eff9714fa724b07122dd625a9c85461"
+  },
+  {
+    "case": "amos_0108",
+    "role": "image",
+    "split": "validation",
+    "path": "amos22/imagesVa/amos_0108.nii.gz",
+    "bytes": 24190043,
+    "zip_crc32": "205ab7a3",
+    "sha256": "c3aa89ed356c01169a419e7f97cb4504dd0c22a89c59cbda77a8a3570e309e9a"
+  },
+  {
+    "case": "amos_0167",
+    "role": "image",
+    "split": "validation",
+    "path": "amos22/imagesVa/amos_0167.nii.gz",
+    "bytes": 20360634,
+    "zip_crc32": "d665dfc9",
+    "sha256": "34f5ed227549a8bef6407365693c547f7f845f8c880a06f293b147ffb28a2b9d"
+  },
+  {
+    "case": "amos_0051",
+    "role": "image",
+    "split": "validation",
+    "path": "amos22/imagesVa/amos_0051.nii.gz",
+    "bytes": 20784473,
+    "zip_crc32": "677a4ae7",
+    "sha256": "2060f9b4522638dad4a2cdd52adf445911313623cd3e6ded37163708d0642736"
+  },
+  {
+    "case": "amos_0132",
+    "role": "image",
+    "split": "validation",
+    "path": "amos22/imagesVa/amos_0132.nii.gz",
+    "bytes": 27393965,
+    "zip_crc32": "c0c92e74",
+    "sha256": "c3b32580a73cf782a50012359b0da220a2af2da882106008ba8ac8ff143a7067"
+  },
+  {
+    "case": "amos_0385",
+    "role": "image",
+    "split": "validation",
+    "path": "amos22/imagesVa/amos_0385.nii.gz",
+    "bytes": 42210467,
+    "zip_crc32": "ea4623c7",
+    "sha256": "be68ff1618426de5a6312ebf33b3f758682007cac2d00e7e7cbf0f7ecca67f4d"
+  },
+  {
+    "case": "amos_0032",
+    "role": "image",
+    "split": "validation",
+    "path": "amos22/imagesVa/amos_0032.nii.gz",
+    "bytes": 25958941,
+    "zip_crc32": "f4458e40",
+    "sha256": "9c7ce2bcf106d5ffc8ecee4ce67277a1944cb0fc4e1775facc529ae1accf78e0"
+  },
+  {
+    "case": "amos_0289",
+    "role": "image",
+    "split": "validation",
+    "path": "amos22/imagesVa/amos_0289.nii.gz",
+    "bytes": 62285248,
+    "zip_crc32": "540f0340",
+    "sha256": "f34824158c0d0b6cfffc4acd250b727831fecc3724e6a9701ab6efc72a0b899d"
+  },
+  {
+    "case": "amos_0397",
+    "role": "image",
+    "split": "validation",
+    "path": "amos22/imagesVa/amos_0397.nii.gz",
+    "bytes": 41954533,
+    "zip_crc32": "4d314b3d",
+    "sha256": "34bd4d2dd1f1308451361bd14df35bec16953734c2bc7265c345205d23df96b4"
+  },
+  {
+    "case": "amos_0120",
+    "role": "image",
+    "split": "validation",
+    "path": "amos22/imagesVa/amos_0120.nii.gz",
+    "bytes": 20587973,
+    "zip_crc32": "dbc9876e",
+    "sha256": "16b9656c90cb2bf04fa24180940ea226696e654e93f4e5106bfc397815df6440"
+  },
+  {
+    "case": "amos_0013",
+    "role": "label",
+    "split": "validation",
+    "path": "amos22/labelsVa/amos_0013.nii.gz",
+    "bytes": 91674,
+    "zip_crc32": "67dcaa9c",
+    "sha256": "be43249607c0284f3aceccc500d3d79a7fac514aba3ca4175fb369f09278c414"
+  },
+  {
+    "case": "amos_0070",
+    "role": "label",
+    "split": "validation",
+    "path": "amos22/labelsVa/amos_0070.nii.gz",
+    "bytes": 227725,
+    "zip_crc32": "85253a4e",
+    "sha256": "a2f7534cb3e53c582bd73f68a926d83afd5839cd45a889693afbc89a219f107e"
+  },
+  {
+    "case": "amos_0292",
+    "role": "label",
+    "split": "validation",
+    "path": "amos22/labelsVa/amos_0292.nii.gz",
+    "bytes": 92136,
+    "zip_crc32": "8ae23bc1",
+    "sha256": "64fc5bacb2c197715ea2c435feca36ebf53cb86dee540b815fdea153979d9ddc"
+  },
+  {
+    "case": "amos_0280",
+    "role": "label",
+    "split": "validation",
+    "path": "amos22/labelsVa/amos_0280.nii.gz",
+    "bytes": 173828,
+    "zip_crc32": "4e7c30d4",
+    "sha256": "5c64934afd0e0edc00f22d15dc4213662ce926f8fec2abe0de46d44165f1819b"
+  },
+  {
+    "case": "amos_0029",
+    "role": "label",
+    "split": "validation",
+    "path": "amos22/labelsVa/amos_0029.nii.gz",
+    "bytes": 134066,
+    "zip_crc32": "585a7bae",
+    "sha256": "08d5d1dd4a2ca85ba72bc34e432597e5cabefcc3b93185ef66173f0666e2fafc"
+  },
+  {
+    "case": "amos_0334",
+    "role": "label",
+    "split": "validation",
+    "path": "amos22/labelsVa/amos_0334.nii.gz",
+    "bytes": 143228,
+    "zip_crc32": "6a1d9f2d",
+    "sha256": "b656be1da757a3a38c83dd45c65df1ed53d5eeb54a370800a094adc623704455"
+  },
+  {
+    "case": "amos_0257",
+    "role": "label",
+    "split": "validation",
+    "path": "amos22/labelsVa/amos_0257.nii.gz",
+    "bytes": 146436,
+    "zip_crc32": "7b0c2a71",
+    "sha256": "6660ff7781c8d230df82da104e11235ae76e75c3a111be0f45b21e41ed8f072b"
+  },
+  {
+    "case": "amos_0357",
+    "role": "label",
+    "split": "validation",
+    "path": "amos22/labelsVa/amos_0357.nii.gz",
+    "bytes": 260162,
+    "zip_crc32": "99bd680f",
+    "sha256": "41d8a864d8ec0724c4a35dee26a9a102ec7138529bb6ccf9be3cae74ad6c89a0"
+  },
+  {
+    "case": "amos_0326",
+    "role": "label",
+    "split": "validation",
+    "path": "amos22/labelsVa/amos_0326.nii.gz",
+    "bytes": 149339,
+    "zip_crc32": "56efc1e7",
+    "sha256": "8d949ceced92ebf66ea263caf12c07424cd92c84dae791dde4dfb0127dc99d79"
+  },
+  {
+    "case": "amos_0191",
+    "role": "label",
+    "split": "validation",
+    "path": "amos22/labelsVa/amos_0191.nii.gz",
+    "bytes": 148980,
+    "zip_crc32": "e99924b4",
+    "sha256": "c46859309c922306e88cfc19e9af10334628512920ebbe703cf6b466df110161"
+  },
+  {
+    "case": "amos_0238",
+    "role": "label",
+    "split": "validation",
+    "path": "amos22/labelsVa/amos_0238.nii.gz",
+    "bytes": 316024,
+    "zip_crc32": "bbd85ce7",
+    "sha256": "c43230e88604578b9bf8814e9ccde093e14d60fff753be88896e643135d72a4d"
+  },
+  {
+    "case": "amos_0310",
+    "role": "label",
+    "split": "validation",
+    "path": "amos22/labelsVa/amos_0310.nii.gz",
+    "bytes": 255290,
+    "zip_crc32": "761ade6a",
+    "sha256": "0abb7431a6af24e4f33d26ccf3721edd4c7a8f5f3861f13e3b8c5c6e0380df48"
+  },
+  {
+    "case": "amos_0373",
+    "role": "label",
+    "split": "validation",
+    "path": "amos22/labelsVa/amos_0373.nii.gz",
+    "bytes": 191313,
+    "zip_crc32": "3898bfec",
+    "sha256": "c032dd36b6ddb6b4f09e2c9bb9f1636fac9e2bd83a75d785b36722aaabb06422"
+  },
+  {
+    "case": "amos_0202",
+    "role": "label",
+    "split": "validation",
+    "path": "amos22/labelsVa/amos_0202.nii.gz",
+    "bytes": 83218,
+    "zip_crc32": "f574a13c",
+    "sha256": "5ae1d2a1d3b13607f36fb5e7ec0a1872fa2d20db6cf7491200da07240385268e"
+  },
+  {
+    "case": "amos_0247",
+    "role": "label",
+    "split": "validation",
+    "path": "amos22/labelsVa/amos_0247.nii.gz",
+    "bytes": 248325,
+    "zip_crc32": "9efb4d3d",
+    "sha256": "eebb237a0c95e06486b64ab19efa8dd6f65f86fe9940930abacb351fed4b7c70"
+  },
+  {
+    "case": "amos_0255",
+    "role": "label",
+    "split": "validation",
+    "path": "amos22/labelsVa/amos_0255.nii.gz",
+    "bytes": 308147,
+    "zip_crc32": "0e1f00c8",
+    "sha256": "3e509c9622116176d75cc4b5b6a7b270b84e90970137a201e1f6ddd72e2e158c"
+  },
+  {
+    "case": "amos_0228",
+    "role": "label",
+    "split": "validation",
+    "path": "amos22/labelsVa/amos_0228.nii.gz",
+    "bytes": 258266,
+    "zip_crc32": "f6375db8",
+    "sha256": "19c75e0463d987b085bad89b136cbfcd93486e0f8de57d2f98b65c4d58bc5f58"
+  },
+  {
+    "case": "amos_0328",
+    "role": "label",
+    "split": "validation",
+    "path": "amos22/labelsVa/amos_0328.nii.gz",
+    "bytes": 105476,
+    "zip_crc32": "5027676d",
+    "sha256": "26bc845ff65ec8b6af4673a7cb3423c51b7153a38ab502e173fe4206f8180faf"
+  },
+  {
+    "case": "amos_0363",
+    "role": "label",
+    "split": "validation",
+    "path": "amos22/labelsVa/amos_0363.nii.gz",
+    "bytes": 104836,
+    "zip_crc32": "565180c3",
+    "sha256": "a0cc2f30d6a5ec87ac29387f0338ccad64c4e7bcdef68503cb1c62a13dc839bb"
+  },
+  {
+    "case": "amos_0200",
+    "role": "label",
+    "split": "validation",
+    "path": "amos22/labelsVa/amos_0200.nii.gz",
+    "bytes": 82549,
+    "zip_crc32": "31b14646",
+    "sha256": "3b169abecf4c99659582b59d6437f27cb4fe2df503d334c60b50ad9ee4177289"
+  },
+  {
+    "case": "amos_0056",
+    "role": "label",
+    "split": "validation",
+    "path": "amos22/labelsVa/amos_0056.nii.gz",
+    "bytes": 193250,
+    "zip_crc32": "bc447484",
+    "sha256": "40347659dda046c65723ed98a28acd9e57616cbbf5a5d2558530d1eac0746a26"
+  },
+  {
+    "case": "amos_0144",
+    "role": "label",
+    "split": "validation",
+    "path": "amos22/labelsVa/amos_0144.nii.gz",
+    "bytes": 84719,
+    "zip_crc32": "8d8c0243",
+    "sha256": "5062d401234b47875be6686f2bc6da1e97824accee8690fe2cf8b5ff93b8ca03"
+  },
+  {
+    "case": "amos_0290",
+    "role": "label",
+    "split": "validation",
+    "path": "amos22/labelsVa/amos_0290.nii.gz",
+    "bytes": 205460,
+    "zip_crc32": "69fd54bd",
+    "sha256": "03541cf82dc40b69c9a186c31c0d9cf0d1f2136676c3d038ea203ef6ebde8a08"
+  },
+  {
+    "case": "amos_0308",
+    "role": "label",
+    "split": "validation",
+    "path": "amos22/labelsVa/amos_0308.nii.gz",
+    "bytes": 88003,
+    "zip_crc32": "9f0f6cfc",
+    "sha256": "319a327ac428953d5b96dbf5a7e00c3d9422425d2743a9d52ce4c53798586e26"
+  },
+  {
+    "case": "amos_0208",
+    "role": "label",
+    "split": "validation",
+    "path": "amos22/labelsVa/amos_0208.nii.gz",
+    "bytes": 217850,
+    "zip_crc32": "bf82a21c",
+    "sha256": "e9c746153d3d35de95cd83711301af0028ea1fcc98ff929a3b405784c95272f6"
+  },
+  {
+    "case": "amos_0316",
+    "role": "label",
+    "split": "validation",
+    "path": "amos22/labelsVa/amos_0316.nii.gz",
+    "bytes": 278631,
+    "zip_crc32": "da0e36cb",
+    "sha256": "4972d25bd0845667e8740ef9b75532066a08cdd79de6739a1a9dfb6d76ee70bf"
+  },
+  {
+    "case": "amos_0216",
+    "role": "label",
+    "split": "validation",
+    "path": "amos22/labelsVa/amos_0216.nii.gz",
+    "bytes": 295529,
+    "zip_crc32": "583d9690",
+    "sha256": "832c041a6ab724105ea6947f895c1ca26c6ac88cd71c475285cec43fb79788e1"
+  },
+  {
+    "case": "amos_0204",
+    "role": "label",
+    "split": "validation",
+    "path": "amos22/labelsVa/amos_0204.nii.gz",
+    "bytes": 271914,
+    "zip_crc32": "721fda97",
+    "sha256": "16e96d0c4979c9f5370ff2bb5c645f22ec7b69019f2af67d39df6835727e87c2"
+  },
+  {
+    "case": "amos_0304",
+    "role": "label",
+    "split": "validation",
+    "path": "amos22/labelsVa/amos_0304.nii.gz",
+    "bytes": 180540,
+    "zip_crc32": "37983886",
+    "sha256": "7628cd82d35d77f34642af56db1ed7627f00bbc751ec773b20abe6cfed3d37b9"
+  },
+  {
+    "case": "amos_0085",
+    "role": "label",
+    "split": "validation",
+    "path": "amos22/labelsVa/amos_0085.nii.gz",
+    "bytes": 120491,
+    "zip_crc32": "e6985007",
+    "sha256": "6a33be78fba890ebcc975ef0ce4e15c04c7b0e52a110c5b9786504665d1edeb0"
+  },
+  {
+    "case": "amos_0189",
+    "role": "label",
+    "split": "validation",
+    "path": "amos22/labelsVa/amos_0189.nii.gz",
+    "bytes": 138624,
+    "zip_crc32": "1fad1636",
+    "sha256": "417dec02f36f08281b266f18ccd24c5d8952df2887f84c893bd0593d723a4369"
+  },
+  {
+    "case": "amos_0140",
+    "role": "label",
+    "split": "validation",
+    "path": "amos22/labelsVa/amos_0140.nii.gz",
+    "bytes": 204186,
+    "zip_crc32": "d348ac8a",
+    "sha256": "5c6b0e1b1209cc76985e015f0704704a2529c7d22149f69978c7e013b422164e"
+  },
+  {
+    "case": "amos_0040",
+    "role": "label",
+    "split": "validation",
+    "path": "amos22/labelsVa/amos_0040.nii.gz",
+    "bytes": 112510,
+    "zip_crc32": "42e8c63f",
+    "sha256": "d5ccb3c9798aef2c60b710cdebad33bc395bc4d30b6eb637d0d7b4505509696c"
+  },
+  {
+    "case": "amos_0123",
+    "role": "label",
+    "split": "validation",
+    "path": "amos22/labelsVa/amos_0123.nii.gz",
+    "bytes": 121633,
+    "zip_crc32": "486cd637",
+    "sha256": "a21c96178b55d4663f2556dd270b9bd3eda241d001b97c9e1c0c8f6891888941"
+  },
+  {
+    "case": "amos_0286",
+    "role": "label",
+    "split": "validation",
+    "path": "amos22/labelsVa/amos_0286.nii.gz",
+    "bytes": 210767,
+    "zip_crc32": "a969ae1f",
+    "sha256": "0d2e79ee337ec5848f8eb24fa07806b170303461f763cee2bd65772687af4609"
+  },
+  {
+    "case": "amos_0176",
+    "role": "label",
+    "split": "validation",
+    "path": "amos22/labelsVa/amos_0176.nii.gz",
+    "bytes": 77815,
+    "zip_crc32": "5366396a",
+    "sha256": "7cf1284aaf2c1b9919d85e3c90b20fbb8d8a471c1883e0810dcb6dea1635fe56"
+  },
+  {
+    "case": "amos_0284",
+    "role": "label",
+    "split": "validation",
+    "path": "amos22/labelsVa/amos_0284.nii.gz",
+    "bytes": 189816,
+    "zip_crc32": "7cd757f8",
+    "sha256": "54b8c13f10c53e0a402f8f69c011f87f6529c5662dabc6aadf759aa0f26a5ecd"
+  },
+  {
+    "case": "amos_0150",
+    "role": "label",
+    "split": "validation",
+    "path": "amos22/labelsVa/amos_0150.nii.gz",
+    "bytes": 192251,
+    "zip_crc32": "9e62a94f",
+    "sha256": "447575354e8ff7c9355b64e9d4fd278bd979f8217f49ceb07fc70c4f2a02a865"
+  },
+  {
+    "case": "amos_0117",
+    "role": "label",
+    "split": "validation",
+    "path": "amos22/labelsVa/amos_0117.nii.gz",
+    "bytes": 209505,
+    "zip_crc32": "5702587c",
+    "sha256": "e4a23d3ec7606b80713987861ae2558b57388b4ca64ffa9bd3e3633c0625d2de"
+  },
+  {
+    "case": "amos_0174",
+    "role": "label",
+    "split": "validation",
+    "path": "amos22/labelsVa/amos_0174.nii.gz",
+    "bytes": 83050,
+    "zip_crc32": "e3eb93f0",
+    "sha256": "379c416b20991a62767df5e8be7fb7145ef965953e0841fc411ad57bcbae8abe"
+  },
+  {
+    "case": "amos_0206",
+    "role": "label",
+    "split": "validation",
+    "path": "amos22/labelsVa/amos_0206.nii.gz",
+    "bytes": 347702,
+    "zip_crc32": "0cc91c58",
+    "sha256": "b5b6521db61521063da671bd98d4ab65f6e2b95cf26a3385fe6f32287dd91c29"
+  },
+  {
+    "case": "amos_0218",
+    "role": "label",
+    "split": "validation",
+    "path": "amos22/labelsVa/amos_0218.nii.gz",
+    "bytes": 159687,
+    "zip_crc32": "661c576b",
+    "sha256": "3638664dfba0c936256940e1ff1e6aec4fa3bfc8a55e3bb23f52b26866a33c5a"
+  },
+  {
+    "case": "amos_0318",
+    "role": "label",
+    "split": "validation",
+    "path": "amos22/labelsVa/amos_0318.nii.gz",
+    "bytes": 108475,
+    "zip_crc32": "bfafe360",
+    "sha256": "180753cbd6cc213c858a8540cb6f57607fbbb75460d4257f50912b27ec2ebea7"
+  },
+  {
+    "case": "amos_0365",
+    "role": "label",
+    "split": "validation",
+    "path": "amos22/labelsVa/amos_0365.nii.gz",
+    "bytes": 114998,
+    "zip_crc32": "346996a7",
+    "sha256": "66ed2cf25849da440d037dcb947986e501e6b572059613a736c696c908a63d98"
+  },
+  {
+    "case": "amos_0377",
+    "role": "label",
+    "split": "validation",
+    "path": "amos22/labelsVa/amos_0377.nii.gz",
+    "bytes": 181120,
+    "zip_crc32": "ec6f0ec7",
+    "sha256": "4825a8e03b06d4b1aa9bddb7dab6b47e44f8d9f3276e6a73d9c8c59f4e30f172"
+  },
+  {
+    "case": "amos_0087",
+    "role": "label",
+    "split": "validation",
+    "path": "amos22/labelsVa/amos_0087.nii.gz",
+    "bytes": 89749,
+    "zip_crc32": "bdab33eb",
+    "sha256": "0cf6a5028a9a8c04ce01e9c8198a3dde5c32c1ec79dd68223ea3acbeee3d97e2"
+  },
+  {
+    "case": "amos_0372",
+    "role": "label",
+    "split": "validation",
+    "path": "amos22/labelsVa/amos_0372.nii.gz",
+    "bytes": 133064,
+    "zip_crc32": "e1465c5f",
+    "sha256": "ff30ac8178de84e6ed55546326e73b38a0e98a33078db36de13b192d135c2066"
+  },
+  {
+    "case": "amos_0311",
+    "role": "label",
+    "split": "validation",
+    "path": "amos22/labelsVa/amos_0311.nii.gz",
+    "bytes": 249697,
+    "zip_crc32": "ab6e4d6c",
+    "sha256": "96dfaa8d0e5cd030893d0e9c1b6c81fb5b741e8c06c7e03546b6b126d7ca694a"
+  },
+  {
+    "case": "amos_0203",
+    "role": "label",
+    "split": "validation",
+    "path": "amos22/labelsVa/amos_0203.nii.gz",
+    "bytes": 291684,
+    "zip_crc32": "f97a80e6",
+    "sha256": "9201f7be06a210693f1de7adae31220ee7f7536065b708502bfc36af6cf09111"
+  },
+  {
+    "case": "amos_0356",
+    "role": "label",
+    "split": "validation",
+    "path": "amos22/labelsVa/amos_0356.nii.gz",
+    "bytes": 128534,
+    "zip_crc32": "aa52d3e9",
+    "sha256": "9df1e356dc3f62f64a9ec60ea061ed74761d9dfb23c23b688b04a46ae5e318a0"
+  },
+  {
+    "case": "amos_0339",
+    "role": "label",
+    "split": "validation",
+    "path": "amos22/labelsVa/amos_0339.nii.gz",
+    "bytes": 298053,
+    "zip_crc32": "73c91e16",
+    "sha256": "7a6031c0ac4a0fe2f0888ec06b67a61e6f4d01d277dedd8525c94ffb904cc89c"
+  },
+  {
+    "case": "amos_0244",
+    "role": "label",
+    "split": "validation",
+    "path": "amos22/labelsVa/amos_0244.nii.gz",
+    "bytes": 239865,
+    "zip_crc32": "10010a74",
+    "sha256": "798f0d46b34b8ba61ea1fc6dc82b7df01c5688b77bd51f7ef65fc0df91eb5931"
+  },
+  {
+    "case": "amos_0344",
+    "role": "label",
+    "split": "validation",
+    "path": "amos22/labelsVa/amos_0344.nii.gz",
+    "bytes": 230588,
+    "zip_crc32": "adb33fc4",
+    "sha256": "fc5d67811e40839c6878e16d34fc8b1cc0c271e268bd6431f2efa125a8c30f58"
+  },
+  {
+    "case": "amos_0090",
+    "role": "label",
+    "split": "validation",
+    "path": "amos22/labelsVa/amos_0090.nii.gz",
+    "bytes": 92547,
+    "zip_crc32": "a73881e6",
+    "sha256": "c89f118657b30afee206b828f019fa079c9e6235e42ccb63a35f81a0a8e5d8f3"
+  },
+  {
+    "case": "amos_0293",
+    "role": "label",
+    "split": "validation",
+    "path": "amos22/labelsVa/amos_0293.nii.gz",
+    "bytes": 293162,
+    "zip_crc32": "752be090",
+    "sha256": "26b812e00cd9dcad82afaa48fb926139b656560944fd38ef164e592f3b9015ac"
+  },
+  {
+    "case": "amos_0128",
+    "role": "label",
+    "split": "validation",
+    "path": "amos22/labelsVa/amos_0128.nii.gz",
+    "bytes": 215338,
+    "zip_crc32": "a12a32dd",
+    "sha256": "74d62ce5db8fee8bbebbef3cad31358f2349a6f74e098c94eb88156c3e255c1e"
+  },
+  {
+    "case": "amos_0155",
+    "role": "label",
+    "split": "validation",
+    "path": "amos22/labelsVa/amos_0155.nii.gz",
+    "bytes": 90486,
+    "zip_crc32": "4bedbf1d",
+    "sha256": "e162dd19eb6b067bad346f80cd55f45772d5f23521ad2796e1d26ac8aec5a9c7"
+  },
+  {
+    "case": "amos_0136",
+    "role": "label",
+    "split": "validation",
+    "path": "amos22/labelsVa/amos_0136.nii.gz",
+    "bytes": 119029,
+    "zip_crc32": "410e5621",
+    "sha256": "2a75796e5c436220d97e3810ece4ea81d6b98abd87b30c3a27273d2f9cfa5815"
+  },
+  {
+    "case": "amos_0063",
+    "role": "label",
+    "split": "validation",
+    "path": "amos22/labelsVa/amos_0063.nii.gz",
+    "bytes": 111998,
+    "zip_crc32": "92d30576",
+    "sha256": "8df9e73d0f474db04041e9cacbf7b078e085f169b842855d5cb667d0ed0cfe66"
+  },
+  {
+    "case": "amos_0112",
+    "role": "label",
+    "split": "validation",
+    "path": "amos22/labelsVa/amos_0112.nii.gz",
+    "bytes": 122380,
+    "zip_crc32": "bf44c194",
+    "sha256": "1d2cf33bb0bcd08c4d6997dc37a80b31fcd1a3c61d88f4ffa2b8f7110e6d5bf1"
+  },
+  {
+    "case": "amos_0034",
+    "role": "label",
+    "split": "validation",
+    "path": "amos22/labelsVa/amos_0034.nii.gz",
+    "bytes": 99516,
+    "zip_crc32": "d32f608e",
+    "sha256": "59c47e535734de81f25ec5bc799cf0260310f68cd81d791cac6deb9db16f9727"
+  },
+  {
+    "case": "amos_0283",
+    "role": "label",
+    "split": "validation",
+    "path": "amos22/labelsVa/amos_0283.nii.gz",
+    "bytes": 286736,
+    "zip_crc32": "cf4e3270",
+    "sha256": "30b86793d9da6e5f6f10fc9670521bac828e7d99fae57e1cc73cf2fcf41df064"
+  },
+  {
+    "case": "amos_0157",
+    "role": "label",
+    "split": "validation",
+    "path": "amos22/labelsVa/amos_0157.nii.gz",
+    "bytes": 66800,
+    "zip_crc32": "24b953e6",
+    "sha256": "33a35fd4ce3e009a14e00cc1021dfffa20b38bde045433e12c24c7c2b22f3921"
+  },
+  {
+    "case": "amos_0073",
+    "role": "label",
+    "split": "validation",
+    "path": "amos22/labelsVa/amos_0073.nii.gz",
+    "bytes": 88900,
+    "zip_crc32": "01be103d",
+    "sha256": "b67279ca00bf0e94182bfe69595c48de32e2444058d7e45170da8de39a1b9ebe"
+  },
+  {
+    "case": "amos_0061",
+    "role": "label",
+    "split": "validation",
+    "path": "amos22/labelsVa/amos_0061.nii.gz",
+    "bytes": 86986,
+    "zip_crc32": "475ca00b",
+    "sha256": "addcba2e1b890bd0846e55076bede18a62d33f15d22c191c3a723288a0cffabf"
+  },
+  {
+    "case": "amos_0313",
+    "role": "label",
+    "split": "validation",
+    "path": "amos22/labelsVa/amos_0313.nii.gz",
+    "bytes": 210979,
+    "zip_crc32": "aac03e98",
+    "sha256": "bc48e997bdf9b267d102908b4006098df00a1133b8fac5159746a961d655fc77"
+  },
+  {
+    "case": "amos_0325",
+    "role": "label",
+    "split": "validation",
+    "path": "amos22/labelsVa/amos_0325.nii.gz",
+    "bytes": 199865,
+    "zip_crc32": "0f020736",
+    "sha256": "02cf76b275ee56657fd55052439ac6b22693a76a03276c4a8ae3d6253885156d"
+  },
+  {
+    "case": "amos_0258",
+    "role": "label",
+    "split": "validation",
+    "path": "amos22/labelsVa/amos_0258.nii.gz",
+    "bytes": 147340,
+    "zip_crc32": "2578f348",
+    "sha256": "c79ded0ce46e5d4b8132da47d188583e5fb27284fd63e17afea9e8d61325d8cd"
+  },
+  {
+    "case": "amos_0409",
+    "role": "label",
+    "split": "validation",
+    "path": "amos22/labelsVa/amos_0409.nii.gz",
+    "bytes": 164647,
+    "zip_crc32": "1bce2a80",
+    "sha256": "5bc36f24e0bf17ebe3b687fab7137d1cb0516d7598bac320efe17f53b3fddacb"
+  },
+  {
+    "case": "amos_0346",
+    "role": "label",
+    "split": "validation",
+    "path": "amos22/labelsVa/amos_0346.nii.gz",
+    "bytes": 110715,
+    "zip_crc32": "e493d1a7",
+    "sha256": "63c9856b080382fbb0f1e8c13ac9dae6d788edc06941bdabe068dca291c2bd46"
+  },
+  {
+    "case": "amos_0106",
+    "role": "label",
+    "split": "validation",
+    "path": "amos22/labelsVa/amos_0106.nii.gz",
+    "bytes": 125538,
+    "zip_crc32": "6cb24047",
+    "sha256": "00e6453500c449a1c7e4bb0766a34b4435a6eefb5d91011315bc3578698645da"
+  },
+  {
+    "case": "amos_0018",
+    "role": "label",
+    "split": "validation",
+    "path": "amos22/labelsVa/amos_0018.nii.gz",
+    "bytes": 101871,
+    "zip_crc32": "bc15f005",
+    "sha256": "9ac4f7dfee4eeff862567cbdfca2b6870cac04773b8719769064bb5cfa49df6b"
+  },
+  {
+    "case": "amos_0022",
+    "role": "label",
+    "split": "validation",
+    "path": "amos22/labelsVa/amos_0022.nii.gz",
+    "bytes": 185988,
+    "zip_crc32": "7502d29d",
+    "sha256": "9bff41550ba80c86764ca4babc40aa093b7e5aeaddaa7e5aec433c24cae3bdbe"
+  },
+  {
+    "case": "amos_0041",
+    "role": "label",
+    "split": "validation",
+    "path": "amos22/labelsVa/amos_0041.nii.gz",
+    "bytes": 63520,
+    "zip_crc32": "5678ec91",
+    "sha256": "083b2012acf6b33ab4ba0eba5f8e1bf5525e618451c5399592b3f7270ddf2221"
+  },
+  {
+    "case": "amos_0287",
+    "role": "label",
+    "split": "validation",
+    "path": "amos22/labelsVa/amos_0287.nii.gz",
+    "bytes": 275732,
+    "zip_crc32": "31c6e01c",
+    "sha256": "848a583b7f590da59198d411f5c1fb5eb0634ac7aa3fe76a798a502f041bcd36"
+  },
+  {
+    "case": "amos_0399",
+    "role": "label",
+    "split": "validation",
+    "path": "amos22/labelsVa/amos_0399.nii.gz",
+    "bytes": 137451,
+    "zip_crc32": "a2c31e98",
+    "sha256": "d9a9326428ed8540931ccc5aac251066bde6ff0cc606068cc933d5d95fe68949"
+  },
+  {
+    "case": "amos_0333",
+    "role": "label",
+    "split": "validation",
+    "path": "amos22/labelsVa/amos_0333.nii.gz",
+    "bytes": 241985,
+    "zip_crc32": "82e4e830",
+    "sha256": "5f32d5288e36342d7e0c86bd1e7db9e1337dc4b92f33cc09f9876b543b9a4f21"
+  },
+  {
+    "case": "amos_0233",
+    "role": "label",
+    "split": "validation",
+    "path": "amos22/labelsVa/amos_0233.nii.gz",
+    "bytes": 254158,
+    "zip_crc32": "f553dd36",
+    "sha256": "39dfe4a2cb1822d35f280b9968ca46c58d333ed0ab37679d281283c9fc6da224"
+  },
+  {
+    "case": "amos_0250",
+    "role": "label",
+    "split": "validation",
+    "path": "amos22/labelsVa/amos_0250.nii.gz",
+    "bytes": 233432,
+    "zip_crc32": "3a847509",
+    "sha256": "d5af6c6df640ff2de13f57f144a1b908b75db18f089d510d32720c1d127e0140"
+  },
+  {
+    "case": "amos_0342",
+    "role": "label",
+    "split": "validation",
+    "path": "amos22/labelsVa/amos_0342.nii.gz",
+    "bytes": 106448,
+    "zip_crc32": "31aa5e54",
+    "sha256": "71c825a8551377827955e55160f05361c9da53f63fea5899aabfb768a8f2e74f"
+  },
+  {
+    "case": "amos_0309",
+    "role": "label",
+    "split": "validation",
+    "path": "amos22/labelsVa/amos_0309.nii.gz",
+    "bytes": 211707,
+    "zip_crc32": "8254141f",
+    "sha256": "29fea8b7ffc6d743fc13e364dd95caeede830ce692d3a92e1bfd8527e07fdc44"
+  },
+  {
+    "case": "amos_0278",
+    "role": "label",
+    "split": "validation",
+    "path": "amos22/labelsVa/amos_0278.nii.gz",
+    "bytes": 301686,
+    "zip_crc32": "94976730",
+    "sha256": "86d015a052479ad34459cb8e5045eb67a724992210fd5690322771ebcbed401b"
+  },
+  {
+    "case": "amos_0223",
+    "role": "label",
+    "split": "validation",
+    "path": "amos22/labelsVa/amos_0223.nii.gz",
+    "bytes": 228191,
+    "zip_crc32": "0c075e92",
+    "sha256": "95d000b37ae22fcb29a368b564246da19c06e6da2b63a54bedb8baeaff34b8f1"
+  },
+  {
+    "case": "amos_0323",
+    "role": "label",
+    "split": "validation",
+    "path": "amos22/labelsVa/amos_0323.nii.gz",
+    "bytes": 190582,
+    "zip_crc32": "eab36470",
+    "sha256": "934faede4fdbda0cda298fc37a74fa55ca608f5b1dfc4c4bcb475a046c652028"
+  },
+  {
+    "case": "amos_0194",
+    "role": "label",
+    "split": "validation",
+    "path": "amos22/labelsVa/amos_0194.nii.gz",
+    "bytes": 93557,
+    "zip_crc32": "b861f86c",
+    "sha256": "91e628aa43d344c2b490d90f9339817f3f26d7efa0e2e0ab97f8ca8e1bfba403"
+  },
+  {
+    "case": "amos_0352",
+    "role": "label",
+    "split": "validation",
+    "path": "amos22/labelsVa/amos_0352.nii.gz",
+    "bytes": 119107,
+    "zip_crc32": "d3c2770b",
+    "sha256": "b3b1d01e552c1fde2dc30b796b8b36c534d3eeee38f66154971bb945a27ed03f"
+  },
+  {
+    "case": "amos_0364",
+    "role": "label",
+    "split": "validation",
+    "path": "amos22/labelsVa/amos_0364.nii.gz",
+    "bytes": 148352,
+    "zip_crc32": "92749c8a",
+    "sha256": "a6db1ef1baf97370c4b0b81a0552af786d0d320cc7ba770451f9c4156de016c3"
+  },
+  {
+    "case": "amos_0219",
+    "role": "label",
+    "split": "validation",
+    "path": "amos22/labelsVa/amos_0219.nii.gz",
+    "bytes": 189821,
+    "zip_crc32": "aa4e54c9",
+    "sha256": "cb4eeeb22eeb42e6a3fdd9386ee43fadecaaa2f484f5b54bd66356b4f57eab2a"
+  },
+  {
+    "case": "amos_0207",
+    "role": "label",
+    "split": "validation",
+    "path": "amos22/labelsVa/amos_0207.nii.gz",
+    "bytes": 420590,
+    "zip_crc32": "8ea29913",
+    "sha256": "3be3d4e096f42f069eb15a17b096f9116f904ec4b25b94462c441e347fda04d5"
+  },
+  {
+    "case": "amos_0368",
+    "role": "label",
+    "split": "validation",
+    "path": "amos22/labelsVa/amos_0368.nii.gz",
+    "bytes": 97046,
+    "zip_crc32": "ac79dadf",
+    "sha256": "715635b0bf901a3d3e6bed965926f117b957311aee62b2bbad0401c9512c5563"
+  },
+  {
+    "case": "amos_0008",
+    "role": "label",
+    "split": "validation",
+    "path": "amos22/labelsVa/amos_0008.nii.gz",
+    "bytes": 175621,
+    "zip_crc32": "d0e4f4df",
+    "sha256": "d8b0db714910271f2054f14c16cb6fbdb886c1d9f919052bc13fe7c97feb7726"
+  },
+  {
+    "case": "amos_0108",
+    "role": "label",
+    "split": "validation",
+    "path": "amos22/labelsVa/amos_0108.nii.gz",
+    "bytes": 125150,
+    "zip_crc32": "45d773cf",
+    "sha256": "c015392ee47b2449e2b828ac369b2a0187ffea8453eb10d7e8ab66bd9899057f"
+  },
+  {
+    "case": "amos_0167",
+    "role": "label",
+    "split": "validation",
+    "path": "amos22/labelsVa/amos_0167.nii.gz",
+    "bytes": 78373,
+    "zip_crc32": "c70e5206",
+    "sha256": "cbe610a414857071c01de45279f00235cb2efa221749984ad0db8bb4a0c07719"
+  },
+  {
+    "case": "amos_0051",
+    "role": "label",
+    "split": "validation",
+    "path": "amos22/labelsVa/amos_0051.nii.gz",
+    "bytes": 95368,
+    "zip_crc32": "c992284c",
+    "sha256": "31528bb31304a69c213dc3215918682f99b309bc1cb0462ada3acca89a074bcd"
+  },
+  {
+    "case": "amos_0132",
+    "role": "label",
+    "split": "validation",
+    "path": "amos22/labelsVa/amos_0132.nii.gz",
+    "bytes": 72277,
+    "zip_crc32": "da2c8ab9",
+    "sha256": "69b890928879301fcdc595301b87fe37f5bb3da7d23f53974967710f9881540a"
+  },
+  {
+    "case": "amos_0385",
+    "role": "label",
+    "split": "validation",
+    "path": "amos22/labelsVa/amos_0385.nii.gz",
+    "bytes": 167650,
+    "zip_crc32": "1cea0276",
+    "sha256": "cf7a4846caccbc5c849ed6b167973690dc66289a31bde870f052f75ee171a2a4"
+  },
+  {
+    "case": "amos_0032",
+    "role": "label",
+    "split": "validation",
+    "path": "amos22/labelsVa/amos_0032.nii.gz",
+    "bytes": 112288,
+    "zip_crc32": "78289842",
+    "sha256": "43a40699643472f971fbdf4c420bb6b663464fed44b5f678576a59eccb9adf39"
+  },
+  {
+    "case": "amos_0289",
+    "role": "label",
+    "split": "validation",
+    "path": "amos22/labelsVa/amos_0289.nii.gz",
+    "bytes": 205688,
+    "zip_crc32": "12bd0deb",
+    "sha256": "15483817ae25206395b25b184e797e4b282ac05937ab6e319740737162602041"
+  },
+  {
+    "case": "amos_0397",
+    "role": "label",
+    "split": "validation",
+    "path": "amos22/labelsVa/amos_0397.nii.gz",
+    "bytes": 169380,
+    "zip_crc32": "c34c79e5",
+    "sha256": "7e5291a609eaa47e6f027c99b6db5aae3040eb22dad5e8af1b1c44a24a516335"
+  },
+  {
+    "case": "amos_0120",
+    "role": "label",
+    "split": "validation",
+    "path": "amos22/labelsVa/amos_0120.nii.gz",
+    "bytes": 110856,
+    "zip_crc32": "2362c74f",
+    "sha256": "6114d7ee349a60932a031f66404dba2b5ccf7bc70cb8625510c178acb2d7b2b2"
+  }
+]

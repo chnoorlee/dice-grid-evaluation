@@ -1,0 +1,24 @@
+{
+  "created_utc": "2026-12-09T05:16:22.0181094Z",
+  "scope": "Local pre-computation record for exploratory continuous-score interpolation",
+  "sha256": {
+    "revision_20261209/probability/PROTOCOL.md": "f5166053cf479e62c16a05243bc0efe20030d1a268727f7a21a1992ac337c333",
+    "data/Task04_Hippocampus.tar": "282d808a3e84e5a52f090d9dd4c0b0057b94a6bd51ad41569aef5ff303287771",
+    "revision_20261208/split.csv": "8416e161450275b37a242d115603a962f96f18d9163a72d492b8cae140dc19e4",
+    "revision_20261208/code/inputs.py": "47e62dbee2790a9c05fd2d43fa05e2e175c217c50835f5261f1d52fc066bb5d9",
+    "revision_20261208/code/train.py": "693ae47614a3726936e51e699e030251b503d12afb5ec8c8f2cc458f7daf301f",
+    "revision_20261208/results/MRI_centers.csv.gz": "b043a0aa9aa09e2e5b4c62852c6ba3008c0c04769b22c7d577b844c16e3ad05e",
+    "revision_20261208/models/dense.pt": "d2596d0ffb809e688da42ed689e0ecce847ff5bb79592ccfc715170753d54034",
+    "revision_20261208/models/dilated.pt": "f0bf6092993e7581443b0e486d1b93cd20133e7e7f523a6a7a8fd61afedb64bb",
+    "revision_20261208/models/gated.pt": "1a6e5ebcd701baa34db6e1c94891eb971e52a4180a5929dcaca8c5e07e59bff1",
+    "revision_20261208/models/plain.pt": "8dddc1ce80a65751aa6ec0d6b0ceea070e3e13c78d7d30906c5c31c3fa43cd8f",
+    "revision_20261208/models/residual.pt": "1aef023b8e808bb1c2a999e58d0051f5ead774dd98c711d4ad87c5e369316f0b",
+    "revision_20261208/models/se.pt": "ab73c311d2d45f9382d4651dfca32afef6eb82708bbfd9ae7dd8059d12f3a6ca",
+    "revision_20261208/predictions/dense.npz": "0496530eafc1ca550d1bdfa208ca1c3826b4117adea6ef32d23a9af7e26c159d",
+    "revision_20261208/predictions/dilated.npz": "eeeaf9d9ed23e089ac3e8d83f718ac420a8f900cb59d7a9b977be6e7969d9ca1",
+    "revision_20261208/predictions/gated.npz": "1a1f342726f69b2e4964bb87f02039671cfe5ac95f77e314a45f3c2ff17c51cd",
+    "revision_20261208/predictions/plain.npz": "df371e70f31dc54d7f0b3c912135bc6e30e370069606af1becff9398fa0f8e67",
+    "revision_20261208/predictions/residual.npz": "c0b468b8e8d75646c762f5d0df637e2a6c1ddb307732f04c079e2ead9d39b68d",
+    "revision_20261208/predictions/se.npz": "aa7bb177fb233d16088fc731287825510f7903896333fb4aea27163c3b804e4d"
+  }
+}

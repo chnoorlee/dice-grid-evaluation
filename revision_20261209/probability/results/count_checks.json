@@ -1,0 +1,6 @@
+{
+  "checked_summary_rows": 12,
+  "checked_paired_overlap_rows": 12,
+  "source_score_rows": 25600,
+  "method": "Independent NumPy arrays over volume, label, phase and model pair; full-row, neutral and pairwise intersections verified."
+}

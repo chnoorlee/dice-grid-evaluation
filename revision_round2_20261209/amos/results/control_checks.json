@@ -1,0 +1,66 @@
+{
+  "reference_positive_organs": 107,
+  "archived_scores_checked": 428,
+  "replay_coordinates_archived_nearest_scores_checked": 214,
+  "archived_case_controls": [
+    {
+      "case": "amos_0011",
+      "largest_archived_dice_error": 5.551115123125783e-16,
+      "largest_replay_coordinates_archived_nearest_error": 0.0
+    },
+    {
+      "case": "amos_0014",
+      "largest_archived_dice_error": 5.551115123125783e-17,
+      "largest_replay_coordinates_archived_nearest_error": 0.0
+    },
+    {
+      "case": "amos_0030",
+      "largest_archived_dice_error": 2.220446049250313e-16,
+      "largest_replay_coordinates_archived_nearest_error": 0.0
+    },
+    {
+      "case": "amos_0043",
+      "largest_archived_dice_error": 2.220446049250313e-16,
+      "largest_replay_coordinates_archived_nearest_error": 0.0
+    },
+    {
+      "case": "amos_0132",
+      "largest_archived_dice_error": 1.1102230246251565e-16,
+      "largest_replay_coordinates_archived_nearest_error": 0.0
+    },
+    {
+      "case": "amos_0142",
+      "largest_archived_dice_error": 1.1102230246251565e-16,
+      "largest_replay_coordinates_archived_nearest_error": 0.0
+    },
+    {
+      "case": "amos_0157",
+      "largest_archived_dice_error": 2.220446049250313e-16,
+      "largest_replay_coordinates_archived_nearest_error": 0.0
+    },
+    {
+      "case": "amos_0167",
+      "largest_archived_dice_error": 3.3306690738754696e-16,
+      "largest_replay_coordinates_archived_nearest_error": 0.0
+    },
+    {
+      "case": "amos_0398",
+      "largest_archived_dice_error": 1.1102230246251565e-16,
+      "largest_replay_coordinates_archived_nearest_error": 0.0
+    }
+  ],
+  "independent_interpolation_controls": [
+    {
+      "dtype": "float16",
+      "target_centers": 729,
+      "classes": 6,
+      "methods": 3
+    },
+    {
+      "dtype": "float32",
+      "target_centers": 729,
+      "classes": 6,
+      "methods": 3
+    }
+  ]
+}

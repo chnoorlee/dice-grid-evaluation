@@ -1,0 +1,5 @@
+panel,subset,unit,n,extra_exchanges,cheaper,bytes_saved,overhead_break_even_bytes,savings_at_10_bytes,any_pair_full
+AMOS,all,case-label-pair,3572,2658.0,2957.0,7111276.0,2675.423626787058,7084696.0,
+AMOS,reversed,case-label-pair,351,540.0,147.0,5091.0,9.427777777777777,-309.0,
+MRI,all,case-label,200,,,,,,200.0
+Kvasir,all,case-label,100,,,,,,29.0

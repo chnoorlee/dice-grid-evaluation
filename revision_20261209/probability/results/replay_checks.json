@@ -1,0 +1,7 @@
+{
+  "saved_masks_matched": 600,
+  "independent_interpolated_class_checks": 9601056,
+  "device": "NVIDIA GeForce RTX 5070 Laptop GPU",
+  "torch": "2.12.0.dev20260408+cu128",
+  "cuda": "12.8"
+}

@@ -1,0 +1,106 @@
+{
+  "case": "amos_0011",
+  "model": "swin",
+  "native_argmax_mismatch_voxels": 68,
+  "native_voxels": 16253892,
+  "archived_native_mask_sha256": "dd485e695207da7ad4350e021a429039dc391d692cb895e9b59eefa58aad4fdb",
+  "reference_sha256": "58da706cf19af28f72424639621377d09ca769b71f0cbf4d98bff7f7f2478c04",
+  "scores": {
+    "spleen": {
+      "native": 0.7892889113374822,
+      "archived_native": 0.7894036023459097,
+      "archived_nearest": 0.8141099087629959,
+      "nearest": 0.8140911405295316,
+      "probability": 0.8243849308047155,
+      "logit": 0.8257251647129289
+    },
+    "right kidney": {
+      "native": 0.9360860342774129,
+      "archived_native": 0.9361039148751394,
+      "archived_nearest": 0.9476421958695854,
+      "nearest": 0.947644357293978,
+      "probability": 0.952239360713622,
+      "logit": 0.9521722501886442
+    },
+    "left kidney": {
+      "native": 0.9211588959049049,
+      "archived_native": 0.9211405081274507,
+      "archived_nearest": 0.9321794009141744,
+      "nearest": 0.9322289506043944,
+      "probability": 0.9385556405087927,
+      "logit": 0.9372679168213888
+    },
+    "gallbladder": {
+      "native": 0.6975305141556885,
+      "archived_native": 0.6975305141556885,
+      "archived_nearest": 0.735812133072407,
+      "nearest": 0.735812133072407,
+      "probability": 0.7453658536585366,
+      "logit": 0.7444444444444445
+    },
+    "esophagus": {
+      "native": 0.7449048439433505,
+      "archived_native": 0.7446984370968498,
+      "archived_nearest": 0.7549180327868853,
+      "nearest": 0.7549180327868853,
+      "probability": 0.761983814069309,
+      "logit": 0.7661691542288557
+    },
+    "liver": {
+      "native": 0.9409220918557387,
+      "archived_native": 0.940913016364561,
+      "archived_nearest": 0.9471032937457551,
+      "nearest": 0.947110386107003,
+      "probability": 0.9506442763004765,
+      "logit": 0.9509183942392039
+    },
+    "stomach": {
+      "native": 0.701647894293658,
+      "archived_native": 0.7016809357132953,
+      "archived_nearest": 0.7099113296296395,
+      "nearest": 0.709873536324701,
+      "probability": 0.706773223485321,
+      "logit": 0.7077800324999136
+    },
+    "aorta": {
+      "native": 0.8577139574690502,
+      "archived_native": 0.8577056827877939,
+      "archived_nearest": 0.8608697744939954,
+      "nearest": 0.8608697744939954,
+      "probability": 0.8663093823508015,
+      "logit": 0.8675594876406679
+    },
+    "inferior vena cava": {
+      "native": 0.8387052263884582,
+      "archived_native": 0.8387052263884582,
+      "archived_nearest": 0.8413511917236649,
+      "nearest": 0.8413511917236649,
+      "probability": 0.8437482177144922,
+      "logit": 0.8419165331502251
+    },
+    "pancreas": {
+      "native": 0.6028572360608854,
+      "archived_native": 0.6028793417691579,
+      "archived_nearest": 0.6051006588159676,
+      "nearest": 0.6050728796051876,
+      "probability": 0.614129060438171,
+      "logit": 0.6145017055407025
+    },
+    "right adrenal gland": {
+      "native": 0.3740786318982585,
+      "archived_native": 0.3740786318982585,
+      "archived_nearest": 0.3850658857979502,
+      "nearest": 0.3850658857979502,
+      "probability": 0.3971119133574007,
+      "logit": 0.3915574963609898
+    },
+    "left adrenal gland": {
+      "native": 0.5974058897285363,
+      "archived_native": 0.5967532731634101,
+      "archived_nearest": 0.5861405197305101,
+      "nearest": 0.5861405197305101,
+      "probability": 0.6205227492739593,
+      "logit": 0.615234375
+    }
+  }
+}

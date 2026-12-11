@@ -1,0 +1,14 @@
+{
+  "Extra-18_volumes/Afterthought-1/labels.DKT31.manual.nii.gz": "58dbcb99506b2b2bd920cb7b31901850a0c5a8d7e015375a12f58316e00cb6dc",
+  "Extra-18_volumes/Afterthought-1/t1weighted.nii.gz": "36e6d708e09b5086e7f8219f508bf042255e26bc21f405c777127d77568d1db7",
+  "Extra-18_volumes/Twins-2-1/labels.DKT31.manual.nii.gz": "8b193a17d8a728dc0185857e27da2e785abf408cb6fcf3f1b8d4a02ff770ec0c",
+  "Extra-18_volumes/Twins-2-1/t1weighted.nii.gz": "b6ac6de241f97c0e5c6b1bfb40c603e50d3a738f88f3400f39fa3b77e2146dae",
+  "Extra-18_volumes/Twins-2-2/labels.DKT31.manual.nii.gz": "2b072caf4f2e3a41b7e256422cd514ec2cc7b7da1b5c202bfb2e653f4901b79d",
+  "Extra-18_volumes/Twins-2-2/t1weighted.nii.gz": "29b393b5eb12d06306b6c0554c732efb2d40860adb5b373d28aa08b5b2ac295d",
+  "synthseg-v1/Afterthought-1.nii.gz": "2865669cb898161e29995b03c38b29c72be74892c2ae8854c6f39dfd9b17299b",
+  "fastsurfer-vinn/Afterthought-1.nii.gz": "d436dbe7b01279128ea0313a618494c5a37c6ac3b7089db1e136de145e784c1d",
+  "synthseg-v1/Twins-2-1.nii.gz": "8561cedac99514445904c92b364626a29cf181ba920646298ff697f49dac32f5",
+  "fastsurfer-vinn/Twins-2-1.nii.gz": "712989368532076c54b5668d7c6fb7d73aa4b03824b272882f32533714565dc3",
+  "synthseg-v1/Twins-2-2.nii.gz": "43daac8d3d407e95ef7ad91ee1b0a00a9024483d045d1fdb86ac23ff836870c5",
+  "fastsurfer-vinn/Twins-2-2.nii.gz": "0e9342da2cbaa305f1d87cb4feea7348210c2cd5c4341814f03746d55f1cdf24"
+}

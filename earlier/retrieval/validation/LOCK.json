@@ -1,0 +1,30 @@
+{
+  "recorded": "2026-12-08T17:10:20.747148+08:00",
+  "hashes": {
+    "review_20261208/validation/mindboggle.py": "faeda2eed4397738f8dbd4f8436f2d47f6e893d9795556b2674d39369a363149",
+    "review_20261208/validation/mindboggle_inputs.csv": "e5da511f6366808bcf1c8c3d7838d6eb947336653dc72a2ee3f4926e35960d1c",
+    "review_20261208/validation/mindboggle_scores.csv": "152ce6bf6bf4cf3a0ac10dcd4f9bae9eeb27aa5fe8cab5868cc3ae627a681ba6",
+    "review_20261208/validation/PLAN.md": "6663aa2e1f50dd581b3320c7d7f4efe4d8150219424cd2b3492c48065e15ca27",
+    "review_20261208/validation/predictions.sha256": "3a84d4ce7964660f664b2312dffb45fb7c37038f684e67a92eabd1c93f1088b0",
+    "review_20261208/code/amos22.py": "f63c40ea1a41490bf4b8b3de887446b45f4e26eb59110ed1a209ae6d2f8d9347",
+    "review_20261208/code/analyze.py": "e5d233eb17c5981c205ca290227c3a67dc0b321a2cef4af603d05b4f71352c52",
+    "review_20261208/code/audit.py": "af8459ba4d54a188bbc3532a5e2c8d4bcbf6b9c9b6d2560a87790b426604f10b",
+    "review_20261208/code/author.py": "f4ff0045336a923d06f8efb3f287c2a4390e684354d397141e1c27109030ec6a",
+    "review_20261208/code/cli_test.py": "867147d355617346b25f99d60effaec3236d954443a0bea4369b808c4c8a43ef",
+    "review_20261208/code/complete.py": "ff03e8b6a0b297c9f8084f10978980e55da926d302e4b14546a24c50958cd1ec",
+    "review_20261208/code/evaluate.py": "7db90c6150844c8e845d00fb734d1d238610aa862db2d16175b97395782ea3b1",
+    "review_20261208/code/finish_analysis.py": "09a8899cda9fd23e3b00399aaa68c1f961992e9fcacd97565c392a75fe6e0d1f",
+    "review_20261208/code/geometry.py": "e86fe37fd18db8385b211fc30a69447a9871d3037c3efa4121ef73039702eb1e",
+    "review_20261208/code/integrate.py": "88fbea75a9af0fdfb0bd40dfbbc11f0745c1b96799726cf033476fc8510fbba7",
+    "review_20261208/code/metadata.py": "f7f530f867cdc4113010d68f8265aee5c562de8ad3c5579252c8e99ac32d09b8",
+    "review_20261208/code/panels.py": "c3d0366c7ac81ef9bbfd8c8a7d212de6420aef5a479979eb29450e2abe35cbf0",
+    "review_20261208/code/plot.py": "a632acf074893277c535f669b0d79491ed20ddd41376a9fb775823f0786bb4c0",
+    "review_20261208/code/progressive_demo.py": "8631da189c85fb0a3fa9dfb43ae64ccec3ebd56ecab9eaceb06a0d55ab887274",
+    "review_20261208/code/retrieval.py": "ddadbc1a63e5921059b6dc5d06068a2de260ea306e918c70772a871b2f30a717",
+    "review_20261208/code/run.py": "84c79c7a0f6a5eee1958cc42c50746b4935ea4b2a399ed142f11748e7689adc8",
+    "review_20261208/code/ultracortex.py": "11aadcf44ced8d75f841be41c886f1742f84c0d4a1d0ba67231310662e80f11d",
+    "review_20261208/code/verify_tool.py": "ce2e5e075036e4f63a5cbb5c30256615e558b3a82f97514f821fe500d595d7ae",
+    "review_20261208/inputs/split.csv": "8416e161450275b37a242d115603a962f96f18d9163a72d492b8cae140dc19e4",
+    "utility_20261208/Manuscript.pdf": "70fcb08017378ce48f1d8471f9f475eecc788d2c828a944837e71d8db66490b2"
+  }
+}

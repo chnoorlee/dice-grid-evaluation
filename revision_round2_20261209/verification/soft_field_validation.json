@@ -1,0 +1,44 @@
+{
+  "fixture": "deterministic synthetic multiclass logits; no patient inputs",
+  "numpy": "2.4.4",
+  "scipy": "1.17.1",
+  "nibabel": "5.5.0",
+  "results": {
+    "swin": {
+      "valid_centers": 1440,
+      "valid_beyond_annotation_array": 1195,
+      "source_edge_clamping_sites": 738,
+      "nearest_probability_disagreements": 557,
+      "probability_logit_disagreements": 421,
+      "non_target_channel": 10,
+      "source_tie_winner": 0,
+      "native_score_dtype": "float32",
+      "class_count": 14,
+      "organ_score_comparisons": 48,
+      "maximum_absolute_score_error": 0.0,
+      "separate_symmetric_endpoint_stress_histogram_half_l1": {
+        "nearest": 0,
+        "probability": 1,
+        "logit": 0
+      }
+    },
+    "totalseg": {
+      "valid_centers": 1440,
+      "valid_beyond_annotation_array": 1195,
+      "source_edge_clamping_sites": 738,
+      "nearest_probability_disagreements": 532,
+      "probability_logit_disagreements": 366,
+      "non_target_channel": 117,
+      "source_tie_winner": 0,
+      "native_score_dtype": "float16",
+      "class_count": 118,
+      "organ_score_comparisons": 48,
+      "maximum_absolute_score_error": 0.0,
+      "separate_symmetric_endpoint_stress_histogram_half_l1": {
+        "nearest": 0,
+        "probability": 0,
+        "logit": 0
+      }
+    }
+  }
+}
