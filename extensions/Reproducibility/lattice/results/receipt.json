@@ -1,0 +1,33 @@
+{
+  "started": "2026-12-12T19:34:06.616861+08:00",
+  "inputs": {
+    "PROTOCOL.md": "24840bd49f7d467708c05f40d093b8000104dabfa378e590e780b7eb7154b68f",
+    "../../data/Task04_Hippocampus.tar": "282d808a3e84e5a52f090d9dd4c0b0057b94a6bd51ad41569aef5ff303287771",
+    "../../revision_20261208/split.csv": "8416e161450275b37a242d115603a962f96f18d9163a72d492b8cae140dc19e4",
+    "../../release_20261211/dice-grid-evaluation/revision_20261208/results/MRI_rows.csv.gz": "87a9bdf3649a45772b87e2a99dffdc0ddb94dc7e66411f411e6ae912d264f44a",
+    "../../revision_20261208/predictions/dense.npz": "0496530eafc1ca550d1bdfa208ca1c3826b4117adea6ef32d23a9af7e26c159d",
+    "../../revision_20261208/predictions/dilated.npz": "eeeaf9d9ed23e089ac3e8d83f718ac420a8f900cb59d7a9b977be6e7969d9ca1",
+    "../../revision_20261208/predictions/gated.npz": "1a1f342726f69b2e4964bb87f02039671cfe5ac95f77e314a45f3c2ff17c51cd",
+    "../../revision_20261208/predictions/plain.npz": "df371e70f31dc54d7f0b3c912135bc6e30e370069606af1becff9398fa0f8e67",
+    "../../revision_20261208/predictions/residual.npz": "c0b468b8e8d75646c762f5d0df637e2a6c1ddb307732f04c079e2ead9d39b68d",
+    "../../revision_20261208/predictions/se.npz": "aa7bb177fb233d16088fc731287825510f7903896333fb4aea27163c3b804e4d"
+  },
+  "code": {
+    "lattice.py": "c134d7070eb3d9f4a9d90540ef2e4306cf6f1ecb07ab56504a3ddcb36caa9945",
+    "run.py": "3d77bf3f5dca3797d43cf5160d18599177f60f2e255e1ab9a69065d017126052"
+  },
+  "lock_sha256": "053b4472bf1ed12abe6a4e1dffd6bb6d36c50ae06af8c95c29865df2dcb8cdc7",
+  "workers": 5,
+  "python": "3.14.3 (tags/v3.14.3:323c59a, Feb  3 2026, 16:04:56) [MSC v.1944 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "numpy": "2.4.4",
+  "scipy": "1.17.1",
+  "nibabel": "5.5.0",
+  "volumes": 100,
+  "comparisons": 12000,
+  "failures": 0,
+  "ended": "2026-12-12T19:34:48.163488+08:00",
+  "elapsed_s": 41.54666879999991,
+  "worker_s": 199.22910579999984,
+  "ledger_sha256": "a615709bd2d9b5bda88592e61b1fb65ac0f6a51e5811d038f4f47a2c78f409f0"
+}

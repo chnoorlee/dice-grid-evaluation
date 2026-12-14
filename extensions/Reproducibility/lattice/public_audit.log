@@ -1,0 +1,30 @@
+follow1 799 {'attained': 154, 'unknown': 264, 'infeasible': 310, 'lower_bound': 71}
+follow2 799 {'attained': 247, 'infeasible': 492, 'unknown': 60}
+follow3 60 {'attained': 45, 'unknown': 13, 'infeasible': 2}
+follow4 13 {'attained': 8, 'unknown': 5}
+follow5 5 {'unknown': 5}
+follow6 5 {'unknown': 5}
+follow7 5 {'unknown': 5}
+follow8 5 {'unknown': 4, 'attained': 1}
+follow9 4 {'attained': 1, 'unknown': 3}
+follow10 3 {'unknown': 3}
+follow11 3 {'infeasible': 2, 'unknown': 1}
+follow12 1 {'unknown': 1}
+follow13 1 {'unknown': 1}
+follow14 1 {'unknown': 1}
+follow15 1 {'unknown': 1}
+follow16 1 {'unknown': 1}
+orders1 1880 {'attained': 504, 'infeasible': 1093, 'unknown': 283}
+orders2 283 {'unknown': 130, 'attained': 141, 'infeasible': 12}
+orders3 283 {'unknown': 201, 'attained': 70, 'infeasible': 12}
+orders4 130 {'attained': 37, 'unknown': 89, 'infeasible': 4}
+orders5 89 {'attained': 46, 'unknown': 42, 'infeasible': 1}
+orders6 42 {'unknown': 19, 'attained': 20, 'infeasible': 3}
+orders7 19 {'unknown': 11, 'attained': 7, 'infeasible': 1}
+Field control unchanged in all 12,000 comparisons.
+all 12000 {'baseline': 1, 'added': 1391, 'both': 7844, 'one_plus_deadband': 2752, 'opposite_unresolved': 11, 'decision_unresolved': 1}
+eligible 8540 {'baseline': 1, 'added': 1391, 'both': 4438, 'one_plus_deadband': 2698, 'opposite_unresolved': 11, 'decision_unresolved': 1}
+reversal 1064 {'baseline': 0, 'added': 56, 'both': 718, 'one_plus_deadband': 288, 'opposite_unresolved': 2, 'decision_unresolved': 0}
+near 6184 {'baseline': 0, 'added': 126, 'both': 4189, 'one_plus_deadband': 1863, 'opposite_unresolved': 6, 'decision_unresolved': 0}
+neutral 3460 {'baseline': 0, 'added': 0, 'both': 3406, 'one_plus_deadband': 54, 'opposite_unresolved': 0, 'decision_unresolved': 0}
+PASS public ledger audit only

@@ -5,6 +5,7 @@ authors:
   - family-names: Li
     given-names: Yongzhi
     affiliation: Wenzhou-Kean University
-version: 1.0.0
-date-released: 2026-12-11
+version: 1.1.0
+date-released: 2026-12-14
 repository-code: "https://github.com/chnoorlee/dice-grid-evaluation"
+url: "https://github.com/chnoorlee/dice-grid-evaluation/releases/tag/v1.1.0"

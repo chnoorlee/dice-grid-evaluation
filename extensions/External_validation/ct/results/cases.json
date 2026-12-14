@@ -1,0 +1,2002 @@
+[
+  {
+    "bytes": 33723794,
+    "case": "FLARE22_Tr_0001",
+    "label_counts": [
+      26110377,
+      1423741,
+      153307,
+      179264,
+      64127,
+      132071,
+      70068,
+      3384,
+      4027,
+      13194,
+      15038,
+      393242,
+      92184,
+      181816
+    ],
+    "label_path": "FLARE22Train/labels/FLARE22_Tr_0001.nii.gz",
+    "label_sha256": "d1c3a834ab77bfa985741e31f1b008ce936e8e6f9ea6251217a9a6de1f2ed88c",
+    "path": "FLARE22Train/images/FLARE22_Tr_0001_0000.nii.gz",
+    "ras_float32_sha256": "3c235d5fafc770bd3647434a96292ddd14b596e23854beb0f0c6aa7cfbaadf34",
+    "ras_shape": "512x512x110",
+    "sha256": "104024672d8ae993905621573425073f76a1fd58d1b67a902e98e849e358f057",
+    "shape": [
+      512,
+      512,
+      110
+    ],
+    "spacing": [
+      0.6445310115814209,
+      0.6445310115814209,
+      2.5
+    ],
+    "xyzt_units": [
+      "mm",
+      "sec"
+    ]
+  },
+  {
+    "bytes": 30611274,
+    "case": "FLARE22_Tr_0002",
+    "label_counts": [
+      25527081,
+      1328865,
+      181378,
+      204229,
+      89308,
+      67440,
+      74173,
+      3537,
+      4761,
+      61164,
+      12561,
+      255562,
+      65893,
+      173456
+    ],
+    "label_path": "FLARE22Train/labels/FLARE22_Tr_0002.nii.gz",
+    "label_sha256": "059ddf2915d880367416922c3b1d956d09b3c4f9a93e17edc62060bd61fe3c44",
+    "path": "FLARE22Train/images/FLARE22_Tr_0002_0000.nii.gz",
+    "ras_float32_sha256": "bccc047f763a4d6410be4f701e69259d29681fa047bd83191e9516b19e945f09",
+    "ras_shape": "512x512x107",
+    "sha256": "eb16eced003524fa005e28b2822c0b53503f1223d758cdf72528fad359aa10ba",
+    "shape": [
+      512,
+      512,
+      107
+    ],
+    "spacing": [
+      0.7421879768371582,
+      0.7421879768371582,
+      2.5
+    ],
+    "xyzt_units": [
+      "mm",
+      "sec"
+    ]
+  },
+  {
+    "bytes": 30715616,
+    "case": "FLARE22_Tr_0003",
+    "label_counts": [
+      24649636,
+      942444,
+      100309,
+      110680,
+      68866,
+      60235,
+      65602,
+      3447,
+      4226,
+      11664,
+      8441,
+      294339,
+      42767,
+      113888
+    ],
+    "label_path": "FLARE22Train/labels/FLARE22_Tr_0003.nii.gz",
+    "label_sha256": "1a9e1f198e613c264774c024077b2ad122e4ff7d619e3fb2462efe283db25ce3",
+    "path": "FLARE22Train/images/FLARE22_Tr_0003_0000.nii.gz",
+    "ras_float32_sha256": "dfb96981590060cd4148bce4a9d1b86a7fce63320ad1d09e295712aa2eeb6c0c",
+    "ras_shape": "512x512x101",
+    "sha256": "5a9fb6e0e3930ced6377d9233c3633b3eca9d95795858c9a461ccb1b3903de87",
+    "shape": [
+      512,
+      512,
+      101
+    ],
+    "spacing": [
+      0.7675780057907104,
+      0.7675780057907104,
+      2.5
+    ],
+    "xyzt_units": [
+      "mm",
+      "sec"
+    ]
+  },
+  {
+    "bytes": 26422843,
+    "case": "FLARE22_Tr_0004",
+    "label_counts": [
+      20819409,
+      1090774,
+      146044,
+      165610,
+      58315,
+      58791,
+      70407,
+      2768,
+      3356,
+      58060,
+      7690,
+      148723,
+      34675,
+      141906
+    ],
+    "label_path": "FLARE22Train/labels/FLARE22_Tr_0004.nii.gz",
+    "label_sha256": "bad920181fbd88ffeb259b3a27027e7cebeb43e2b67c281eb2b8904dc958c80b",
+    "path": "FLARE22Train/images/FLARE22_Tr_0004_0000.nii.gz",
+    "ras_float32_sha256": "4846a310ce522410ababb2b8e1f2301bd59b03b43b05fba879bb1d65667ef4d8",
+    "ras_shape": "512x512x87",
+    "sha256": "3eb2d507894800736529a70f68adb250b98ad4dee00a821b7d5b644d833e658b",
+    "shape": [
+      512,
+      512,
+      87
+    ],
+    "spacing": [
+      0.7324219942092896,
+      0.7324219942092896,
+      2.5
+    ],
+    "xyzt_units": [
+      "mm",
+      "sec"
+    ]
+  },
+  {
+    "bytes": 26615527,
+    "case": "FLARE22_Tr_0005",
+    "label_counts": [
+      20518860,
+      944962,
+      128985,
+      126783,
+      60117,
+      57797,
+      43102,
+      2329,
+      3576,
+      11307,
+      8476,
+      193834,
+      50866,
+      131246
+    ],
+    "label_path": "FLARE22Train/labels/FLARE22_Tr_0005.nii.gz",
+    "label_sha256": "e411526b52e57d5ce094e93e53192140c610c1bae155e2be49f5927d1c528437",
+    "path": "FLARE22Train/images/FLARE22_Tr_0005_0000.nii.gz",
+    "ras_float32_sha256": "9e8b36725ec9b5acd202ba9f9b96477a8dc4f56f773320ec38b0b70b1fa89075",
+    "ras_shape": "512x512x85",
+    "sha256": "2be5019bfc7e805d5e24785bcd44ffe7720e13e38b2a3124ad25b454811b221c",
+    "shape": [
+      512,
+      512,
+      85
+    ],
+    "spacing": [
+      0.7734379768371582,
+      0.7734379768371582,
+      2.5
+    ],
+    "xyzt_units": [
+      "mm",
+      "sec"
+    ]
+  },
+  {
+    "bytes": 26738016,
+    "case": "FLARE22_Tr_0006",
+    "label_counts": [
+      22703624,
+      1027020,
+      89091,
+      93837,
+      48421,
+      36260,
+      39211,
+      2181,
+      3571,
+      16811,
+      8669,
+      181345,
+      38621,
+      90730
+    ],
+    "label_path": "FLARE22Train/labels/FLARE22_Tr_0006.nii.gz",
+    "label_sha256": "5e371b1113d86af1d58610d952123b6be11cf62f874dba34fa62e88bcd0751b0",
+    "path": "FLARE22Train/images/FLARE22_Tr_0006_0000.nii.gz",
+    "ras_float32_sha256": "7da6d7e5e587ae60aeef1c8f1ebd22bc148be06cca81d520e82cda206792f2fd",
+    "ras_shape": "512x512x93",
+    "sha256": "28629715135d1cbe126ddb78e2bddd6480f5874aa6c04b4a005091061a6f7a22",
+    "shape": [
+      512,
+      512,
+      93
+    ],
+    "spacing": [
+      0.8632810115814209,
+      0.8632810115814209,
+      2.5
+    ],
+    "xyzt_units": [
+      "mm",
+      "sec"
+    ]
+  },
+  {
+    "bytes": 33553951,
+    "case": "FLARE22_Tr_0007",
+    "label_counts": [
+      25092635,
+      1370322,
+      167773,
+      304934,
+      71477,
+      50749,
+      62434,
+      2956,
+      3025,
+      12727,
+      9688,
+      164661,
+      38160,
+      173579
+    ],
+    "label_path": "FLARE22Train/labels/FLARE22_Tr_0007.nii.gz",
+    "label_sha256": "b253d053fc9c5f98d703ca0c641f1ab35af605cefbe883f00b7d13869285ae38",
+    "path": "FLARE22Train/images/FLARE22_Tr_0007_0000.nii.gz",
+    "ras_float32_sha256": "b2d4040c582d34d5f525c4c261b579e83e9ffce9debb377a212ffc5894cf7d59",
+    "ras_shape": "512x512x105",
+    "sha256": "998adad2d8b1763c1a6a7a2a70a1ff3a970d907f9991f566b51914d2e4f0fdc2",
+    "shape": [
+      512,
+      512,
+      105
+    ],
+    "spacing": [
+      0.7949219942092896,
+      0.7949219942092896,
+      2.5
+    ],
+    "xyzt_units": [
+      "mm",
+      "sec"
+    ]
+  },
+  {
+    "bytes": 30850551,
+    "case": "FLARE22_Tr_0008",
+    "label_counts": [
+      23762904,
+      1285708,
+      94555,
+      160481,
+      96299,
+      59707,
+      48136,
+      2828,
+      3603,
+      10423,
+      16670,
+      249443,
+      56420,
+      105079
+    ],
+    "label_path": "FLARE22Train/labels/FLARE22_Tr_0008.nii.gz",
+    "label_sha256": "1657b34414605a1ef3edd390a647cb80165c65fb2038de3851ceaac06e1801ef",
+    "path": "FLARE22Train/images/FLARE22_Tr_0008_0000.nii.gz",
+    "ras_float32_sha256": "6f074cc72c652ef22d9af2fc39d3f38c79f7b69a38788fa592a2fbf99cdb1b40",
+    "ras_shape": "512x512x99",
+    "sha256": "9fbea9f98df00d8dafa08689cde023e64cc020f21e060d8be6f4d422135777a2",
+    "shape": [
+      512,
+      512,
+      99
+    ],
+    "spacing": [
+      0.78125,
+      0.78125,
+      2.5
+    ],
+    "xyzt_units": [
+      "mm",
+      "sec"
+    ]
+  },
+  {
+    "bytes": 27143467,
+    "case": "FLARE22_Tr_0009",
+    "label_counts": [
+      21093721,
+      951329,
+      118275,
+      90086,
+      107062,
+      102936,
+      51331,
+      2498,
+      3807,
+      17159,
+      7312,
+      95650,
+      45927,
+      119435
+    ],
+    "label_path": "FLARE22Train/labels/FLARE22_Tr_0009.nii.gz",
+    "label_sha256": "9ec8b4c0718c155d152981250eda7b71c4356b992aafdab3c69188945d6e6f6a",
+    "path": "FLARE22Train/images/FLARE22_Tr_0009_0000.nii.gz",
+    "ras_float32_sha256": "06a5e9ef4c3eed761741273d3a1443a6a4c34a641eb69526199640687d8aff21",
+    "ras_shape": "512x512x87",
+    "sha256": "3e5367f96455c0915d3f2a5c89c8a99e19ed9bcf5c546c309da9f66fe6b98896",
+    "shape": [
+      512,
+      512,
+      87
+    ],
+    "spacing": [
+      0.8066409826278687,
+      0.8066409826278687,
+      2.5
+    ],
+    "xyzt_units": [
+      "mm",
+      "sec"
+    ]
+  },
+  {
+    "bytes": 29363482,
+    "case": "FLARE22_Tr_0010",
+    "label_counts": [
+      23422853,
+      902155,
+      113871,
+      218458,
+      57741,
+      50006,
+      45630,
+      2906,
+      3324,
+      30548,
+      12158,
+      191810,
+      45305,
+      69059
+    ],
+    "label_path": "FLARE22Train/labels/FLARE22_Tr_0010.nii.gz",
+    "label_sha256": "83e3e6b0b9c5c4dfab9c56494849af65cecfb34d16a4b8f86376ced7687c611f",
+    "path": "FLARE22Train/images/FLARE22_Tr_0010_0000.nii.gz",
+    "ras_float32_sha256": "86f7b9d4e0bdc83cb6a3cb2219427a5c3bd548b509429d459798112270480343",
+    "ras_shape": "512x512x96",
+    "sha256": "a1a46323272e65bea4f6d73a2ea55d21c5678d2589f6779609777c35a8f718af",
+    "shape": [
+      512,
+      512,
+      96
+    ],
+    "spacing": [
+      0.8203120231628418,
+      0.8203120231628418,
+      2.5
+    ],
+    "xyzt_units": [
+      "mm",
+      "sec"
+    ]
+  },
+  {
+    "bytes": 25952667,
+    "case": "FLARE22_Tr_0011",
+    "label_counts": [
+      20082370,
+      1060072,
+      114882,
+      199503,
+      37478,
+      55874,
+      57029,
+      2677,
+      2614,
+      6089,
+      8449,
+      238188,
+      44892,
+      109979
+    ],
+    "label_path": "FLARE22Train/labels/FLARE22_Tr_0011.nii.gz",
+    "label_sha256": "b53848a76e9ce3eaf254eb028c639eb37e0a620f2cc8aaa312077745b00c7e30",
+    "path": "FLARE22Train/images/FLARE22_Tr_0011_0000.nii.gz",
+    "ras_float32_sha256": "bb97409b1e6caab37a7fcc8a1f1ca8dcaafd8238cb9c605dadd51941f5f5b11a",
+    "ras_shape": "512x512x84",
+    "sha256": "1e64295f3b0e2b4263cf0e32c3313fd7c46814777123ea0d7fff3ec10eca02d7",
+    "shape": [
+      512,
+      512,
+      84
+    ],
+    "spacing": [
+      0.765625,
+      0.765625,
+      2.5
+    ],
+    "xyzt_units": [
+      "mm",
+      "sec"
+    ]
+  },
+  {
+    "bytes": 32516682,
+    "case": "FLARE22_Tr_0012",
+    "label_counts": [
+      25247188,
+      1019269,
+      111548,
+      77352,
+      64465,
+      75845,
+      47530,
+      4749,
+      3575,
+      12137,
+      13042,
+      136222,
+      70801,
+      117109
+    ],
+    "label_path": "FLARE22Train/labels/FLARE22_Tr_0012.nii.gz",
+    "label_sha256": "a81b84296de865f6a30293c692c2111ae88f7d83cddb9b449ee889d2398de6e3",
+    "path": "FLARE22Train/images/FLARE22_Tr_0012_0000.nii.gz",
+    "ras_float32_sha256": "9cfcce30749411faf565f8c5fdfa9c65261bbaaf34998e33055c4f1bfef30b3c",
+    "ras_shape": "512x512x103",
+    "sha256": "9edd903c89f4dd35b53eee6ed7f71c6e4f4ec9177796e0b00eb07848a550c2f0",
+    "shape": [
+      512,
+      512,
+      103
+    ],
+    "spacing": [
+      0.8222659826278687,
+      0.8222659826278687,
+      2.5
+    ],
+    "xyzt_units": [
+      "mm",
+      "sec"
+    ]
+  },
+  {
+    "bytes": 28208485,
+    "case": "FLARE22_Tr_0013",
+    "label_counts": [
+      22062809,
+      917989,
+      120683,
+      125976,
+      57255,
+      53366,
+      54593,
+      2884,
+      4309,
+      28212,
+      14306,
+      223897,
+      53667,
+      135158
+    ],
+    "label_path": "FLARE22Train/labels/FLARE22_Tr_0013.nii.gz",
+    "label_sha256": "f079ae111ffee5f3bf497c1e6e762b1f31f349c72a001638f46a1a67c7a20d78",
+    "path": "FLARE22Train/images/FLARE22_Tr_0013_0000.nii.gz",
+    "ras_float32_sha256": "2ef451b6622e924b5027676046960543db0fc76238133de7c7408ae8d0f3a26d",
+    "ras_shape": "512x512x91",
+    "sha256": "85d756e00c379cfee015a55b714e5cbf35086871e3db614ee68f168ab2857e27",
+    "shape": [
+      512,
+      512,
+      91
+    ],
+    "spacing": [
+      0.7773439884185791,
+      0.7773439884185791,
+      2.5
+    ],
+    "xyzt_units": [
+      "mm",
+      "sec"
+    ]
+  },
+  {
+    "bytes": 21838108,
+    "case": "FLARE22_Tr_0014",
+    "label_counts": [
+      16973058,
+      941582,
+      64786,
+      108920,
+      88841,
+      25941,
+      24868,
+      1687,
+      1570,
+      9363,
+      4493,
+      270008,
+      35550,
+      61557
+    ],
+    "label_path": "FLARE22Train/labels/FLARE22_Tr_0014.nii.gz",
+    "label_sha256": "d8773ea53b226dfcd818ec42ca12833235fbf583a35b6c0b41d7ffb97e90cbcb",
+    "path": "FLARE22Train/images/FLARE22_Tr_0014_0000.nii.gz",
+    "ras_float32_sha256": "cf6ea44cc3ed3e65a6336532aa4100b3962ecb898a4370c053f4bd334e7508e0",
+    "ras_shape": "512x512x71",
+    "sha256": "1d624e1fcafd9d45144f57c1e4511fab0ae430570eabf8ceaf62f76eb29beb34",
+    "shape": [
+      512,
+      512,
+      71
+    ],
+    "spacing": [
+      0.8164060115814209,
+      0.8164060115814209,
+      2.5
+    ],
+    "xyzt_units": [
+      "mm",
+      "sec"
+    ]
+  },
+  {
+    "bytes": 26591243,
+    "case": "FLARE22_Tr_0015",
+    "label_counts": [
+      19009248,
+      1394302,
+      142083,
+      226393,
+      130435,
+      73036,
+      91450,
+      3802,
+      5036,
+      44432,
+      18969,
+      636439,
+      59631,
+      184840
+    ],
+    "label_path": "FLARE22Train/labels/FLARE22_Tr_0015.nii.gz",
+    "label_sha256": "0ad552da604a8d83cfbba71f0df3521097304ff15a0c197e4018103a8a89af70",
+    "path": "FLARE22Train/images/FLARE22_Tr_0015_0000.nii.gz",
+    "ras_float32_sha256": "360f1530d1053bf07421ea8d5ae0d3d3966660fc0b4c4a39b28c5c09e9e6ea58",
+    "ras_shape": "512x512x84",
+    "sha256": "17cfebb6f0e8946567169068cd0ba1a8060179debf849a4ecaa8ee5f05b72985",
+    "shape": [
+      512,
+      512,
+      84
+    ],
+    "spacing": [
+      0.7226560115814209,
+      0.7226560115814209,
+      2.5
+    ],
+    "xyzt_units": [
+      "mm",
+      "sec"
+    ]
+  },
+  {
+    "bytes": 28552407,
+    "case": "FLARE22_Tr_0016",
+    "label_counts": [
+      22604315,
+      953854,
+      104467,
+      87523,
+      70318,
+      40428,
+      65802,
+      2515,
+      2230,
+      10703,
+      7136,
+      211731,
+      38067,
+      180303
+    ],
+    "label_path": "FLARE22Train/labels/FLARE22_Tr_0016.nii.gz",
+    "label_sha256": "7f5ebcf555d9f5adb47f496eea0e64742597c937661eeb18ee8f35a0b9e9c84f",
+    "path": "FLARE22Train/images/FLARE22_Tr_0016_0000.nii.gz",
+    "ras_float32_sha256": "8840f87099f19c94f6206b02e9b06515c699270102e7eb63ae9329987ba3b90d",
+    "ras_shape": "512x512x93",
+    "sha256": "fb6fe28d313be477132bfb994ef6e0f0ca253d1d04907e8a3682a77ce7be400b",
+    "shape": [
+      512,
+      512,
+      93
+    ],
+    "spacing": [
+      0.7519530057907104,
+      0.7519530057907104,
+      2.5
+    ],
+    "xyzt_units": [
+      "mm",
+      "sec"
+    ]
+  },
+  {
+    "bytes": 33539783,
+    "case": "FLARE22_Tr_0017",
+    "label_counts": [
+      26654909,
+      922226,
+      121162,
+      136114,
+      69268,
+      55575,
+      41841,
+      4381,
+      4592,
+      17277,
+      10831,
+      116865,
+      35085,
+      121426
+    ],
+    "label_path": "FLARE22Train/labels/FLARE22_Tr_0017.nii.gz",
+    "label_sha256": "35db0d4ab6d80e09693300771b2b2ef70b2da72facf5a77973c90522ad47a6fd",
+    "path": "FLARE22Train/images/FLARE22_Tr_0017_0000.nii.gz",
+    "ras_float32_sha256": "f5a0ae71191e9448aaeab78aad69fd0eb1c23f5a3e9b765bae5457fc8f862e9b",
+    "ras_shape": "512x512x108",
+    "sha256": "b656950753f6da8422ae4bb741c5d2c9d6e0c4bc0adfe781f8f2e5de9ed94e05",
+    "shape": [
+      512,
+      512,
+      108
+    ],
+    "spacing": [
+      0.9257810115814209,
+      0.9257810115814209,
+      2.5
+    ],
+    "xyzt_units": [
+      "mm",
+      "sec"
+    ]
+  },
+  {
+    "bytes": 31802936,
+    "case": "FLARE22_Tr_0018",
+    "label_counts": [
+      23605534,
+      1093953,
+      137516,
+      95046,
+      67915,
+      85750,
+      75969,
+      2339,
+      3418,
+      30359,
+      7312,
+      289722,
+      51023,
+      144256
+    ],
+    "label_path": "FLARE22Train/labels/FLARE22_Tr_0018.nii.gz",
+    "label_sha256": "b3a543ec1b29ed3e0171c2040a51ad91750c92c9b9512466de194d185131ee0e",
+    "path": "FLARE22Train/images/FLARE22_Tr_0018_0000.nii.gz",
+    "ras_float32_sha256": "206c8ceb9b6b1a6e01fbca819a2d7d95d8eb272cb9213764e2ff21046c1f81a3",
+    "ras_shape": "512x512x98",
+    "sha256": "204514b52dab4d8585fdfd41069a8bf3160ca956557d30cd46f9dbdfe9092558",
+    "shape": [
+      512,
+      512,
+      98
+    ],
+    "spacing": [
+      0.8203120231628418,
+      0.8203120231628418,
+      2.5
+    ],
+    "xyzt_units": [
+      "mm",
+      "sec"
+    ]
+  },
+  {
+    "bytes": 34308537,
+    "case": "FLARE22_Tr_0019",
+    "label_counts": [
+      24283426,
+      904569,
+      103637,
+      66660,
+      46443,
+      38840,
+      30350,
+      2418,
+      2202,
+      12719,
+      7867,
+      63702,
+      23222,
+      104057
+    ],
+    "label_path": "FLARE22Train/labels/FLARE22_Tr_0019.nii.gz",
+    "label_sha256": "75ee730d8abd7e30ff988bd607bc50cc9aa0c045507f894d3467eac1844fb7f5",
+    "path": "FLARE22Train/images/FLARE22_Tr_0019_0000.nii.gz",
+    "ras_float32_sha256": "d0045cba5bab51a50fda491138f3e414500bda347cd2ffa8e247bb270d5f5775",
+    "ras_shape": "512x512x98",
+    "sha256": "0949656e7230bfb9f0d0db62d862feadb6b0e12bf3e78ed32a8106147c3cba21",
+    "shape": [
+      512,
+      512,
+      98
+    ],
+    "spacing": [
+      0.7539060115814209,
+      0.7539060115814209,
+      5.0
+    ],
+    "xyzt_units": [
+      "mm",
+      "sec"
+    ]
+  },
+  {
+    "bytes": 29648519,
+    "case": "FLARE22_Tr_0020",
+    "label_counts": [
+      21867304,
+      1251904,
+      156103,
+      220391,
+      55162,
+      69738,
+      74705,
+      3919,
+      4651,
+      17569,
+      9439,
+      218668,
+      50635,
+      117060
+    ],
+    "label_path": "FLARE22Train/labels/FLARE22_Tr_0020.nii.gz",
+    "label_sha256": "1f17bb2d9306de81fc3472f9561e8156c275d9650cfcbb147b936fbfc84a0976",
+    "path": "FLARE22Train/images/FLARE22_Tr_0020_0000.nii.gz",
+    "ras_float32_sha256": "b15d0a82fe154648f4157ecb236fd344eb907dd3e4a0da9b3b16086a2e3d82ba",
+    "ras_shape": "512x512x92",
+    "sha256": "a57b50ac7d4a7053c46a801de99a17607e61d35970d1f2dc17738008690a395b",
+    "shape": [
+      512,
+      512,
+      92
+    ],
+    "spacing": [
+      0.7929689884185791,
+      0.7929689884185791,
+      2.5
+    ],
+    "xyzt_units": [
+      "mm",
+      "sec"
+    ]
+  },
+  {
+    "bytes": 30406244,
+    "case": "FLARE22_Tr_0021",
+    "label_counts": [
+      24923751,
+      810304,
+      66429,
+      59069,
+      32096,
+      47626,
+      38120,
+      1960,
+      2217,
+      14378,
+      11051,
+      103377,
+      40713,
+      63309
+    ],
+    "label_path": "FLARE22Train/labels/FLARE22_Tr_0021.nii.gz",
+    "label_sha256": "70ee9522cb456188eecd2d6c776dc8deacce688202f218809f316ca96a00fe8a",
+    "path": "FLARE22Train/images/FLARE22_Tr_0021_0000.nii.gz",
+    "ras_float32_sha256": "0b998f4ce9587831288cac37999794ccc84b8f32c65ed46dada5e46d22ce00ea",
+    "ras_shape": "512x512x100",
+    "sha256": "e096fb15637f5fcd5907624face7030be6e766ca43ef688a7fe58770aab8114b",
+    "shape": [
+      512,
+      512,
+      100
+    ],
+    "spacing": [
+      0.8984379768371582,
+      0.8984379768371582,
+      2.5
+    ],
+    "xyzt_units": [
+      "mm",
+      "sec"
+    ]
+  },
+  {
+    "bytes": 32560884,
+    "case": "FLARE22_Tr_0022",
+    "label_counts": [
+      24729237,
+      561250,
+      81482,
+      33598,
+      32223,
+      33742,
+      31550,
+      1605,
+      1976,
+      5081,
+      5911,
+      64834,
+      18394,
+      89229
+    ],
+    "label_path": "FLARE22Train/labels/FLARE22_Tr_0022.nii.gz",
+    "label_sha256": "3848f2f46ff307efd7a771019fc12fd998c375aa7329b9e00873371a19e9d77b",
+    "path": "FLARE22Train/images/FLARE22_Tr_0022_0000.nii.gz",
+    "ras_float32_sha256": "b112db9c067ea7094d1315efd6862a750da451c123a82ebb454a2fac14cd64bb",
+    "ras_shape": "512x512x98",
+    "sha256": "ac45bce6e847b1b091ff85ecd24a34eb1686ccbae45a1f64e17def8e33784625",
+    "shape": [
+      512,
+      512,
+      98
+    ],
+    "spacing": [
+      0.7695310115814209,
+      0.7695310115814209,
+      5.0
+    ],
+    "xyzt_units": [
+      "mm",
+      "sec"
+    ]
+  },
+  {
+    "bytes": 31283459,
+    "case": "FLARE22_Tr_0023",
+    "label_counts": [
+      25081775,
+      932838,
+      89206,
+      152966,
+      60403,
+      49868,
+      61188,
+      1889,
+      1862,
+      7392,
+      7980,
+      153096,
+      52510,
+      85715
+    ],
+    "label_path": "FLARE22Train/labels/FLARE22_Tr_0023.nii.gz",
+    "label_sha256": "70898a0efab5b1d8295762582a910db56ee65a50a1639ada7666f64b1d60125c",
+    "path": "FLARE22Train/images/FLARE22_Tr_0023_0000.nii.gz",
+    "ras_float32_sha256": "bb0ad9597def939232e94935eb93eb42d849958168eef6dc29274b7ff14c7a3a",
+    "ras_shape": "512x512x102",
+    "sha256": "b6be578558284074ea945da67e008b278aacc33844e17e1610fa39f5cc168c1f",
+    "shape": [
+      512,
+      512,
+      102
+    ],
+    "spacing": [
+      0.78125,
+      0.78125,
+      2.5
+    ],
+    "xyzt_units": [
+      "mm",
+      "sec"
+    ]
+  },
+  {
+    "bytes": 32489636,
+    "case": "FLARE22_Tr_0024",
+    "label_counts": [
+      23968940,
+      941314,
+      124473,
+      173402,
+      84850,
+      63282,
+      55143,
+      3088,
+      3578,
+      13025,
+      9962,
+      298136,
+      46012,
+      167051
+    ],
+    "label_path": "FLARE22Train/labels/FLARE22_Tr_0024.nii.gz",
+    "label_sha256": "26fffc1110e24dd24b242e5541b01895835f22e8e54cc9ef28f6f5a94a5bde8a",
+    "path": "FLARE22Train/images/FLARE22_Tr_0024_0000.nii.gz",
+    "ras_float32_sha256": "2f371e6168d6324d5166bbb367a1d8129eafc8198a772d0560af4b67b5c6d062",
+    "ras_shape": "512x512x99",
+    "sha256": "8db2cedfbd9301730b064d3a3fad1595d76cdc74f2c0081b235072de96c6242b",
+    "shape": [
+      512,
+      512,
+      99
+    ],
+    "spacing": [
+      0.796875,
+      0.796875,
+      2.5
+    ],
+    "xyzt_units": [
+      "mm",
+      "sec"
+    ]
+  },
+  {
+    "bytes": 24406276,
+    "case": "FLARE22_Tr_0025",
+    "label_counts": [
+      21208027,
+      528742,
+      97444,
+      64156,
+      56126,
+      32385,
+      33636,
+      2523,
+      2619,
+      11525,
+      9050,
+      112733,
+      24045,
+      99229
+    ],
+    "label_path": "FLARE22Train/labels/FLARE22_Tr_0025.nii.gz",
+    "label_sha256": "6e957092c8bd9249ce8bd5f0a941dd700a832f3d04d2a1b1f7e9692a15762120",
+    "path": "FLARE22Train/images/FLARE22_Tr_0025_0000.nii.gz",
+    "ras_float32_sha256": "a347393ea48a0fd1a1904c775bca88e4f3b69d30bf650761b44c9dd6a0b0273e",
+    "ras_shape": "512x512x85",
+    "sha256": "ff87b985b1efa25b6097710104af5c7c0f892bbcaa00f41835d6ce68dcb6cca1",
+    "shape": [
+      512,
+      512,
+      85
+    ],
+    "spacing": [
+      0.8984379768371582,
+      0.8984379768371582,
+      2.5
+    ],
+    "xyzt_units": [
+      "mm",
+      "sec"
+    ]
+  },
+  {
+    "bytes": 35625527,
+    "case": "FLARE22_Tr_0026",
+    "label_counts": [
+      26175675,
+      555007,
+      67917,
+      27584,
+      29651,
+      27018,
+      32266,
+      1047,
+      1707,
+      7878,
+      6086,
+      231597,
+      36960,
+      62583
+    ],
+    "label_path": "FLARE22Train/labels/FLARE22_Tr_0026.nii.gz",
+    "label_sha256": "6c69d7780afc1ec6b316281b72ca21a6784b508f73d59d3f6aa7e2b69fe34f23",
+    "path": "FLARE22Train/images/FLARE22_Tr_0026_0000.nii.gz",
+    "ras_float32_sha256": "02f03c35724536f30486cb5bfef185ea9d03236c6c37b1f1c6acd1c5572e3b58",
+    "ras_shape": "512x512x104",
+    "sha256": "60301cafdd54fe66fb7517eb19eac063c1caa0e5ff106f99fc68fea26ca644c8",
+    "shape": [
+      512,
+      512,
+      104
+    ],
+    "spacing": [
+      0.6835939884185791,
+      0.6835939884185791,
+      4.0
+    ],
+    "xyzt_units": [
+      "mm",
+      "sec"
+    ]
+  },
+  {
+    "bytes": 31389003,
+    "case": "FLARE22_Tr_0027",
+    "label_counts": [
+      25286798,
+      753136,
+      117730,
+      156067,
+      82166,
+      58185,
+      44173,
+      2155,
+      2567,
+      1971,
+      11684,
+      91370,
+      40137,
+      90549
+    ],
+    "label_path": "FLARE22Train/labels/FLARE22_Tr_0027.nii.gz",
+    "label_sha256": "58a722571b341557dfad767d0a4e7d5d16738abb7530e6f0e7c5c1afe754b639",
+    "path": "FLARE22Train/images/FLARE22_Tr_0027_0000.nii.gz",
+    "ras_float32_sha256": "d32e45224651e262f252f0f03b84d602e5f349ed1677f253b4e0d0e817d7e026",
+    "ras_shape": "512x512x102",
+    "sha256": "486488c9bd15ad640fa001e9648f94ea5199709a26e0ea831fee0528e5f1fc8f",
+    "shape": [
+      512,
+      512,
+      102
+    ],
+    "spacing": [
+      0.9316409826278687,
+      0.9316409826278687,
+      2.5
+    ],
+    "xyzt_units": [
+      "mm",
+      "sec"
+    ]
+  },
+  {
+    "bytes": 27732603,
+    "case": "FLARE22_Tr_0028",
+    "label_counts": [
+      21704056,
+      937776,
+      103105,
+      239735,
+      31229,
+      40524,
+      38817,
+      1812,
+      2747,
+      18797,
+      5549,
+      91572,
+      32915,
+      82182
+    ],
+    "label_path": "FLARE22Train/labels/FLARE22_Tr_0028.nii.gz",
+    "label_sha256": "cda70d96562d9048e112ff7fda0668414a94b6b7568a1ad86135dd7362d0cc72",
+    "path": "FLARE22Train/images/FLARE22_Tr_0028_0000.nii.gz",
+    "ras_float32_sha256": "b3e4b7a7c3b993c1c2518f9d45ed07453f7e9ac798cff749a1101f01db83279a",
+    "ras_shape": "512x512x89",
+    "sha256": "59df1249adcbe09de095d79708877add1dca8508c3231b76fcd45ed49061d715",
+    "shape": [
+      512,
+      512,
+      89
+    ],
+    "spacing": [
+      0.9765620231628418,
+      0.9765620231628418,
+      2.5
+    ],
+    "xyzt_units": [
+      "mm",
+      "sec"
+    ]
+  },
+  {
+    "bytes": 28931334,
+    "case": "FLARE22_Tr_0029",
+    "label_counts": [
+      22745919,
+      893592,
+      109752,
+      97247,
+      33311,
+      59750,
+      61833,
+      3648,
+      3844,
+      38050,
+      9055,
+      153863,
+      52552,
+      116976
+    ],
+    "label_path": "FLARE22Train/labels/FLARE22_Tr_0029.nii.gz",
+    "label_sha256": "3852f6bacdfe8f7474b36cd9796bdeb1e459b9e88f09f506b4c69329ed702dd3",
+    "path": "FLARE22Train/images/FLARE22_Tr_0029_0000.nii.gz",
+    "ras_float32_sha256": "cfaad380e430ee7e119924ce7ee858fd0b5d888a8b8efb20d17de80680b262fe",
+    "ras_shape": "512x512x93",
+    "sha256": "97a30d6874e039505b5206beea0c53260973c4fbd407b5e6ab8044d8d05f5294",
+    "shape": [
+      512,
+      512,
+      93
+    ],
+    "spacing": [
+      0.7910159826278687,
+      0.7910159826278687,
+      2.5
+    ],
+    "xyzt_units": [
+      "mm",
+      "sec"
+    ]
+  },
+  {
+    "bytes": 30174345,
+    "case": "FLARE22_Tr_0030",
+    "label_counts": [
+      24328439,
+      903159,
+      99460,
+      58711,
+      41603,
+      58562,
+      49168,
+      2235,
+      3409,
+      35240,
+      8942,
+      208041,
+      49948,
+      105339
+    ],
+    "label_path": "FLARE22Train/labels/FLARE22_Tr_0030.nii.gz",
+    "label_sha256": "afa6f36582bfca23cb6bcdd4fee5ab2f7fb8ed89794b9bd44127c0c6278b16e3",
+    "path": "FLARE22Train/images/FLARE22_Tr_0030_0000.nii.gz",
+    "ras_float32_sha256": "550f4ee8582df7cb162c7812bdaecdbd6f83896e5123b617863d0f55e03ccf37",
+    "ras_shape": "512x512x99",
+    "sha256": "bcfe585e1a3af27b36ed33829858c4120f67c39519218ee9e548e6d4b19cd092",
+    "shape": [
+      512,
+      512,
+      99
+    ],
+    "spacing": [
+      0.7988280057907104,
+      0.7988280057907104,
+      2.5
+    ],
+    "xyzt_units": [
+      "mm",
+      "sec"
+    ]
+  },
+  {
+    "bytes": 30710124,
+    "case": "FLARE22_Tr_0031",
+    "label_counts": [
+      24885885,
+      824151,
+      87103,
+      149487,
+      36452,
+      50273,
+      58725,
+      2097,
+      2022,
+      15616,
+      7753,
+      167742,
+      29923,
+      159315
+    ],
+    "label_path": "FLARE22Train/labels/FLARE22_Tr_0031.nii.gz",
+    "label_sha256": "487659ee4e1bb5d1ecfe47b82a7568e9e38fb13f59e6e271b610110bfe3d20d5",
+    "path": "FLARE22Train/images/FLARE22_Tr_0031_0000.nii.gz",
+    "ras_float32_sha256": "75052bba123feca2c484a4f83cb9e9b1edfe09271e8599464985f59706dbf831",
+    "ras_shape": "512x512x101",
+    "sha256": "f157ecff9218ecb1c9307835272b415426e2e02d2e39105d28d4b514dc69cac7",
+    "shape": [
+      512,
+      512,
+      101
+    ],
+    "spacing": [
+      0.8710939884185791,
+      0.8710939884185791,
+      2.5
+    ],
+    "xyzt_units": [
+      "mm",
+      "sec"
+    ]
+  },
+  {
+    "bytes": 30659380,
+    "case": "FLARE22_Tr_0032",
+    "label_counts": [
+      25656884,
+      662431,
+      152095,
+      65262,
+      22985,
+      61977,
+      40677,
+      1923,
+      2480,
+      56944,
+      7800,
+      148391,
+      45851,
+      75132
+    ],
+    "label_path": "FLARE22Train/labels/FLARE22_Tr_0032.nii.gz",
+    "label_sha256": "5c0e925577670f789ded1947d4e64010eff83c8aafbf9bb20d6a7496899884f8",
+    "path": "FLARE22Train/images/FLARE22_Tr_0032_0000.nii.gz",
+    "ras_float32_sha256": "08d948ee39f747ba1ab908c419eb96ef4fd573ee8bca1a588ac89f2dcc6e93bf",
+    "ras_shape": "512x512x103",
+    "sha256": "5d04215932e7e6464d01dc93d26c6f7ad44536e2e80d2454805316a1c93f9cdd",
+    "shape": [
+      512,
+      512,
+      103
+    ],
+    "spacing": [
+      0.9082030057907104,
+      0.9082030057907104,
+      2.5
+    ],
+    "xyzt_units": [
+      "mm",
+      "sec"
+    ]
+  },
+  {
+    "bytes": 30971143,
+    "case": "FLARE22_Tr_0033",
+    "label_counts": [
+      26698589,
+      715714,
+      131081,
+      74662,
+      47263,
+      46779,
+      53878,
+      2221,
+      2329,
+      11964,
+      6657,
+      113278,
+      41471,
+      103522
+    ],
+    "label_path": "FLARE22Train/labels/FLARE22_Tr_0033.nii.gz",
+    "label_sha256": "574849f31f13c23681bbb0d4d7c17755ba9e8e2171497e90d3aca7e296e61fa7",
+    "path": "FLARE22Train/images/FLARE22_Tr_0033_0000.nii.gz",
+    "ras_float32_sha256": "04a01ed518144a3ae1dddbb9163d536542192f824e9a83fe05b0c375ecd7237d",
+    "ras_shape": "512x512x107",
+    "sha256": "92e4f6bbc702d39d9dd356e65d237b46155d1b5694a8a332e42382bddc8f875c",
+    "shape": [
+      512,
+      512,
+      107
+    ],
+    "spacing": [
+      0.8984379768371582,
+      0.8984379768371582,
+      2.5
+    ],
+    "xyzt_units": [
+      "mm",
+      "sec"
+    ]
+  },
+  {
+    "bytes": 28821917,
+    "case": "FLARE22_Tr_0034",
+    "label_counts": [
+      22927863,
+      856229,
+      110801,
+      66943,
+      28047,
+      62396,
+      46473,
+      2958,
+      3430,
+      19999,
+      12846,
+      305178,
+      69303,
+      129070
+    ],
+    "label_path": "FLARE22Train/labels/FLARE22_Tr_0034.nii.gz",
+    "label_sha256": "47ab888d108aa05a3debee243f83b9f9213db2f97f6eae45b9b068d9974b4c41",
+    "path": "FLARE22Train/images/FLARE22_Tr_0034_0000.nii.gz",
+    "ras_float32_sha256": "4692ec7cd819fdffe7f8f42198089952ce2b7fd06a4db45481ae158a8b3f494a",
+    "ras_shape": "512x512x94",
+    "sha256": "023c5d06ea2a6c8866c1e214ecee06a4447a8d0c50225142cdfdbbccc2bf8c66",
+    "shape": [
+      512,
+      512,
+      94
+    ],
+    "spacing": [
+      0.7695310115814209,
+      0.7695310115814209,
+      2.5
+    ],
+    "xyzt_units": [
+      "mm",
+      "sec"
+    ]
+  },
+  {
+    "bytes": 28378860,
+    "case": "FLARE22_Tr_0035",
+    "label_counts": [
+      25089717,
+      833292,
+      70767,
+      108561,
+      31997,
+      40312,
+      33820,
+      1564,
+      2730,
+      25436,
+      8977,
+      133266,
+      31028,
+      65077
+    ],
+    "label_path": "FLARE22Train/labels/FLARE22_Tr_0035.nii.gz",
+    "label_sha256": "1d93470b37585eb3763299ac22d6fd57bb3a31ba7c61427e3ec858309478a5ca",
+    "path": "FLARE22Train/images/FLARE22_Tr_0035_0000.nii.gz",
+    "ras_float32_sha256": "ba720ea82cea221e4bd9a1e4c29ed900679d8276f3168fd2dce37c8bd41304df",
+    "ras_shape": "512x512x101",
+    "sha256": "b3f8215b1f950e827fa094dfe939d3b07e30e56c1b2fc9b85009d81b0fc1af49",
+    "shape": [
+      512,
+      512,
+      101
+    ],
+    "spacing": [
+      0.9765620231628418,
+      0.9765620231628418,
+      2.5
+    ],
+    "xyzt_units": [
+      "mm",
+      "sec"
+    ]
+  },
+  {
+    "bytes": 25539771,
+    "case": "FLARE22_Tr_0036",
+    "label_counts": [
+      21803982,
+      894090,
+      81709,
+      117268,
+      40008,
+      37661,
+      44708,
+      1840,
+      1635,
+      9504,
+      7292,
+      159336,
+      44331,
+      87452
+    ],
+    "label_path": "FLARE22Train/labels/FLARE22_Tr_0036.nii.gz",
+    "label_sha256": "c2ae064394ef586db6ac5cc865eb53f7c1f6baea7888f03995f82af900da6233",
+    "path": "FLARE22Train/images/FLARE22_Tr_0036_0000.nii.gz",
+    "ras_float32_sha256": "103f5a97a1e365052db036a037cafb3c7f553347de00ca250a27f5cef8785b41",
+    "ras_shape": "512x512x89",
+    "sha256": "fd993a7ab1e6db004e7e2bb54caff40f3a14857d21573755ebfb7ea5dcd79851",
+    "shape": [
+      512,
+      512,
+      89
+    ],
+    "spacing": [
+      0.7734379768371582,
+      0.7734379768371582,
+      2.5
+    ],
+    "xyzt_units": [
+      "mm",
+      "sec"
+    ]
+  },
+  {
+    "bytes": 24184885,
+    "case": "FLARE22_Tr_0037",
+    "label_counts": [
+      18374986,
+      1273564,
+      161138,
+      110661,
+      83458,
+      52285,
+      74485,
+      3464,
+      3867,
+      42433,
+      5706,
+      274685,
+      59991,
+      188653
+    ],
+    "label_path": "FLARE22Train/labels/FLARE22_Tr_0037.nii.gz",
+    "label_sha256": "237b19e092bc7eff8fd22e67a76d0b3e3cbc320c78e02761c8284307567bc3f1",
+    "path": "FLARE22Train/images/FLARE22_Tr_0037_0000.nii.gz",
+    "ras_float32_sha256": "13a4eecef10318d18e318da16b94611d46c20ce8c438efd1a2866dce6b0b2317",
+    "ras_shape": "512x512x79",
+    "sha256": "cf9c1ea63adb63911c05da4bddd7a74cdd4becd958d2e89e5e01676b4073d68b",
+    "shape": [
+      512,
+      512,
+      79
+    ],
+    "spacing": [
+      0.7304689884185791,
+      0.7304689884185791,
+      2.5
+    ],
+    "xyzt_units": [
+      "mm",
+      "sec"
+    ]
+  },
+  {
+    "bytes": 35010570,
+    "case": "FLARE22_Tr_0038",
+    "label_counts": [
+      26529350,
+      1060792,
+      119262,
+      212328,
+      27691,
+      54240,
+      48159,
+      2554,
+      3398,
+      5800,
+      9910,
+      347274,
+      42506,
+      110432
+    ],
+    "label_path": "FLARE22Train/labels/FLARE22_Tr_0038.nii.gz",
+    "label_sha256": "fef7688977060e7183869875925b2382330ed63c4a4876ac3205bc5a722c6c0d",
+    "path": "FLARE22Train/images/FLARE22_Tr_0038_0000.nii.gz",
+    "ras_float32_sha256": "00276652a7a61f3ed076972e1b345951bdf30f7bd86f772f6475e83ebd5d4892",
+    "ras_shape": "512x512x109",
+    "sha256": "015f3a4316e99ef24d44da5bc553c6a13ca13645f4e3e0f8da14b4f8928ba9a1",
+    "shape": [
+      512,
+      512,
+      109
+    ],
+    "spacing": [
+      0.8378909826278687,
+      0.8378909826278687,
+      2.5
+    ],
+    "xyzt_units": [
+      "mm",
+      "sec"
+    ]
+  },
+  {
+    "bytes": 32980237,
+    "case": "FLARE22_Tr_0039",
+    "label_counts": [
+      24436988,
+      912728,
+      119009,
+      299323,
+      38044,
+      47079,
+      46407,
+      2113,
+      2625,
+      17139,
+      10582,
+      138284,
+      36164,
+      107915
+    ],
+    "label_path": "FLARE22Train/labels/FLARE22_Tr_0039.nii.gz",
+    "label_sha256": "32552328cb172b139ac25fe5baeef1364d5513daa4b63c946b8d043b10664f96",
+    "path": "FLARE22Train/images/FLARE22_Tr_0039_0000.nii.gz",
+    "ras_float32_sha256": "180f90dae83e6891dbda7fb7d78e3ed716ffffa4241ca4d70e62979a57db995c",
+    "ras_shape": "512x512x100",
+    "sha256": "bffb2e8eff7e5d2c55c8ee5720376252484b5a4169600ba2b5c41e32a92b81b8",
+    "shape": [
+      512,
+      512,
+      100
+    ],
+    "spacing": [
+      0.8808590173721313,
+      0.8808590173721313,
+      2.5
+    ],
+    "xyzt_units": [
+      "mm",
+      "sec"
+    ]
+  },
+  {
+    "bytes": 29090331,
+    "case": "FLARE22_Tr_0040",
+    "label_counts": [
+      22453917,
+      1035668,
+      103396,
+      125424,
+      70329,
+      46400,
+      69195,
+      2620,
+      3388,
+      11487,
+      5733,
+      308762,
+      44379,
+      98694
+    ],
+    "label_path": "FLARE22Train/labels/FLARE22_Tr_0040.nii.gz",
+    "label_sha256": "157effad61583868c7ddd8d4c04f688e39b07a6f4d8fd1f2d7d6020b8301f03d",
+    "path": "FLARE22Train/images/FLARE22_Tr_0040_0000.nii.gz",
+    "ras_float32_sha256": "2261aa3274a09d299acb36ae6212ae0ed1d5c9461fa35c173f7cc3bb21639f3d",
+    "ras_shape": "512x512x93",
+    "sha256": "338d08119c2143f8d28badc78e85cbe04e7467d73385392acf56a21d175b3920",
+    "shape": [
+      512,
+      512,
+      93
+    ],
+    "spacing": [
+      0.7675780057907104,
+      0.7675780057907104,
+      2.5
+    ],
+    "xyzt_units": [
+      "mm",
+      "sec"
+    ]
+  },
+  {
+    "bytes": 28761537,
+    "case": "FLARE22_Tr_0041",
+    "label_counts": [
+      24013944,
+      988835,
+      105142,
+      92212,
+      45939,
+      50073,
+      38173,
+      2340,
+      3145,
+      7982,
+      7839,
+      169468,
+      68136,
+      96884
+    ],
+    "label_path": "FLARE22Train/labels/FLARE22_Tr_0041.nii.gz",
+    "label_sha256": "c32de494ce7b2f8d71cd29dd196feab07969447703501daa14612f675866fb69",
+    "path": "FLARE22Train/images/FLARE22_Tr_0041_0000.nii.gz",
+    "ras_float32_sha256": "61cbe368099b00c2f085bf74a1f6c0037fde56bbcdc8f1b139016de72ea6aa4f",
+    "ras_shape": "512x512x98",
+    "sha256": "3341a7a5268e2d1d7ee60964146c0dfd4ce56dac6ab182cf07157d1203fd56d4",
+    "shape": [
+      512,
+      512,
+      98
+    ],
+    "spacing": [
+      0.7792969942092896,
+      0.7792969942092896,
+      2.5
+    ],
+    "xyzt_units": [
+      "mm",
+      "sec"
+    ]
+  },
+  {
+    "bytes": 29988845,
+    "case": "FLARE22_Tr_0042",
+    "label_counts": [
+      22681363,
+      999037,
+      126389,
+      74182,
+      48796,
+      71049,
+      39176,
+      2182,
+      2881,
+      11426,
+      14788,
+      122175,
+      55588,
+      130360
+    ],
+    "label_path": "FLARE22Train/labels/FLARE22_Tr_0042.nii.gz",
+    "label_sha256": "ddf55a47a8c3740df27c122a322f99664945143e2a079a7c5ef0818e77d82f84",
+    "path": "FLARE22Train/images/FLARE22_Tr_0042_0000.nii.gz",
+    "ras_float32_sha256": "e9dace41958220fea0add48d5defe353c6fcb8db709dee13e965120fb0f95fd5",
+    "ras_shape": "512x512x93",
+    "sha256": "d95b265be290e28e51d6f133f901635bd8cd6d9c4cc88e0bdaac4a6b10ba855d",
+    "shape": [
+      512,
+      512,
+      93
+    ],
+    "spacing": [
+      0.8359379768371582,
+      0.8359379768371582,
+      2.5
+    ],
+    "xyzt_units": [
+      "mm",
+      "sec"
+    ]
+  },
+  {
+    "bytes": 23342951,
+    "case": "FLARE22_Tr_0043",
+    "label_counts": [
+      20945224,
+      647500,
+      112563,
+      83802,
+      42442,
+      21560,
+      38229,
+      737,
+      1513,
+      26768,
+      3712,
+      223403,
+      23199,
+      111588
+    ],
+    "label_path": "FLARE22Train/labels/FLARE22_Tr_0043.nii.gz",
+    "label_sha256": "2b213bce2ea92be82a4e5570e7123d7ffc147f51a465c1a021241e8220f22740",
+    "path": "FLARE22Train/images/FLARE22_Tr_0043_0000.nii.gz",
+    "ras_float32_sha256": "705bcc7ea3677108acfe3166e504e4a42b9b14a994736e7b8209deced869110c",
+    "ras_shape": "512x512x85",
+    "sha256": "bbc543bb1100365abcdccb28458292661c683ac2f1222b6359554685e0d199e0",
+    "shape": [
+      512,
+      512,
+      85
+    ],
+    "spacing": [
+      0.8671879768371582,
+      0.8671879768371582,
+      2.5
+    ],
+    "xyzt_units": [
+      "mm",
+      "sec"
+    ]
+  },
+  {
+    "bytes": 23633708,
+    "case": "FLARE22_Tr_0044",
+    "label_counts": [
+      20032578,
+      983420,
+      110909,
+      113261,
+      54660,
+      31041,
+      41364,
+      2788,
+      3025,
+      13535,
+      7279,
+      229011,
+      33918,
+      101163
+    ],
+    "label_path": "FLARE22Train/labels/FLARE22_Tr_0044.nii.gz",
+    "label_sha256": "cc07460ca8e2d17363ff732fc2d7f1e3ef39b889ac7060924073837ddbe9e528",
+    "path": "FLARE22Train/images/FLARE22_Tr_0044_0000.nii.gz",
+    "ras_float32_sha256": "5c35b350731d1a30119f6fba0417fb616dcdbdbed8e8ab8efeb6dbe194541417",
+    "ras_shape": "512x512x83",
+    "sha256": "db2de4852ec18e88227959cddce294f9ce9374963ad59bec945422546a1a056b",
+    "shape": [
+      512,
+      512,
+      83
+    ],
+    "spacing": [
+      0.9472659826278687,
+      0.9472659826278687,
+      2.5
+    ],
+    "xyzt_units": [
+      "mm",
+      "sec"
+    ]
+  },
+  {
+    "bytes": 32885093,
+    "case": "FLARE22_Tr_0045",
+    "label_counts": [
+      27945006,
+      833635,
+      102948,
+      249971,
+      30466,
+      78440,
+      49112,
+      3246,
+      2292,
+      23803,
+      9515,
+      102469,
+      31542,
+      159827
+    ],
+    "label_path": "FLARE22Train/labels/FLARE22_Tr_0045.nii.gz",
+    "label_sha256": "ebb8584aa984a6f2e80cc33a5c5d105383b631ade6d401608b3eb5e7a919dbfc",
+    "path": "FLARE22Train/images/FLARE22_Tr_0045_0000.nii.gz",
+    "ras_float32_sha256": "61673bacfdb2683b83ca4785051df8b87e0a666037ac60bce89e7b25d79ffc83",
+    "ras_shape": "512x512x113",
+    "sha256": "336b3719af673fd6fafe89d7d5d95d5f18239a9faccde9753703fc1465f43736",
+    "shape": [
+      512,
+      512,
+      113
+    ],
+    "spacing": [
+      0.9765620231628418,
+      0.9765620231628418,
+      2.5
+    ],
+    "xyzt_units": [
+      "mm",
+      "sec"
+    ]
+  },
+  {
+    "bytes": 27818774,
+    "case": "FLARE22_Tr_0046",
+    "label_counts": [
+      22807616,
+      881041,
+      103950,
+      150843,
+      37070,
+      68141,
+      37126,
+      2205,
+      2301,
+      18175,
+      9157,
+      107492,
+      45246,
+      109029
+    ],
+    "label_path": "FLARE22Train/labels/FLARE22_Tr_0046.nii.gz",
+    "label_sha256": "406835e755da6115e36e01a44eb5f1a05c80d1a5a58d061123174ca764ebdd6a",
+    "path": "FLARE22Train/images/FLARE22_Tr_0046_0000.nii.gz",
+    "ras_float32_sha256": "7892753950d03c44f8ce41b95af2c0c77bf82068a757e3672afe115a661f4b04",
+    "ras_shape": "512x512x93",
+    "sha256": "a57e8c22668db3c78e09be2c3cb19c8a6b413208a39dd3bf4ab5e3dedbce235b",
+    "shape": [
+      512,
+      512,
+      93
+    ],
+    "spacing": [
+      0.7226560115814209,
+      0.7226560115814209,
+      2.5
+    ],
+    "xyzt_units": [
+      "mm",
+      "sec"
+    ]
+  },
+  {
+    "bytes": 32625914,
+    "case": "FLARE22_Tr_0047",
+    "label_counts": [
+      28347956,
+      680781,
+      96271,
+      87148,
+      54051,
+      46993,
+      32897,
+      1862,
+      2778,
+      10269,
+      6779,
+      100633,
+      36912,
+      116942
+    ],
+    "label_path": "FLARE22Train/labels/FLARE22_Tr_0047.nii.gz",
+    "label_sha256": "72d5085cdd7954e1ab64cc96b05cb5f1acd7e5b3dccbbd0209f4175ebde64f02",
+    "path": "FLARE22Train/images/FLARE22_Tr_0047_0000.nii.gz",
+    "ras_float32_sha256": "929b0b0f4520fd7e140f22283b4eec17c2a5aae72130f36bcfca8f7492e88e33",
+    "ras_shape": "512x512x113",
+    "sha256": "75f6995e550e2dd02c70ff370fbe393e4203b4df4ba69b0c50d9fbae7022709c",
+    "shape": [
+      512,
+      512,
+      113
+    ],
+    "spacing": [
+      0.9628909826278687,
+      0.9628909826278687,
+      2.5
+    ],
+    "xyzt_units": [
+      "mm",
+      "sec"
+    ]
+  },
+  {
+    "bytes": 30092243,
+    "case": "FLARE22_Tr_0048",
+    "label_counts": [
+      22194656,
+      1178295,
+      276742,
+      457034,
+      51407,
+      80202,
+      72000,
+      3972,
+      4916,
+      43030,
+      10879,
+      337106,
+      54470,
+      138971
+    ],
+    "label_path": "FLARE22Train/labels/FLARE22_Tr_0048.nii.gz",
+    "label_sha256": "62be5f2a7d00dfb3d200097aacc940098571d6a0bcb4ebdd6950e739eb6a1ddb",
+    "path": "FLARE22Train/images/FLARE22_Tr_0048_0000.nii.gz",
+    "ras_float32_sha256": "68e562f6015c49a71d2dc02dd0089df5b22325c8b4afd670dbcb4ce76c8bec80",
+    "ras_shape": "512x512x95",
+    "sha256": "11e581f8f81446b0b2057f3524f2e81f6fa25f50368d6d2d92f78de687fc73bc",
+    "shape": [
+      512,
+      512,
+      95
+    ],
+    "spacing": [
+      0.7792969942092896,
+      0.7792969942092896,
+      2.5
+    ],
+    "xyzt_units": [
+      "mm",
+      "sec"
+    ]
+  },
+  {
+    "bytes": 26865807,
+    "case": "FLARE22_Tr_0049",
+    "label_counts": [
+      21127168,
+      833651,
+      112048,
+      91708,
+      43653,
+      53707,
+      43953,
+      2011,
+      2468,
+      14381,
+      11202,
+      299774,
+      48866,
+      121938
+    ],
+    "label_path": "FLARE22Train/labels/FLARE22_Tr_0049.nii.gz",
+    "label_sha256": "e8c4ba3d8f30e4c58732d823d905eae30949a99630c54303ab13c93cebf56543",
+    "path": "FLARE22Train/images/FLARE22_Tr_0049_0000.nii.gz",
+    "ras_float32_sha256": "4f04f7791eeee56e6ae24c95b4ff7a9f80980aebb52d0e476688625135761e36",
+    "ras_shape": "512x512x87",
+    "sha256": "8c2128f281b737df7ee2ee5f4a871093bc75f076c9cd1d918572e85e71956376",
+    "shape": [
+      512,
+      512,
+      87
+    ],
+    "spacing": [
+      0.765625,
+      0.765625,
+      2.5
+    ],
+    "xyzt_units": [
+      "mm",
+      "sec"
+    ]
+  },
+  {
+    "bytes": 28747180,
+    "case": "FLARE22_Tr_0050",
+    "label_counts": [
+      22758482,
+      1164872,
+      152777,
+      157879,
+      45634,
+      54078,
+      59632,
+      2899,
+      3312,
+      28074,
+      9085,
+      255993,
+      61891,
+      149072
+    ],
+    "label_path": "FLARE22Train/labels/FLARE22_Tr_0050.nii.gz",
+    "label_sha256": "23fc0959bdebf3e4541b3749a9602185b1d40b9e8556b5c0dcb62d8eb1f68547",
+    "path": "FLARE22Train/images/FLARE22_Tr_0050_0000.nii.gz",
+    "ras_float32_sha256": "f77391a63aaa533c7d5b9c5432b2b6537b4445e58ca2f87c7fecab1eb72516de",
+    "ras_shape": "512x512x95",
+    "sha256": "26d5d257652a621bfbed700c2d2c292720aefd322fc3326952fd75eb3a599862",
+    "shape": [
+      512,
+      512,
+      95
+    ],
+    "spacing": [
+      0.8203120231628418,
+      0.8203120231628418,
+      2.5
+    ],
+    "xyzt_units": [
+      "mm",
+      "sec"
+    ]
+  }
+]

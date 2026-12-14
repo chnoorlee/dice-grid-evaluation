@@ -1,0 +1,5 @@
+# Additional diagnostics fixed during model training, before scoring
+
+All 52 center 2 release cases have positive reference volume. The specified nonempty sensitivity therefore duplicates the main analysis. The two NIfTI transforms differ by more than 0.005 mm at a field corner for six cases, although the selected best affines agree exactly across DWI, ADC and labels. Report secondary results after setting aside those cases. This sensitivity cannot check the validity of either coordinate system. The main analysis includes all 52 cases.
+
+Also recompute the sampled denominators restricted to the finite N array. Original-cell scores will remain fixed. The main analysis counts all sampled positives, including outside the N field. Refine the independent reference midpoint check whenever even one of the three categories (positive, negative, in band) changes for any model pair, or any score discrepancy exceeds 0.001. Record the comparison before and after refinement, including strict reversal discrepancies. Check ensemble and seeds, without using any diagnostic to select a model.

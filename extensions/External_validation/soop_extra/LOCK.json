@@ -1,0 +1,14 @@
+{
+  "revision": "a62344db73f18f384a95b452f4a1a423087e059b",
+  "sha256": {
+    "PROTOCOL.md": "88ea15ad540b64068d94407d6ed8d9ff24894c2f19141d78471e37e634a8392b",
+    "select_cases.py": "440ecc4afca13bc5f6e816e05799ef924712cd19f1e93abff0c5537cff0b4d51",
+    "selection.csv": "c91179bf2497917b687a82b87e9a7fd55e2462c186748082b74612ab9372c3ac",
+    "manifest.csv": "9e2fbf6393d8a73893ee22ed5877a8a1f064c3ed5699a39bb2bd702a95f16fe9",
+    "../soopdata/LOCK.json": "e9e57ca72cbfafe7008cf0ed0ca836455e3bd1532e902d5b8f3755de1d892f09",
+    "../soopdata/cohort.csv": "6de3b3ec5625be155ed17dbfe18470f4712341fe5cab7b311590312822b2910c",
+    "../soopdata/input_audit.json": "ea9a406eafa62d16a2ca5c581e1f1d83be357ccfdc9827b1b82ff8939a278542",
+    "fetch.py": "97e46f0f64a6dd724051906ca87f42da260e99ebdfc2dc3ff2722f003b2eff4f",
+    "load.py": "10f7cb40798f8a692e8ffa1d071d762371fa67607712476a738c16373c5bcb3b"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "started": "2026-12-12T20:06:24.048557+08:00",
+  "plan": "03540d9076d75eee46e3882c47c402429f1e91c7aa041637c7d93f97b98a2882",
+  "code": {
+    "compact.py": "f6630a1b19e1d931c32903d7224a807c762531eec369c46c1b5e8b1c6a07d55a",
+    "exact.py": "722f9bc1377449f673cc949607b3807966f1cbf9782c17cfe45180960e52ce35",
+    "consistency.py": "fb93d836f9f2092911f4331415e108f9e50a65c5063fe0f50a8b800c4d0c7b1b",
+    "cuts.py": "63a7df365c04be792701464a39ff5018d9907fa800e763341632f0689d5e9c05",
+    "follow13.py": "8cd98b11b73089ed1cc2fbe4b5bcfc1ba9abce0b7d36e03d759f6c8d33e1de81",
+    "orders_cuts.py": "1d7d5e4c1e6301ce4cc6bffa16a48dbec4773c3cf3066377f2eb07012164a305"
+  },
+  "workers": 3,
+  "budget": 2.0,
+  "seed": 0,
+  "after": "orders2",
+  "opposite": true,
+  "ortools": "9.15.6755",
+  "ended": "2026-12-12T20:08:35.095948+08:00",
+  "elapsed_s": 131.26375600000028,
+  "cases": 130,
+  "counts": {
+    "attained": 37,
+    "unknown": 89,
+    "infeasible": 4
+  },
+  "events_sha256": "347dcdc11b32225954b5a501ee25ded94e3bc880ab61d9621643c89b382f3706"
+}

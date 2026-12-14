@@ -1,0 +1,5 @@
+# Optional development-derived policy
+
+This secondary policy was proposed after observing all four AMOS22 misses on adrenal glands and during ongoing FLARE22 inference. At this point the CT preparation audit, segmentation progress, and a two-scan geometry consistency check were available. No FLARE22 score, margin, rank, reversal, or summary outcome had been inspected. This is a separate exploratory test. The original locked protocol and 0.02 triage analysis remain primary.
+
+Use physical overlap for every reference-positive right and left adrenal gland, and for all other comparisons with absolute center margin at most 0.02. Use center scoring for all remaining comparisons. Report the same decision endpoints and bootstrap as for the locked policy, including the number of scans touched. A policy that requires every scan cannot be described as a scan-level saving. The observed AMOS22 capture rate is developmental because it motivated the rule. Report the full FLARE22 result regardless of its direction if this separate policy is evaluated.

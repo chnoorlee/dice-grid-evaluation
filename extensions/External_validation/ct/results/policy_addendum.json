@@ -1,0 +1,110 @@
+{
+  "amos_development": {
+    "captured_reversals": 9,
+    "comparisons": 3572,
+    "disagreement_capture": {
+      "ci95": [
+        0.944954128440367,
+        1.0
+      ],
+      "estimate": 0.9787234042553191,
+      "undefined_draws": 0
+    },
+    "missed_reversals": 0,
+    "recomputed": 983,
+    "recomputed_fraction": {
+      "ci95": [
+        0.26370529697247574,
+        0.28687696910041516
+      ],
+      "estimate": 0.2751959686450168,
+      "undefined_draws": 0
+    },
+    "residual_disagreements": 2,
+    "residual_fraction": {
+      "ci95": [
+        0.0,
+        0.0014005602240896359
+      ],
+      "estimate": 0.0005599104143337066,
+      "undefined_draws": 0
+    },
+    "residual_scans": 2,
+    "reversal_capture": {
+      "ci95": [
+        1.0,
+        1.0
+      ],
+      "estimate": 1.0,
+      "undefined_draws": 1
+    },
+    "scan_fraction": {
+      "ci95": [
+        1.0,
+        1.0
+      ],
+      "estimate": 1.0,
+      "undefined_draws": 0
+    },
+    "scans": 300,
+    "scans_touched": 300,
+    "source_sha256": "5857a6bbfe518f8cda3a6d5d772e3bce367ae1dd61d72c414a57604ddade9e36"
+  },
+  "flare_exploratory": {
+    "captured_reversals": 2,
+    "comparisons": 600,
+    "disagreement_capture": {
+      "ci95": [
+        0.8666666666666667,
+        1.0
+      ],
+      "estimate": 0.9615384615384616,
+      "undefined_draws": 0
+    },
+    "missed_reversals": 0,
+    "recomputed": 230,
+    "recomputed_fraction": {
+      "ci95": [
+        0.35,
+        0.4166666666666667
+      ],
+      "estimate": 0.38333333333333336,
+      "undefined_draws": 0
+    },
+    "residual_disagreements": 1,
+    "residual_fraction": {
+      "ci95": [
+        0.0,
+        0.005
+      ],
+      "estimate": 0.0016666666666666668,
+      "undefined_draws": 0
+    },
+    "residual_scans": 1,
+    "reversal_capture": {
+      "ci95": [
+        1.0,
+        1.0
+      ],
+      "estimate": 1.0,
+      "undefined_draws": 1280
+    },
+    "scan_fraction": {
+      "ci95": [
+        1.0,
+        1.0
+      ],
+      "estimate": 1.0,
+      "undefined_draws": 0
+    },
+    "scans": 50,
+    "scans_touched": 50,
+    "source_sha256": "1af091a5f15b81c2cb2cbd252d33fd0369579162c011525dfef29b374f0cb635"
+  },
+  "lock": {
+    "lock_utc": "2026-12-13T14:13:53.1394782Z",
+    "original_protocol_sha256": "a24dcc0a5d26176e1e1235d0263ab7126304700d500eac0a7d42522869152656",
+    "plan_sha256": "f680bae9f05fe326276e372988e2c6ffedd8e041a76d3daf56c790f23640af92"
+  },
+  "source_sha256": "dcc9f87cc9cde393067e254b932bd4d74b98b4f1a6c02f3721218bbc9def29bf"
+}

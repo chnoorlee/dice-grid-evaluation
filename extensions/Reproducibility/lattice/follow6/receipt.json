@@ -1,0 +1,24 @@
+{
+  "started": "2026-12-12T19:54:21.383096+08:00",
+  "plan": "f75f5495c35ca460178c87c983938bbccbeb880f3aa7dd6bb87ab68b88c9f25a",
+  "code": {
+    "compact.py": "f6630a1b19e1d931c32903d7224a807c762531eec369c46c1b5e8b1c6a07d55a",
+    "exact.py": "722f9bc1377449f673cc949607b3807966f1cbf9782c17cfe45180960e52ce35",
+    "construct.py": "1869756d586e6da0fbb4c70ff69eb1b2248617288271ca959718061752fd6dc0",
+    "follow6.py": "5aad5c366b5fa75e123dc93d1a27ebb79dcd7deb710885f473f4b85ed2f742cd"
+  },
+  "workers": 5,
+  "budget_unit": "HiGHS wall seconds per event, no deterministic CP time",
+  "budget": 60.0,
+  "seed": 0,
+  "after": "follow5",
+  "opposite": false,
+  "ortools": "9.15.6755",
+  "ended": "2026-12-12T19:54:24.170921+08:00",
+  "elapsed_s": 3.0367449999998826,
+  "cases": 5,
+  "counts": {
+    "unknown": 5
+  },
+  "events_sha256": "e00eeb052253618dfc12af962a9415f5f54ac60ea068128a46e1d8ec6cc8d9a6"
+}

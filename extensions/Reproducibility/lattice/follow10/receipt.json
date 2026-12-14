@@ -1,0 +1,24 @@
+{
+  "started": "2026-12-12T20:00:15.663265+08:00",
+  "plan": "f75f5495c35ca460178c87c983938bbccbeb880f3aa7dd6bb87ab68b88c9f25a",
+  "code": {
+    "compact.py": "f6630a1b19e1d931c32903d7224a807c762531eec369c46c1b5e8b1c6a07d55a",
+    "exact.py": "722f9bc1377449f673cc949607b3807966f1cbf9782c17cfe45180960e52ce35",
+    "restricted.py": "2390c4029293d6e591fd865d413c6790952121f310cbe4ffe45692fdd7f67c6a"
+  },
+  "workers": 3,
+  "budget": 50.0,
+  "seed": 0,
+  "hints": false,
+  "fixed_candidate_counts": true,
+  "after": "follow9",
+  "opposite": false,
+  "ortools": "9.15.6755",
+  "ended": "2026-12-12T20:00:50.169622+08:00",
+  "elapsed_s": 34.70209679999971,
+  "cases": 3,
+  "counts": {
+    "unknown": 3
+  },
+  "events_sha256": "2e678119900ebd8fc77cd0735619e4bcaf56eeb6ee1ad92a07eae2d29e783a64"
+}

@@ -1,0 +1,25 @@
+{
+  "started": "2026-12-12T20:03:41.871528+08:00",
+  "plan": "03540d9076d75eee46e3882c47c402429f1e91c7aa041637c7d93f97b98a2882",
+  "code": {
+    "costsearch.py": "a5bc9384fbb6f93172bf5702aef16b5ec7352df1c0373983ff44b16f4c1a3911",
+    "exact.py": "722f9bc1377449f673cc949607b3807966f1cbf9782c17cfe45180960e52ce35",
+    "follow11.py": "a521b787cd46ce75d62de793688f016b5eec77c98939d2d3ea0978e02a11d412",
+    "orders_cost.py": "9d318600dab3b99d8fa2caf82aadce5e6177255e9b440b37ea2822f5e234c141"
+  },
+  "workers": 2,
+  "budget": 1.0,
+  "seed": 0,
+  "after": "orders1",
+  "opposite": true,
+  "ortools": "9.15.6755",
+  "ended": "2026-12-12T20:07:55.143567+08:00",
+  "elapsed_s": 253.48564179999994,
+  "cases": 283,
+  "counts": {
+    "unknown": 201,
+    "attained": 70,
+    "infeasible": 12
+  },
+  "events_sha256": "593d7bb853973584962fb961c806fb28c0050e5063a32f6faa7282bf55741cae"
+}

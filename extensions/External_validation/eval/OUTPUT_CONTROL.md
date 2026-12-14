@@ -1,0 +1,5 @@
+# Post hoc control, 14 December 2026
+
+The released and input-masked arms of the 96-scan follow-up are known. Do not refit, change the primary sample or select cases. Compare an alternative use of the very same estimated brain region. Keep predictions computed on the released inputs only where the prediction voxel center lies within that region. For P-N use the binary mask directly. For U-W sample it at W centers by nearest neighbor with a zero exterior. Keep the lesion reference intact. Report the proportion of positive reference voxels outside the estimated region as a quality check, along with the fraction of each released-input prediction removed. Do not interpret the estimated mask as ground truth. This ablation does not separate changes to intensity normalization, model context and grid representation.
+
+Measure full physical Dice, nearest margins, shifts, eligibility and strict reversals in this output-only arm. Compare changes to the other two arms using the same 10,000 paired subject resamples as the first follow-up. Include all cases. This is an exploratory diagnostic. None of the three arms can be used to recommend a clinical segmentation protocol.

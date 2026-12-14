@@ -1,0 +1,118 @@
+% Self-contained supporting text. Requires amsmath, amssymb.
+\paragraph{A finite-lattice test for the archived binary comparison.}
+Consider one phase and one foreground label on the finite unit lattice of
+the hippocampus experiment. Background outside the lattice is fixed. Let
+$R,A,B$ denote the masks, $X=A\setminus B$, $Y=B\setminus A$ and
+$J=A\cap B$. We retain the cell masses of $R,A,B,J$, hence also those
+of $X,Y$ and the in-field complement of $A\cup B$. Along the first two
+axes all overlap lengths are multiples of $1/4$, and along the third
+axis they are multiples of $1/2$. Thus $32$ times each overlap volume
+is integral. Let $W_{ig}$ be this weight in cell $i$ for any member of
+group $g$, where groups merge voxels with identical columns. Every
+column sums to $32$. Repeated columns occur only along the third axis,
+and each group has size $1\le n_g\le 3$.
+
+For any binary mask $S$, a compatible count vector $q^S$ has
+$0\le q^S_g\le n_g$, integer entries and $Wq^S=h^S$, where $h^S$
+is the observed vector in the same units. In particular
+$|S|=\sum_i h^S_i/32$. The four vectors for $R,X,Y,J$, together
+with $q^X_g+q^Y_g+q^J_g\le n_g$, characterize all compatible binary
+archives in this model. Necessity follows by counting. Conversely, in
+each group assign disjoint subsets of sizes $q^X_g,q^Y_g,q^J_g$ to the
+three candidate classes, assign all remaining sites to neither, and
+choose any $q^R_g$ sites for the reference. Equal columns ensure all
+four archived vectors are reproduced. There is no requirement that
+these configurations extend to an archive of further labels or phases.
+
+\paragraph{A fast enclosure and attainable examples.}
+A first pass reduces domains without using the unknown masks. Modulo
+two, only voxels split by cell boundaries in all three directions have
+nonzero weights. Each such voxel contributes one at all eight incident
+cells. The three-dimensional prefix XOR of $h^S\bmod 2$ therefore
+recovers the corresponding bits at interior vertices, using zero
+continuation at the lower boundary. Indeed the prefix sum of a pair
+of adjacent ones is a singleton over $\mathbb F_2$, and the incidence
+pattern is their tensor product. Subtracting those contributions and
+dividing by two leaves odd entries only for groups split along both
+first axes and whole along the third. The two-dimensional prefix XOR
+in each plane gives their count parities. For each weighted cell
+equation, delete any count unsupported by the reachable sums of the
+other terms and propagate to convergence. These operations preserve
+every feasible solution.
+
+To bound $|R\cap S|$, take minima over the retained group domains of
+$r=q^R_g$ and $s=q^S_g$ for the following six quantities, then
+multiply each vector of minima by $W$,
+\[
+ (r+s-n_g)_+,\quad(n_g-r-s)_+,\quad(r-s)_+,\quad
+ (s-r)_+,\quad |r-s|,\quad |r+s-n_g|.
+\]
+The resulting vectors $b,e,u,v,d,a$ lower-bound, respectively, joint
+foreground, joint background, reference only, candidate only,
+disagreement and agreement in each cell. Write $t=Wn$ and
+$z=h^{R\cap S}$. The binary contingency table gives componentwise
+\[
+\begin{split}
+ z&\ge\max\{b,\ h^R+h^S-t+e,\ (h^R+h^S-t+a)/2\},\\
+ z&\le\min\{h^R-u,\ h^S-v,\ (h^R+h^S-d)/2\}.
+\end{split}
+\]
+Round inward to integer cell masses, sum, divide by $32$ and round inward
+to integer native counts. Combining the bounds for $S=X,Y,A,B$ with
+the signs below gives an outer score interval. For an attainable pair
+of scores, keep both original candidates and the original group counts
+of $R$, then choose the sites of $R$ within each group in increasing or
+decreasing order of $c_A\mathbf 1_A-c_B\mathbf 1_B$. These are extrema
+conditional on those counts and candidates. The original masks enter
+this witness construction and the audit of the results, never the outer bounds.
+
+\paragraph{Exact threshold feasibility.}
+Write $D=(|R|+|A|)(|R|+|B|)>0$,
+$c_A=2(|R|+|B|)$, $c_B=2(|R|+|A|)$ and $m=\min(c_A,c_B)$.
+The score difference has numerator
+\[
+ N=m\bigl(|R\cap X|-|R\cap Y|\bigr)
+    +(c_A-m)|R\cap A|-(c_B-m)|R\cap B|
+\]
+and denominator $D$. For group size $n$ and counts $(r,x,y,j)$
+of $(R,X,Y,J)$ the least possible contribution to $N$ is
+\[
+ m\bigl((r+x-n)_+-\min(r,y)\bigr)
+ +(c_A-m)(r+x+j-n)_+-(c_B-m)\min(r,y+j).
+\]
+To see attainability, fill the $r$ reference sites in order of increasing
+cost. The costs in $Y$, neither, $J$ and $X$ are $-c_B,0,c_A-c_B,c_A$,
+respectively. Fill $Y$ first and $X$ last. Put $J$ before neither when
+$c_A<c_B$ and after neither otherwise. This simultaneously attains the
+extremum of every term with nonzero coefficient. The groups are
+independent once counts are fixed. Consequently the sum of the group
+minima subject to the count equations gives an exact feasibility test
+for any upper threshold. Exchanging $A$ and $B$ reverses the sign.
+
+Set $b_D=\lfloor5000001 D/10^9\rfloor$. Given any known attainable strict
+sign $\sigma$, a uniform strict order is equivalent to infeasibility of
+$\sigma N\le b_D$. Both strict signs are attainable exactly when
+$\sigma N\le -b_D-1$ is feasible. If the first test is feasible and
+the second infeasible, a deadband realization and a single strict sign
+are attainable. The original order selects the search direction in the
+retrospective audit. With an anonymous archive one can instead obtain
+any feasible assignment first or test both directions. A feasible
+deadband assignment already rules out a uniform strict order. These
+tests characterize threshold decisions, without assuming that every
+intermediate score is attainable or computing both global endpoints.
+
+
+\paragraph{Two separating examples.}
+In a $2\times1\times1$ field at phase $1/8$, take $A=R$ equal to the
+first voxel and $B$ equal to the second. The first $x$ cut at $1/4$
+uniquely identifies the binary masks because the mass to the left
+fixes the first bit and total mass fixes the other. Thus the only
+binary margin is $1$. Even restricting the continuous model to the same
+field permits a margin of $-1/2$. Leave the reference's first quarter
+in place and put its remaining three quarters in $B$. Outside-field
+uncertainty is unnecessary for this discrepancy. Conversely, in a
+$1\times1\times3$ field at phase $7/8$ all three voxels have identical
+footprints. For singleton candidates at the first and second sites,
+choosing either site for $R$ preserves the archive and attains margins
+$1$ and $-1$. These examples concern the observation model alone.
+

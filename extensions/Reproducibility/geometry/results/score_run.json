@@ -1,0 +1,19 @@
+{
+  "python": "3.14.3",
+  "numba": "0.65.1",
+  "numpy": "2.4.4",
+  "scipy": "1.17.1",
+  "audit": "bca9059c932c6b5e52ddbf8a595b0924e0bd6d905af557ea39552b68bf01da83",
+  "code": {
+    "analyze.py": "7b539e13084ff31348227defa13f8d377216ae2d9e4444a622c6a57b30099a38",
+    "duplicate.py": "2489847782fc14cfdff57fc2922749ddd9ba7a0a7912a42286b112535a1cf73a",
+    "fit.py": "506427f25de449097cbcef03c7fb14da7857ae4fee289331aaf6445740daace7",
+    "oblique_bounds.py": "8ae27a1ef7181a43584e33cb675022697541a7ed0616ae834b0ccc02c56c1f8f",
+    "polyhedron.py": "031aac77e1fd1d5f69133976625115477b77d1e36ab34bcf8e1327df826ab715",
+    "prepare.py": "a8f5ee385c2c90a3c3f1280de493987f7875ce20d28c5a1aceb8bfdd84d91a18",
+    "sample.py": "1c3cb2229b32d160aa07e4f8d1ba46d4753197b7eabed178a4e0ebf7cffbb35d",
+    "score.py": "1782a1d4bc5c1327c1a7e1a852df3b195d68cb11bd9515257e4c17977d91f370",
+    "split.py": "d6f987c5ebaec81595e757252eebba8585a5fd3cd72eab775880342d26b131b4",
+    "test_geometry.py": "ea30b5fbba203a7ed91c334707daf800441d1465538031e25fdc22450a36c344"
+  }
+}

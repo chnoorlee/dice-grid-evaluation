@@ -1,0 +1,20 @@
+{
+  "platform": "Windows-11-10.0.26300-SP0",
+  "processor": "AMD64 Family 26 Model 68 Stepping 0, AuthenticAMD",
+  "python": "3.14.3",
+  "numpy": "2.4.4",
+  "numba": "0.65.1",
+  "threads": 6,
+  "openblas_threads": "1",
+  "files": {
+    "reverse.py": "ddce5d8da5d099cd418222025ecd888d349d2c929734d04caadc16e2412ff47d",
+    "REVERSE.md": "724a2c8d9dd67fdcb8fc2d3ab6228e6cc2670c5de7093c0bf5676bbcb1264c57",
+    "decision.py": "8348169ded3bcde07bace106718ba4ddfb3580e9af49c383d7e82659c3f8ceec",
+    "timing.py": "7b13267dba60931e88759feade6e0b8525fc3266da322195d36918326aebc670",
+    "audit.py": "e213f8dc8f4d8385f6b3138b725f9177f4817d903b9e77a5e2eb5f8100eb6053",
+    "geometry/score.py": "1782a1d4bc5c1327c1a7e1a852df3b195d68cb11bd9515257e4c17977d91f370",
+    "geometry/polyhedron.py": "031aac77e1fd1d5f69133976625115477b77d1e36ab34bcf8e1327df826ab715",
+    "geometry/oblique_bounds.py": "8ae27a1ef7181a43584e33cb675022697541a7ed0616ae834b0ccc02c56c1f8f",
+    "results/timing.csv": "dd9942fce53db17637c40b3bb6f0791349810095278e6db56afbab2b70114239"
+  }
+}

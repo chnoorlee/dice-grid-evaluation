@@ -1,0 +1,25 @@
+{
+  "python": "3.14.3",
+  "numpy": "2.4.4",
+  "zlib": "1.3.1.zlib-ng",
+  "code": "e4f5bb07d848af84f74b075e5be96df9c78a773f27303d788842d9db7b5afd37",
+  "plan": "f91e2a2ef9f29edcfc1517837fd0e92fffaaad325764e007ce022b7d8193152b",
+  "ledger": "bfbfc93f7e68377113bb46d60ec3a67df267e9bf6973d1cfca9f3980a623adfc",
+  "small": {
+    "answers": 4237941,
+    "configurations": 156,
+    "distinct": 50,
+    "all_neutral": 106,
+    "explicit_separators": 26189
+  },
+  "storage": {
+    "conditional_bits": 476871,
+    "count_bytes": 25183,
+    "total_bytes": 84874,
+    "raw_bytes": 1574464,
+    "zlib_bytes": 88097,
+    "wins": 144,
+    "ties": 1,
+    "median_bits": 2400.5
+  }
+}

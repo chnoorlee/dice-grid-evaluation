@@ -1,0 +1,3352 @@
+{
+  "absent_references": 0,
+  "analysis_sha256": "061c8ec1dd86459f427b4df7acef23b86b18c5597eecce4135cad7ad68eda624",
+  "bootstrap_draws": 10000,
+  "clipped_score_changes": 31,
+  "delta": 0.0050000010000000004,
+  "fov": {
+    "adrenal_pooled": {
+      "absolute_shift": {
+        "ci95": [
+          0.018035623051914747,
+          0.023325698613621125
+        ],
+        "estimate": 0.02061183861731255,
+        "undefined_draws": 0
+      },
+      "center": {
+        "ci95": [
+          -0.13768735881369545,
+          -0.07773758550041918
+        ],
+        "estimate": -0.11005395749075692,
+        "undefined_draws": 0
+      },
+      "center_a": {
+        "ci95": [
+          0.6160298304578418,
+          0.6591707419791868
+        ],
+        "estimate": 0.6374773168505028,
+        "undefined_draws": 0
+      },
+      "center_b": {
+        "ci95": [
+          0.7150798524005474,
+          0.7757953813737468
+        ],
+        "estimate": 0.7475312743412595,
+        "undefined_draws": 0
+      },
+      "center_minus_physical": {
+        "ci95": [
+          -0.021788461666153013,
+          -0.015135559945771603
+        ],
+        "estimate": -0.018462746851622032,
+        "undefined_draws": 0
+      },
+      "close_rate": {
+        "ci95": [
+          0.0,
+          0.5
+        ],
+        "estimate": 0.16666666666666666,
+        "undefined_draws": 16
+      },
+      "close_reversals": 1,
+      "close_strict": 6,
+      "disagreement_rate": {
+        "ci95": [
+          0.02,
+          0.11
+        ],
+        "estimate": 0.06,
+        "undefined_draws": 0
+      },
+      "disagreements": 6,
+      "entered_band": 2,
+      "exited_band": 2,
+      "physical": {
+        "ci95": [
+          -0.11782224479409233,
+          -0.06057152337549161
+        ],
+        "estimate": -0.09159121063913489,
+        "undefined_draws": 0
+      },
+      "physical_a": {
+        "ci95": [
+          0.6145134169904986,
+          0.6548312519693537
+        ],
+        "estimate": 0.6346770446206882,
+        "undefined_draws": 0
+      },
+      "physical_b": {
+        "ci95": [
+          0.6952755922909055,
+          0.7529396243675965
+        ],
+        "estimate": 0.7262682552598231,
+        "undefined_draws": 0
+      },
+      "physical_strict": 98,
+      "positive_reference": 100,
+      "raw_sign_flips": 5,
+      "strict_rate": {
+        "ci95": [
+          0.0,
+          0.05154639175257732
+        ],
+        "estimate": 0.02040816326530612,
+        "undefined_draws": 0
+      },
+      "strict_reversals": 2
+    },
+    "changed_organ_states": [
+      "spleen"
+    ],
+    "decisions": {
+      "always": {
+        "captured_reversals": 2,
+        "disagreement_capture": {
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "estimate": 1.0,
+          "undefined_draws": 0
+        },
+        "missed_reversals": 0,
+        "recomputed": 600,
+        "recomputed_fraction": {
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "estimate": 1.0,
+          "undefined_draws": 0
+        },
+        "residual_disagreements": 0,
+        "residual_fraction": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "estimate": 0.0,
+          "undefined_draws": 0
+        },
+        "residual_scans": 0,
+        "reversal_capture": {
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "estimate": 1.0,
+          "undefined_draws": 1280
+        },
+        "scan_fraction": {
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "estimate": 1.0,
+          "undefined_draws": 0
+        },
+        "scans_touched": 50
+      },
+      "never": {
+        "captured_reversals": 0,
+        "disagreement_capture": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "estimate": 0.0,
+          "undefined_draws": 0
+        },
+        "missed_reversals": 2,
+        "recomputed": 0,
+        "recomputed_fraction": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "estimate": 0.0,
+          "undefined_draws": 0
+        },
+        "residual_disagreements": 27,
+        "residual_fraction": {
+          "ci95": [
+            0.03,
+            0.06333333333333334
+          ],
+          "estimate": 0.045,
+          "undefined_draws": 0
+        },
+        "residual_scans": 21,
+        "reversal_capture": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "estimate": 0.0,
+          "undefined_draws": 1280
+        },
+        "scan_fraction": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "estimate": 0.0,
+          "undefined_draws": 0
+        },
+        "scans_touched": 0
+      },
+      "triage": {
+        "captured_reversals": 2,
+        "disagreement_capture": {
+          "ci95": [
+            0.8709677419354839,
+            1.0
+          ],
+          "estimate": 0.9629629629629629,
+          "undefined_draws": 0
+        },
+        "missed_reversals": 0,
+        "recomputed": 136,
+        "recomputed_fraction": {
+          "ci95": [
+            0.19333333333333333,
+            0.26166666666666666
+          ],
+          "estimate": 0.22666666666666666,
+          "undefined_draws": 0
+        },
+        "residual_disagreements": 1,
+        "residual_fraction": {
+          "ci95": [
+            0.0,
+            0.005
+          ],
+          "estimate": 0.0016666666666666668,
+          "undefined_draws": 0
+        },
+        "residual_scans": 1,
+        "reversal_capture": {
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "estimate": 1.0,
+          "undefined_draws": 1280
+        },
+        "scan_fraction": {
+          "ci95": [
+            0.86,
+            1.0
+          ],
+          "estimate": 0.94,
+          "undefined_draws": 0
+        },
+        "scans_touched": 47
+      }
+    },
+    "equal_organ": {
+      "absolute_shift": {
+        "ci95": [
+          0.006695054389504538,
+          0.008039979020011105
+        ],
+        "estimate": 0.007350859188113497,
+        "undefined_draws": 0
+      },
+      "center": {
+        "ci95": [
+          -0.020784643689076152,
+          0.002428520075552394
+        ],
+        "estimate": -0.009830003466360189,
+        "undefined_draws": 0
+      },
+      "center_a": {
+        "ci95": [
+          0.8134390430152905,
+          0.8302427140567471
+        ],
+        "estimate": 0.8218454314180371,
+        "undefined_draws": 0
+      },
+      "center_b": {
+        "ci95": [
+          0.819180505232774,
+          0.8430957559911633
+        ],
+        "estimate": 0.8316754348843975,
+        "undefined_draws": 0
+      },
+      "center_minus_physical": {
+        "ci95": [
+          -0.0065373708815929426,
+          -0.004629310436056302
+        ],
+        "estimate": -0.005561224380969537,
+        "undefined_draws": 0
+      },
+      "close_rate": {
+        "ci95": [
+          0.0,
+          0.05555555555555555
+        ],
+        "estimate": 0.016666666666666666,
+        "undefined_draws": 0
+      },
+      "defined_organs": {
+        "absolute_shift": 12,
+        "center": 12,
+        "center_a": 12,
+        "center_b": 12,
+        "center_minus_physical": 12,
+        "close_rate": 12,
+        "disagreement_rate": 12,
+        "physical": 12,
+        "physical_a": 12,
+        "physical_b": 12,
+        "strict_rate": 12
+      },
+      "disagreement_rate": {
+        "ci95": [
+          0.03,
+          0.06333333333333334
+        ],
+        "estimate": 0.045000000000000005,
+        "undefined_draws": 0
+      },
+      "physical": {
+        "ci95": [
+          -0.014559654978185926,
+          0.007479042125984167
+        ],
+        "estimate": -0.004268779085390651,
+        "undefined_draws": 0
+      },
+      "physical_a": {
+        "ci95": [
+          0.8115758588231484,
+          0.827568884749104
+        ],
+        "estimate": 0.8196138738994129,
+        "undefined_draws": 0
+      },
+      "physical_b": {
+        "ci95": [
+          0.811798430688047,
+          0.8348389402419683
+        ],
+        "estimate": 0.8238826529848035,
+        "undefined_draws": 0
+      },
+      "strict_rate": {
+        "ci95": [
+          0.0,
+          0.008865248226950355
+        ],
+        "estimate": 0.003472222222222222,
+        "undefined_draws": 0
+      }
+    },
+    "organs": {
+      "aorta": {
+        "absolute_shift": {
+          "ci95": [
+            0.002888496193100029,
+            0.004473748549582391
+          ],
+          "estimate": 0.0036679094871587626,
+          "undefined_draws": 0
+        },
+        "center": {
+          "ci95": [
+            -0.057486997125420165,
+            -0.022117636007350262
+          ],
+          "estimate": -0.04109812349148651,
+          "undefined_draws": 0
+        },
+        "center_a": {
+          "ci95": [
+            0.8563939751751181,
+            0.8776873720464168
+          ],
+          "estimate": 0.8674468595196971,
+          "undefined_draws": 0
+        },
+        "center_b": {
+          "ci95": [
+            0.8908238112007372,
+            0.9221152688307342
+          ],
+          "estimate": 0.9085449830111837,
+          "undefined_draws": 0
+        },
+        "center_minus_physical": {
+          "ci95": [
+            -0.0036070895475282315,
+            -0.0014107996303574122
+          ],
+          "estimate": -0.0025172135009638576,
+          "undefined_draws": 0
+        },
+        "close_rate": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "estimate": 0.0,
+          "undefined_draws": 0
+        },
+        "close_reversals": 0,
+        "close_strict": 8,
+        "disagreement_rate": {
+          "ci95": [
+            0.0,
+            0.06
+          ],
+          "estimate": 0.02,
+          "undefined_draws": 0
+        },
+        "disagreements": 1,
+        "entered_band": 1,
+        "exited_band": 0,
+        "mean_reversal": false,
+        "mean_state_changed": false,
+        "physical": {
+          "ci95": [
+            -0.05465796332567207,
+            -0.019854680312015146
+          ],
+          "estimate": -0.03858090999052267,
+          "undefined_draws": 0
+        },
+        "physical_a": {
+          "ci95": [
+            0.8551789843075811,
+            0.8760742154312562
+          ],
+          "estimate": 0.8660247830301678,
+          "undefined_draws": 0
+        },
+        "physical_b": {
+          "ci95": [
+            0.8871483886753719,
+            0.9180248576009877
+          ],
+          "estimate": 0.9046056930206903,
+          "undefined_draws": 0
+        },
+        "physical_strict": 49,
+        "positive_reference": 50,
+        "raw_sign_flips": 1,
+        "strict_rate": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "estimate": 0.0,
+          "undefined_draws": 0
+        },
+        "strict_reversals": 0
+      },
+      "esophagus": {
+        "absolute_shift": {
+          "ci95": [
+            0.008185219264761743,
+            0.012243834435936872
+          ],
+          "estimate": 0.010113235544413155,
+          "undefined_draws": 0
+        },
+        "center": {
+          "ci95": [
+            -0.06509192819080256,
+            -0.018618214670713663
+          ],
+          "estimate": -0.042836835005350474,
+          "undefined_draws": 0
+        },
+        "center_a": {
+          "ci95": [
+            0.6937902147336987,
+            0.7323102450380533
+          ],
+          "estimate": 0.7127832406748906,
+          "undefined_draws": 0
+        },
+        "center_b": {
+          "ci95": [
+            0.7301180078144391,
+            0.7793683233437524
+          ],
+          "estimate": 0.7556200756802407,
+          "undefined_draws": 0
+        },
+        "center_minus_physical": {
+          "ci95": [
+            -0.006109898646402645,
+            0.0006762035270550397
+          ],
+          "estimate": -0.002695376261971374,
+          "undefined_draws": 0
+        },
+        "close_rate": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "estimate": 0.0,
+          "undefined_draws": 494
+        },
+        "close_reversals": 0,
+        "close_strict": 3,
+        "disagreement_rate": {
+          "ci95": [
+            0.0,
+            0.1
+          ],
+          "estimate": 0.04,
+          "undefined_draws": 0
+        },
+        "disagreements": 2,
+        "entered_band": 1,
+        "exited_band": 1,
+        "mean_reversal": false,
+        "mean_state_changed": false,
+        "physical": {
+          "ci95": [
+            -0.061331976446593585,
+            -0.01710575933792222
+          ],
+          "estimate": -0.040141458743379106,
+          "undefined_draws": 0
+        },
+        "physical_a": {
+          "ci95": [
+            0.6889665384128475,
+            0.72693046371059
+          ],
+          "estimate": 0.7078621929218046,
+          "undefined_draws": 0
+        },
+        "physical_b": {
+          "ci95": [
+            0.7230398978849527,
+            0.7713735089171146
+          ],
+          "estimate": 0.7480036516651835,
+          "undefined_draws": 0
+        },
+        "physical_strict": 48,
+        "positive_reference": 50,
+        "raw_sign_flips": 1,
+        "strict_rate": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "estimate": 0.0,
+          "undefined_draws": 0
+        },
+        "strict_reversals": 0
+      },
+      "gallbladder": {
+        "absolute_shift": {
+          "ci95": [
+            0.005549540219588582,
+            0.008721628961462771
+          ],
+          "estimate": 0.00710689876651534,
+          "undefined_draws": 0
+        },
+        "center": {
+          "ci95": [
+            0.002194076565933567,
+            0.09888056048678431
+          ],
+          "estimate": 0.05120014734775679,
+          "undefined_draws": 0
+        },
+        "center_a": {
+          "ci95": [
+            0.7504049171167918,
+            0.8273100198011721
+          ],
+          "estimate": 0.7935001845671428,
+          "undefined_draws": 0
+        },
+        "center_b": {
+          "ci95": [
+            0.6896380083782384,
+            0.7892896928699399
+          ],
+          "estimate": 0.742300037219386,
+          "undefined_draws": 0
+        },
+        "center_minus_physical": {
+          "ci95": [
+            -0.0066341310060299185,
+            -0.002186544022048734
+          ],
+          "estimate": -0.004452096704472271,
+          "undefined_draws": 0
+        },
+        "close_rate": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "estimate": 0.0,
+          "undefined_draws": 159
+        },
+        "close_reversals": 0,
+        "close_strict": 4,
+        "disagreement_rate": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "estimate": 0.0,
+          "undefined_draws": 0
+        },
+        "disagreements": 0,
+        "entered_band": 0,
+        "exited_band": 0,
+        "mean_reversal": false,
+        "mean_state_changed": false,
+        "physical": {
+          "ci95": [
+            0.007537006514238233,
+            0.10247293069465169
+          ],
+          "estimate": 0.05565224405222904,
+          "undefined_draws": 0
+        },
+        "physical_a": {
+          "ci95": [
+            0.7505789274055652,
+            0.826440386278805
+          ],
+          "estimate": 0.7932828443559055,
+          "undefined_draws": 0
+        },
+        "physical_b": {
+          "ci95": [
+            0.6857688616737162,
+            0.7834482950179882
+          ],
+          "estimate": 0.7376306003036766,
+          "undefined_draws": 0
+        },
+        "physical_strict": 47,
+        "positive_reference": 50,
+        "raw_sign_flips": 3,
+        "strict_rate": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "estimate": 0.0,
+          "undefined_draws": 0
+        },
+        "strict_reversals": 0
+      },
+      "inferior vena cava": {
+        "absolute_shift": {
+          "ci95": [
+            0.0018919017460723828,
+            0.003035504979526111
+          ],
+          "estimate": 0.002432759110127949,
+          "undefined_draws": 0
+        },
+        "center": {
+          "ci95": [
+            -0.0469551333902071,
+            -0.020509303395924956
+          ],
+          "estimate": -0.033619800660978125,
+          "undefined_draws": 0
+        },
+        "center_a": {
+          "ci95": [
+            0.8269756480221366,
+            0.8463032821328522
+          ],
+          "estimate": 0.8365081137648062,
+          "undefined_draws": 0
+        },
+        "center_b": {
+          "ci95": [
+            0.85651881325941,
+            0.883015813219301
+          ],
+          "estimate": 0.8701279144257841,
+          "undefined_draws": 0
+        },
+        "center_minus_physical": {
+          "ci95": [
+            -0.002083675203482213,
+            -0.00042276269325383664
+          ],
+          "estimate": -0.0012527541213209737,
+          "undefined_draws": 0
+        },
+        "close_rate": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "estimate": 0.0,
+          "undefined_draws": 3
+        },
+        "close_reversals": 0,
+        "close_strict": 7,
+        "disagreement_rate": {
+          "ci95": [
+            0.0,
+            0.06
+          ],
+          "estimate": 0.02,
+          "undefined_draws": 0
+        },
+        "disagreements": 1,
+        "entered_band": 0,
+        "exited_band": 1,
+        "mean_reversal": false,
+        "mean_state_changed": false,
+        "physical": {
+          "ci95": [
+            -0.04583925628784097,
+            -0.019096768704342827
+          ],
+          "estimate": -0.03236704653965714,
+          "undefined_draws": 0
+        },
+        "physical_a": {
+          "ci95": [
+            0.8236749754121272,
+            0.8429505523073422
+          ],
+          "estimate": 0.8331323756746921,
+          "undefined_draws": 0
+        },
+        "physical_b": {
+          "ci95": [
+            0.852007116171829,
+            0.8783096304051733
+          ],
+          "estimate": 0.8654994222143495,
+          "undefined_draws": 0
+        },
+        "physical_strict": 46,
+        "positive_reference": 50,
+        "raw_sign_flips": 1,
+        "strict_rate": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "estimate": 0.0,
+          "undefined_draws": 0
+        },
+        "strict_reversals": 0
+      },
+      "left adrenal gland": {
+        "absolute_shift": {
+          "ci95": [
+            0.019259696664628977,
+            0.02596811388582433
+          ],
+          "estimate": 0.02251280889474558,
+          "undefined_draws": 0
+        },
+        "center": {
+          "ci95": [
+            -0.10130457900307181,
+            -0.06521045794116631
+          ],
+          "estimate": -0.08337285524040562,
+          "undefined_draws": 0
+        },
+        "center_a": {
+          "ci95": [
+            0.6626485351219954,
+            0.6971086458281259
+          ],
+          "estimate": 0.6800328425785487,
+          "undefined_draws": 0
+        },
+        "center_b": {
+          "ci95": [
+            0.7391257526069759,
+            0.7855380197722399
+          ],
+          "estimate": 0.7634056978189544,
+          "undefined_draws": 0
+        },
+        "center_minus_physical": {
+          "ci95": [
+            -0.025543018492638073,
+            -0.0181174870481433
+          ],
+          "estimate": -0.021805923580992474,
+          "undefined_draws": 0
+        },
+        "close_rate": {
+          "ci95": [
+            0.0,
+            0.6666666666666666
+          ],
+          "estimate": 0.2,
+          "undefined_draws": 56
+        },
+        "close_reversals": 1,
+        "close_strict": 5,
+        "disagreement_rate": {
+          "ci95": [
+            0.04,
+            0.22
+          ],
+          "estimate": 0.12,
+          "undefined_draws": 0
+        },
+        "disagreements": 6,
+        "entered_band": 2,
+        "exited_band": 2,
+        "mean_reversal": false,
+        "mean_state_changed": false,
+        "physical": {
+          "ci95": [
+            -0.0783016628340887,
+            -0.04454509084825096
+          ],
+          "estimate": -0.06156693165941314,
+          "undefined_draws": 0
+        },
+        "physical_a": {
+          "ci95": [
+            0.6620752143199888,
+            0.693718471212502
+          ],
+          "estimate": 0.6780377084129532,
+          "undefined_draws": 0
+        },
+        "physical_b": {
+          "ci95": [
+            0.7162255003024901,
+            0.7603950573208687
+          ],
+          "estimate": 0.7396046400723665,
+          "undefined_draws": 0
+        },
+        "physical_strict": 48,
+        "positive_reference": 50,
+        "raw_sign_flips": 5,
+        "strict_rate": {
+          "ci95": [
+            0.0,
+            0.10638297872340426
+          ],
+          "estimate": 0.041666666666666664,
+          "undefined_draws": 0
+        },
+        "strict_reversals": 2
+      },
+      "left kidney": {
+        "absolute_shift": {
+          "ci95": [
+            0.0023467290633453707,
+            0.0036233630940418838
+          ],
+          "estimate": 0.0029742219402520962,
+          "undefined_draws": 0
+        },
+        "center": {
+          "ci95": [
+            0.02061510210050163,
+            0.0721702822906981
+          ],
+          "estimate": 0.044805952155326886,
+          "undefined_draws": 0
+        },
+        "center_a": {
+          "ci95": [
+            0.8815567999841492,
+            0.9052419750496372
+          ],
+          "estimate": 0.8942376686992539,
+          "undefined_draws": 0
+        },
+        "center_b": {
+          "ci95": [
+            0.8123076006380202,
+            0.881475000250803
+          ],
+          "estimate": 0.849431716543927,
+          "undefined_draws": 0
+        },
+        "center_minus_physical": {
+          "ci95": [
+            -0.0032802013382109084,
+            -0.001727439532652198
+          ],
+          "estimate": -0.0024936456010052266,
+          "undefined_draws": 0
+        },
+        "close_rate": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "estimate": 0.0,
+          "undefined_draws": 0
+        },
+        "close_reversals": 0,
+        "close_strict": 15,
+        "disagreement_rate": {
+          "ci95": [
+            0.0,
+            0.14
+          ],
+          "estimate": 0.06,
+          "undefined_draws": 0
+        },
+        "disagreements": 3,
+        "entered_band": 1,
+        "exited_band": 2,
+        "mean_reversal": false,
+        "mean_state_changed": false,
+        "physical": {
+          "ci95": [
+            0.02351663510685719,
+            0.0743764127779708
+          ],
+          "estimate": 0.04729959775633213,
+          "undefined_draws": 0
+        },
+        "physical_a": {
+          "ci95": [
+            0.8792751923777009,
+            0.9027848601440216
+          ],
+          "estimate": 0.8918801784907499,
+          "undefined_draws": 0
+        },
+        "physical_b": {
+          "ci95": [
+            0.807684678911994,
+            0.8763164788907073
+          ],
+          "estimate": 0.8445805807344177,
+          "undefined_draws": 0
+        },
+        "physical_strict": 47,
+        "positive_reference": 50,
+        "raw_sign_flips": 1,
+        "strict_rate": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "estimate": 0.0,
+          "undefined_draws": 0
+        },
+        "strict_reversals": 0
+      },
+      "liver": {
+        "absolute_shift": {
+          "ci95": [
+            0.00264474808251545,
+            0.0034036662774380713
+          ],
+          "estimate": 0.003030191662682844,
+          "undefined_draws": 0
+        },
+        "center": {
+          "ci95": [
+            -0.021837004742645633,
+            -0.015386525531412468
+          ],
+          "estimate": -0.018677147118286577,
+          "undefined_draws": 0
+        },
+        "center_a": {
+          "ci95": [
+            0.9433471878481922,
+            0.9498931930869414
+          ],
+          "estimate": 0.946572942528135,
+          "undefined_draws": 0
+        },
+        "center_b": {
+          "ci95": [
+            0.9628465480393461,
+            0.967464315110135
+          ],
+          "estimate": 0.9652500896464217,
+          "undefined_draws": 0
+        },
+        "center_minus_physical": {
+          "ci95": [
+            -0.0034036662774380713,
+            -0.00264474808251545
+          ],
+          "estimate": -0.003030191662682844,
+          "undefined_draws": 0
+        },
+        "close_rate": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "estimate": 0.0,
+          "undefined_draws": 0
+        },
+        "close_reversals": 0,
+        "close_strict": 27,
+        "disagreement_rate": {
+          "ci95": [
+            0.0,
+            0.1
+          ],
+          "estimate": 0.04,
+          "undefined_draws": 0
+        },
+        "disagreements": 2,
+        "entered_band": 0,
+        "exited_band": 2,
+        "mean_reversal": false,
+        "mean_state_changed": false,
+        "physical": {
+          "ci95": [
+            -0.018708121433535552,
+            -0.0124903126210627
+          ],
+          "estimate": -0.015646955455603732,
+          "undefined_draws": 0
+        },
+        "physical_a": {
+          "ci95": [
+            0.9433584849749226,
+            0.9496762888112625
+          ],
+          "estimate": 0.9464686746140064,
+          "undefined_draws": 0
+        },
+        "physical_b": {
+          "ci95": [
+            0.9597140531358199,
+            0.9643670159714686
+          ],
+          "estimate": 0.9621156300696098,
+          "undefined_draws": 0
+        },
+        "physical_strict": 44,
+        "positive_reference": 50,
+        "raw_sign_flips": 1,
+        "strict_rate": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "estimate": 0.0,
+          "undefined_draws": 0
+        },
+        "strict_reversals": 0
+      },
+      "pancreas": {
+        "absolute_shift": {
+          "ci95": [
+            0.0030291922294698186,
+            0.004953499769806703
+          ],
+          "estimate": 0.003924253556641548,
+          "undefined_draws": 0
+        },
+        "center": {
+          "ci95": [
+            0.0739674764595702,
+            0.11495105100526445
+          ],
+          "estimate": 0.09428721952160489,
+          "undefined_draws": 0
+        },
+        "center_a": {
+          "ci95": [
+            0.7806030801493944,
+            0.8155528590763876
+          ],
+          "estimate": 0.7988661977812164,
+          "undefined_draws": 0
+        },
+        "center_b": {
+          "ci95": [
+            0.6772072759708659,
+            0.7305084950917228
+          ],
+          "estimate": 0.7045789782596112,
+          "undefined_draws": 0
+        },
+        "center_minus_physical": {
+          "ci95": [
+            -0.0017881027329177104,
+            0.0010773901949226216
+          ],
+          "estimate": -0.00034055797395494915,
+          "undefined_draws": 0
+        },
+        "close_rate": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "estimate": 0.0,
+          "undefined_draws": 465
+        },
+        "close_reversals": 0,
+        "close_strict": 3,
+        "disagreement_rate": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "estimate": 0.0,
+          "undefined_draws": 0
+        },
+        "disagreements": 0,
+        "entered_band": 0,
+        "exited_band": 0,
+        "mean_reversal": false,
+        "mean_state_changed": false,
+        "physical": {
+          "ci95": [
+            0.07457845828470669,
+            0.11507366211581604
+          ],
+          "estimate": 0.09462777749555987,
+          "undefined_draws": 0
+        },
+        "physical_a": {
+          "ci95": [
+            0.7779762532744576,
+            0.8119183884116532
+          ],
+          "estimate": 0.7957687203842337,
+          "undefined_draws": 0
+        },
+        "physical_b": {
+          "ci95": [
+            0.6744014632999908,
+            0.7267400470958617
+          ],
+          "estimate": 0.7011409428886737,
+          "undefined_draws": 0
+        },
+        "physical_strict": 47,
+        "positive_reference": 50,
+        "raw_sign_flips": 1,
+        "strict_rate": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "estimate": 0.0,
+          "undefined_draws": 0
+        },
+        "strict_reversals": 0
+      },
+      "right adrenal gland": {
+        "absolute_shift": {
+          "ci95": [
+            0.015215801999262986,
+            0.022382214103681002
+          ],
+          "estimate": 0.018710868339879515,
+          "undefined_draws": 0
+        },
+        "center": {
+          "ci95": [
+            -0.18104281840911682,
+            -0.08437126702154947
+          ],
+          "estimate": -0.13673505974110822,
+          "undefined_draws": 0
+        },
+        "center_a": {
+          "ci95": [
+            0.5656186969083886,
+            0.6243928268199872
+          ],
+          "estimate": 0.5949217911224569,
+          "undefined_draws": 0
+        },
+        "center_b": {
+          "ci95": [
+            0.6838256299538257,
+            0.7728898001162847
+          ],
+          "estimate": 0.7316568508635649,
+          "undefined_draws": 0
+        },
+        "center_minus_physical": {
+          "ci95": [
+            -0.01970195125305852,
+            -0.010367620525213547
+          ],
+          "estimate": -0.01511957012225159,
+          "undefined_draws": 0
+        },
+        "close_rate": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "estimate": 0.0,
+          "undefined_draws": 3624
+        },
+        "close_reversals": 0,
+        "close_strict": 1,
+        "disagreement_rate": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "estimate": 0.0,
+          "undefined_draws": 0
+        },
+        "disagreements": 0,
+        "entered_band": 0,
+        "exited_band": 0,
+        "mean_reversal": false,
+        "mean_state_changed": false,
+        "physical": {
+          "ci95": [
+            -0.1646704903945444,
+            -0.07084605366613196
+          ],
+          "estimate": -0.12161548961885664,
+          "undefined_draws": 0
+        },
+        "physical_a": {
+          "ci95": [
+            0.563403436089158,
+            0.6194022257074782
+          ],
+          "estimate": 0.5913163808284233,
+          "undefined_draws": 0
+        },
+        "physical_b": {
+          "ci95": [
+            0.6661336161830934,
+            0.7527924903894913
+          ],
+          "estimate": 0.7129318704472797,
+          "undefined_draws": 0
+        },
+        "physical_strict": 50,
+        "positive_reference": 50,
+        "raw_sign_flips": 0,
+        "strict_rate": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "estimate": 0.0,
+          "undefined_draws": 0
+        },
+        "strict_reversals": 0
+      },
+      "right kidney": {
+        "absolute_shift": {
+          "ci95": [
+            0.004166544669193091,
+            0.005711977573494406
+          ],
+          "estimate": 0.004921650069072413,
+          "undefined_draws": 0
+        },
+        "center": {
+          "ci95": [
+            -0.033733954740971885,
+            -0.009719422734330433
+          ],
+          "estimate": -0.022520138667310355,
+          "undefined_draws": 0
+        },
+        "center_a": {
+          "ci95": [
+            0.855429922629298,
+            0.8920190868841706
+          ],
+          "estimate": 0.8765788671812744,
+          "undefined_draws": 0
+        },
+        "center_b": {
+          "ci95": [
+            0.8685220103667247,
+            0.9206210433452543
+          ],
+          "estimate": 0.8990990058485848,
+          "undefined_draws": 0
+        },
+        "center_minus_physical": {
+          "ci95": [
+            -0.005665993646627349,
+            -0.004030372936819499
+          ],
+          "estimate": -0.004837471424495184,
+          "undefined_draws": 0
+        },
+        "close_rate": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "estimate": 0.0,
+          "undefined_draws": 4
+        },
+        "close_reversals": 0,
+        "close_strict": 7,
+        "disagreement_rate": {
+          "ci95": [
+            0.0,
+            0.14
+          ],
+          "estimate": 0.06,
+          "undefined_draws": 0
+        },
+        "disagreements": 3,
+        "entered_band": 0,
+        "exited_band": 3,
+        "mean_reversal": false,
+        "mean_state_changed": false,
+        "physical": {
+          "ci95": [
+            -0.028316565740110076,
+            -0.005328231681379519
+          ],
+          "estimate": -0.017682667242815173,
+          "undefined_draws": 0
+        },
+        "physical_a": {
+          "ci95": [
+            0.8550451717080542,
+            0.8914524557075678
+          ],
+          "estimate": 0.8761345833502091,
+          "undefined_draws": 0
+        },
+        "physical_b": {
+          "ci95": [
+            0.8635936297085608,
+            0.9151375472537936
+          ],
+          "estimate": 0.8938172505930241,
+          "undefined_draws": 0
+        },
+        "physical_strict": 47,
+        "positive_reference": 50,
+        "raw_sign_flips": 0,
+        "strict_rate": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "estimate": 0.0,
+          "undefined_draws": 0
+        },
+        "strict_reversals": 0
+      },
+      "spleen": {
+        "absolute_shift": {
+          "ci95": [
+            0.0033570130376428123,
+            0.005257718908757684
+          ],
+          "estimate": 0.004258889296197593,
+          "undefined_draws": 0
+        },
+        "center": {
+          "ci95": [
+            -0.0128713756231656,
+            0.004085800918242541
+          ],
+          "estimate": -0.005001874031517511,
+          "undefined_draws": 0
+        },
+        "center_a": {
+          "ci95": [
+            0.9400422208581848,
+            0.9478381724710919
+          ],
+          "estimate": 0.9440644031435607,
+          "undefined_draws": 0
+        },
+        "center_b": {
+          "ci95": [
+            0.9389834230782094,
+            0.9576974356900347
+          ],
+          "estimate": 0.9490662771750783,
+          "undefined_draws": 0
+        },
+        "center_minus_physical": {
+          "ci95": [
+            -0.005163680717170614,
+            -0.003163712054737745
+          ],
+          "estimate": -0.0041235930994171196,
+          "undefined_draws": 0
+        },
+        "close_rate": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "estimate": 0.0,
+          "undefined_draws": 0
+        },
+        "close_reversals": 0,
+        "close_strict": 25,
+        "disagreement_rate": {
+          "ci95": [
+            0.04,
+            0.22
+          ],
+          "estimate": 0.12,
+          "undefined_draws": 0
+        },
+        "disagreements": 6,
+        "entered_band": 3,
+        "exited_band": 3,
+        "mean_reversal": false,
+        "mean_state_changed": true,
+        "physical": {
+          "ci95": [
+            -0.008745128063151903,
+            0.008275171468109023
+          ],
+          "estimate": -0.0008782809321003904,
+          "undefined_draws": 0
+        },
+        "physical_a": {
+          "ci95": [
+            0.9358383739685997,
+            0.9443221874859793
+          ],
+          "estimate": 0.9402143418411504,
+          "undefined_draws": 0
+        },
+        "physical_b": {
+          "ci95": [
+            0.9301219468685039,
+            0.9502987281743354
+          ],
+          "estimate": 0.9410926227732505,
+          "undefined_draws": 0
+        },
+        "physical_strict": 44,
+        "positive_reference": 50,
+        "raw_sign_flips": 3,
+        "strict_rate": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "estimate": 0.0,
+          "undefined_draws": 0
+        },
+        "strict_reversals": 0
+      },
+      "stomach": {
+        "absolute_shift": {
+          "ci95": [
+            0.0037493352051626693,
+            0.005434020287017753
+          ],
+          "estimate": 0.0045566235896751725,
+          "undefined_draws": 0
+        },
+        "center": {
+          "ci95": [
+            0.05435154461378917,
+            0.09916035917364432
+          ],
+          "estimate": 0.07560847333543257,
+          "undefined_draws": 0
+        },
+        "center_a": {
+          "ci95": [
+            0.9106926164679979,
+            0.9221440667132028
+          ],
+          "estimate": 0.9166320654554648,
+          "undefined_draws": 0
+        },
+        "center_b": {
+          "ci95": [
+            0.816811943787172,
+            0.8629098553562076
+          ],
+          "estimate": 0.8410235921200327,
+          "undefined_draws": 0
+        },
+        "center_minus_physical": {
+          "ci95": [
+            -0.005092032763703547,
+            -0.0030688728602575595
+          ],
+          "estimate": -0.004066298518106577,
+          "undefined_draws": 0
+        },
+        "close_rate": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "estimate": 0.0,
+          "undefined_draws": 16
+        },
+        "close_reversals": 0,
+        "close_strict": 6,
+        "disagreement_rate": {
+          "ci95": [
+            0.0,
+            0.14
+          ],
+          "estimate": 0.06,
+          "undefined_draws": 0
+        },
+        "disagreements": 3,
+        "entered_band": 0,
+        "exited_band": 3,
+        "mean_reversal": false,
+        "mean_state_changed": false,
+        "physical": {
+          "ci95": [
+            0.0586457377716299,
+            0.10286127172141221
+          ],
+          "estimate": 0.07967477185353915,
+          "undefined_draws": 0
+        },
+        "physical_a": {
+          "ci95": [
+            0.9092756859542923,
+            0.9207947631275408
+          ],
+          "estimate": 0.915243702888659,
+          "undefined_draws": 0
+        },
+        "physical_b": {
+          "ci95": [
+            0.811744822075324,
+            0.8572400782890169
+          ],
+          "estimate": 0.83556893103512,
+          "undefined_draws": 0
+        },
+        "physical_strict": 47,
+        "positive_reference": 50,
+        "raw_sign_flips": 0,
+        "strict_rate": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "estimate": 0.0,
+          "undefined_draws": 0
+        },
+        "strict_reversals": 0
+      }
+    },
+    "pooled": {
+      "absolute_shift": {
+        "ci95": [
+          0.006695054389504538,
+          0.008039979020011105
+        ],
+        "estimate": 0.007350859188113497,
+        "undefined_draws": 0
+      },
+      "center": {
+        "ci95": [
+          -0.020784643689076152,
+          0.002428520075552398
+        ],
+        "estimate": -0.009830003466360189,
+        "undefined_draws": 0
+      },
+      "center_a": {
+        "ci95": [
+          0.8134390430152905,
+          0.830242714056747
+        ],
+        "estimate": 0.8218454314180372,
+        "undefined_draws": 0
+      },
+      "center_b": {
+        "ci95": [
+          0.8191805052327742,
+          0.8430957559911634
+        ],
+        "estimate": 0.8316754348843974,
+        "undefined_draws": 0
+      },
+      "center_minus_physical": {
+        "ci95": [
+          -0.006537370881592941,
+          -0.004629310436056302
+        ],
+        "estimate": -0.005561224380969536,
+        "undefined_draws": 0
+      },
+      "close_rate": {
+        "ci95": [
+          0.0,
+          0.030927835051546393
+        ],
+        "estimate": 0.009009009009009009,
+        "undefined_draws": 0
+      },
+      "close_reversals": 1,
+      "close_strict": 111,
+      "disagreement_rate": {
+        "ci95": [
+          0.03,
+          0.06333333333333334
+        ],
+        "estimate": 0.045,
+        "undefined_draws": 0
+      },
+      "disagreements": 27,
+      "entered_band": 8,
+      "exited_band": 17,
+      "physical": {
+        "ci95": [
+          -0.014559654978185923,
+          0.007479042125984165
+        ],
+        "estimate": -0.0042687790853906515,
+        "undefined_draws": 0
+      },
+      "physical_a": {
+        "ci95": [
+          0.8115758588231484,
+          0.827568884749104
+        ],
+        "estimate": 0.8196138738994129,
+        "undefined_draws": 0
+      },
+      "physical_b": {
+        "ci95": [
+          0.8117984306880469,
+          0.8348389402419683
+        ],
+        "estimate": 0.8238826529848035,
+        "undefined_draws": 0
+      },
+      "physical_strict": 564,
+      "positive_reference": 600,
+      "raw_sign_flips": 17,
+      "strict_rate": {
+        "ci95": [
+          0.0,
+          0.008880994671403197
+        ],
+        "estimate": 0.0035460992907801418,
+        "undefined_draws": 0
+      },
+      "strict_reversals": 2
+    },
+    "reversed_organ_means": []
+  },
+  "native": {
+    "adrenal_pooled": {
+      "absolute_shift": {
+        "ci95": [
+          0.018035623051914747,
+          0.023325698613621125
+        ],
+        "estimate": 0.02061183861731255,
+        "undefined_draws": 0
+      },
+      "center": {
+        "ci95": [
+          -0.13768735881369545,
+          -0.07773758550041918
+        ],
+        "estimate": -0.11005395749075692,
+        "undefined_draws": 0
+      },
+      "center_a": {
+        "ci95": [
+          0.6160298304578418,
+          0.6591707419791868
+        ],
+        "estimate": 0.6374773168505028,
+        "undefined_draws": 0
+      },
+      "center_b": {
+        "ci95": [
+          0.7150798524005474,
+          0.7757953813737468
+        ],
+        "estimate": 0.7475312743412595,
+        "undefined_draws": 0
+      },
+      "center_minus_physical": {
+        "ci95": [
+          -0.021788461666153013,
+          -0.015135559945771603
+        ],
+        "estimate": -0.018462746851622032,
+        "undefined_draws": 0
+      },
+      "close_rate": {
+        "ci95": [
+          0.0,
+          0.5
+        ],
+        "estimate": 0.16666666666666666,
+        "undefined_draws": 16
+      },
+      "close_reversals": 1,
+      "close_strict": 6,
+      "disagreement_rate": {
+        "ci95": [
+          0.02,
+          0.11
+        ],
+        "estimate": 0.06,
+        "undefined_draws": 0
+      },
+      "disagreements": 6,
+      "entered_band": 2,
+      "exited_band": 2,
+      "physical": {
+        "ci95": [
+          -0.11782224479409233,
+          -0.06057152337549161
+        ],
+        "estimate": -0.09159121063913489,
+        "undefined_draws": 0
+      },
+      "physical_a": {
+        "ci95": [
+          0.6145134169904986,
+          0.6548312519693537
+        ],
+        "estimate": 0.6346770446206882,
+        "undefined_draws": 0
+      },
+      "physical_b": {
+        "ci95": [
+          0.6952755922909055,
+          0.7529396243675965
+        ],
+        "estimate": 0.7262682552598231,
+        "undefined_draws": 0
+      },
+      "physical_strict": 98,
+      "positive_reference": 100,
+      "raw_sign_flips": 5,
+      "strict_rate": {
+        "ci95": [
+          0.0,
+          0.05154639175257732
+        ],
+        "estimate": 0.02040816326530612,
+        "undefined_draws": 0
+      },
+      "strict_reversals": 2
+    },
+    "changed_organ_states": [],
+    "decisions": {
+      "always": {
+        "captured_reversals": 2,
+        "disagreement_capture": {
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "estimate": 1.0,
+          "undefined_draws": 0
+        },
+        "missed_reversals": 0,
+        "recomputed": 600,
+        "recomputed_fraction": {
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "estimate": 1.0,
+          "undefined_draws": 0
+        },
+        "residual_disagreements": 0,
+        "residual_fraction": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "estimate": 0.0,
+          "undefined_draws": 0
+        },
+        "residual_scans": 0,
+        "reversal_capture": {
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "estimate": 1.0,
+          "undefined_draws": 1280
+        },
+        "scan_fraction": {
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "estimate": 1.0,
+          "undefined_draws": 0
+        },
+        "scans_touched": 50
+      },
+      "never": {
+        "captured_reversals": 0,
+        "disagreement_capture": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "estimate": 0.0,
+          "undefined_draws": 0
+        },
+        "missed_reversals": 2,
+        "recomputed": 0,
+        "recomputed_fraction": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "estimate": 0.0,
+          "undefined_draws": 0
+        },
+        "residual_disagreements": 26,
+        "residual_fraction": {
+          "ci95": [
+            0.028333333333333332,
+            0.06166666666666667
+          ],
+          "estimate": 0.043333333333333335,
+          "undefined_draws": 0
+        },
+        "residual_scans": 20,
+        "reversal_capture": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "estimate": 0.0,
+          "undefined_draws": 1280
+        },
+        "scan_fraction": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "estimate": 0.0,
+          "undefined_draws": 0
+        },
+        "scans_touched": 0
+      },
+      "triage": {
+        "captured_reversals": 2,
+        "disagreement_capture": {
+          "ci95": [
+            0.8666666666666667,
+            1.0
+          ],
+          "estimate": 0.9615384615384616,
+          "undefined_draws": 0
+        },
+        "missed_reversals": 0,
+        "recomputed": 136,
+        "recomputed_fraction": {
+          "ci95": [
+            0.19333333333333333,
+            0.26166666666666666
+          ],
+          "estimate": 0.22666666666666666,
+          "undefined_draws": 0
+        },
+        "residual_disagreements": 1,
+        "residual_fraction": {
+          "ci95": [
+            0.0,
+            0.005
+          ],
+          "estimate": 0.0016666666666666668,
+          "undefined_draws": 0
+        },
+        "residual_scans": 1,
+        "reversal_capture": {
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "estimate": 1.0,
+          "undefined_draws": 1280
+        },
+        "scan_fraction": {
+          "ci95": [
+            0.86,
+            1.0
+          ],
+          "estimate": 0.94,
+          "undefined_draws": 0
+        },
+        "scans_touched": 47
+      }
+    },
+    "equal_organ": {
+      "absolute_shift": {
+        "ci95": [
+          0.006674925306844174,
+          0.008016199844723562
+        ],
+        "estimate": 0.007329989429552063,
+        "undefined_draws": 0
+      },
+      "center": {
+        "ci95": [
+          -0.020759942482976638,
+          0.0024515251156473415
+        ],
+        "estimate": -0.009802941897027819,
+        "undefined_draws": 0
+      },
+      "center_a": {
+        "ci95": [
+          0.8134390430152905,
+          0.8302427140567471
+        ],
+        "estimate": 0.8218454314180371,
+        "undefined_draws": 0
+      },
+      "center_b": {
+        "ci95": [
+          0.8191494149936407,
+          0.8430748236689858
+        ],
+        "estimate": 0.8316483733150651,
+        "undefined_draws": 0
+      },
+      "center_minus_physical": {
+        "ci95": [
+          -0.006515031333321342,
+          -0.0046057774565069366
+        ],
+        "estimate": -0.005534162811637169,
+        "undefined_draws": 0
+      },
+      "close_rate": {
+        "ci95": [
+          0.0,
+          0.05555555555555555
+        ],
+        "estimate": 0.016666666666666666,
+        "undefined_draws": 0
+      },
+      "defined_organs": {
+        "absolute_shift": 12,
+        "center": 12,
+        "center_a": 12,
+        "center_b": 12,
+        "center_minus_physical": 12,
+        "close_rate": 12,
+        "disagreement_rate": 12,
+        "physical": 12,
+        "physical_a": 12,
+        "physical_b": 12,
+        "strict_rate": 12
+      },
+      "disagreement_rate": {
+        "ci95": [
+          0.028333333333333332,
+          0.06166666666666667
+        ],
+        "estimate": 0.043333333333333335,
+        "undefined_draws": 0
+      },
+      "physical": {
+        "ci95": [
+          -0.014559654978185926,
+          0.007479042125984167
+        ],
+        "estimate": -0.004268779085390651,
+        "undefined_draws": 0
+      },
+      "physical_a": {
+        "ci95": [
+          0.8115758588231484,
+          0.827568884749104
+        ],
+        "estimate": 0.8196138738994129,
+        "undefined_draws": 0
+      },
+      "physical_b": {
+        "ci95": [
+          0.811798430688047,
+          0.8348389402419683
+        ],
+        "estimate": 0.8238826529848035,
+        "undefined_draws": 0
+      },
+      "strict_rate": {
+        "ci95": [
+          0.0,
+          0.008865248226950355
+        ],
+        "estimate": 0.003472222222222222,
+        "undefined_draws": 0
+      }
+    },
+    "organs": {
+      "aorta": {
+        "absolute_shift": {
+          "ci95": [
+            0.002888496193100029,
+            0.004473748549582391
+          ],
+          "estimate": 0.0036679094871587626,
+          "undefined_draws": 0
+        },
+        "center": {
+          "ci95": [
+            -0.057486997125420165,
+            -0.022117636007350262
+          ],
+          "estimate": -0.04109812349148651,
+          "undefined_draws": 0
+        },
+        "center_a": {
+          "ci95": [
+            0.8563939751751181,
+            0.8776873720464168
+          ],
+          "estimate": 0.8674468595196971,
+          "undefined_draws": 0
+        },
+        "center_b": {
+          "ci95": [
+            0.8908238112007372,
+            0.9221152688307342
+          ],
+          "estimate": 0.9085449830111837,
+          "undefined_draws": 0
+        },
+        "center_minus_physical": {
+          "ci95": [
+            -0.0036070895475282315,
+            -0.0014107996303574122
+          ],
+          "estimate": -0.0025172135009638576,
+          "undefined_draws": 0
+        },
+        "close_rate": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "estimate": 0.0,
+          "undefined_draws": 0
+        },
+        "close_reversals": 0,
+        "close_strict": 8,
+        "disagreement_rate": {
+          "ci95": [
+            0.0,
+            0.06
+          ],
+          "estimate": 0.02,
+          "undefined_draws": 0
+        },
+        "disagreements": 1,
+        "entered_band": 1,
+        "exited_band": 0,
+        "mean_reversal": false,
+        "mean_state_changed": false,
+        "physical": {
+          "ci95": [
+            -0.05465796332567207,
+            -0.019854680312015146
+          ],
+          "estimate": -0.03858090999052267,
+          "undefined_draws": 0
+        },
+        "physical_a": {
+          "ci95": [
+            0.8551789843075811,
+            0.8760742154312562
+          ],
+          "estimate": 0.8660247830301678,
+          "undefined_draws": 0
+        },
+        "physical_b": {
+          "ci95": [
+            0.8871483886753719,
+            0.9180248576009877
+          ],
+          "estimate": 0.9046056930206903,
+          "undefined_draws": 0
+        },
+        "physical_strict": 49,
+        "positive_reference": 50,
+        "raw_sign_flips": 1,
+        "strict_rate": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "estimate": 0.0,
+          "undefined_draws": 0
+        },
+        "strict_reversals": 0
+      },
+      "esophagus": {
+        "absolute_shift": {
+          "ci95": [
+            0.008185219264761743,
+            0.012243834435936872
+          ],
+          "estimate": 0.010113235544413155,
+          "undefined_draws": 0
+        },
+        "center": {
+          "ci95": [
+            -0.06509192819080256,
+            -0.018618214670713663
+          ],
+          "estimate": -0.042836835005350474,
+          "undefined_draws": 0
+        },
+        "center_a": {
+          "ci95": [
+            0.6937902147336987,
+            0.7323102450380533
+          ],
+          "estimate": 0.7127832406748906,
+          "undefined_draws": 0
+        },
+        "center_b": {
+          "ci95": [
+            0.7301180078144391,
+            0.7793683233437524
+          ],
+          "estimate": 0.7556200756802407,
+          "undefined_draws": 0
+        },
+        "center_minus_physical": {
+          "ci95": [
+            -0.006109898646402645,
+            0.0006762035270550397
+          ],
+          "estimate": -0.002695376261971374,
+          "undefined_draws": 0
+        },
+        "close_rate": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "estimate": 0.0,
+          "undefined_draws": 494
+        },
+        "close_reversals": 0,
+        "close_strict": 3,
+        "disagreement_rate": {
+          "ci95": [
+            0.0,
+            0.1
+          ],
+          "estimate": 0.04,
+          "undefined_draws": 0
+        },
+        "disagreements": 2,
+        "entered_band": 1,
+        "exited_band": 1,
+        "mean_reversal": false,
+        "mean_state_changed": false,
+        "physical": {
+          "ci95": [
+            -0.061331976446593585,
+            -0.01710575933792222
+          ],
+          "estimate": -0.040141458743379106,
+          "undefined_draws": 0
+        },
+        "physical_a": {
+          "ci95": [
+            0.6889665384128475,
+            0.72693046371059
+          ],
+          "estimate": 0.7078621929218046,
+          "undefined_draws": 0
+        },
+        "physical_b": {
+          "ci95": [
+            0.7230398978849527,
+            0.7713735089171146
+          ],
+          "estimate": 0.7480036516651835,
+          "undefined_draws": 0
+        },
+        "physical_strict": 48,
+        "positive_reference": 50,
+        "raw_sign_flips": 1,
+        "strict_rate": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "estimate": 0.0,
+          "undefined_draws": 0
+        },
+        "strict_reversals": 0
+      },
+      "gallbladder": {
+        "absolute_shift": {
+          "ci95": [
+            0.005549540219588582,
+            0.008721628961462771
+          ],
+          "estimate": 0.00710689876651534,
+          "undefined_draws": 0
+        },
+        "center": {
+          "ci95": [
+            0.002194076565933567,
+            0.09888056048678431
+          ],
+          "estimate": 0.05120014734775679,
+          "undefined_draws": 0
+        },
+        "center_a": {
+          "ci95": [
+            0.7504049171167918,
+            0.8273100198011721
+          ],
+          "estimate": 0.7935001845671428,
+          "undefined_draws": 0
+        },
+        "center_b": {
+          "ci95": [
+            0.6896380083782384,
+            0.7892896928699399
+          ],
+          "estimate": 0.742300037219386,
+          "undefined_draws": 0
+        },
+        "center_minus_physical": {
+          "ci95": [
+            -0.0066341310060299185,
+            -0.002186544022048734
+          ],
+          "estimate": -0.004452096704472271,
+          "undefined_draws": 0
+        },
+        "close_rate": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "estimate": 0.0,
+          "undefined_draws": 159
+        },
+        "close_reversals": 0,
+        "close_strict": 4,
+        "disagreement_rate": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "estimate": 0.0,
+          "undefined_draws": 0
+        },
+        "disagreements": 0,
+        "entered_band": 0,
+        "exited_band": 0,
+        "mean_reversal": false,
+        "mean_state_changed": false,
+        "physical": {
+          "ci95": [
+            0.007537006514238233,
+            0.10247293069465169
+          ],
+          "estimate": 0.05565224405222904,
+          "undefined_draws": 0
+        },
+        "physical_a": {
+          "ci95": [
+            0.7505789274055652,
+            0.826440386278805
+          ],
+          "estimate": 0.7932828443559055,
+          "undefined_draws": 0
+        },
+        "physical_b": {
+          "ci95": [
+            0.6857688616737162,
+            0.7834482950179882
+          ],
+          "estimate": 0.7376306003036766,
+          "undefined_draws": 0
+        },
+        "physical_strict": 47,
+        "positive_reference": 50,
+        "raw_sign_flips": 3,
+        "strict_rate": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "estimate": 0.0,
+          "undefined_draws": 0
+        },
+        "strict_reversals": 0
+      },
+      "inferior vena cava": {
+        "absolute_shift": {
+          "ci95": [
+            0.0018919017460723828,
+            0.003035504979526111
+          ],
+          "estimate": 0.002432759110127949,
+          "undefined_draws": 0
+        },
+        "center": {
+          "ci95": [
+            -0.0469551333902071,
+            -0.020509303395924956
+          ],
+          "estimate": -0.033619800660978125,
+          "undefined_draws": 0
+        },
+        "center_a": {
+          "ci95": [
+            0.8269756480221366,
+            0.8463032821328522
+          ],
+          "estimate": 0.8365081137648062,
+          "undefined_draws": 0
+        },
+        "center_b": {
+          "ci95": [
+            0.85651881325941,
+            0.883015813219301
+          ],
+          "estimate": 0.8701279144257841,
+          "undefined_draws": 0
+        },
+        "center_minus_physical": {
+          "ci95": [
+            -0.002083675203482213,
+            -0.00042276269325383664
+          ],
+          "estimate": -0.0012527541213209737,
+          "undefined_draws": 0
+        },
+        "close_rate": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "estimate": 0.0,
+          "undefined_draws": 3
+        },
+        "close_reversals": 0,
+        "close_strict": 7,
+        "disagreement_rate": {
+          "ci95": [
+            0.0,
+            0.06
+          ],
+          "estimate": 0.02,
+          "undefined_draws": 0
+        },
+        "disagreements": 1,
+        "entered_band": 0,
+        "exited_band": 1,
+        "mean_reversal": false,
+        "mean_state_changed": false,
+        "physical": {
+          "ci95": [
+            -0.04583925628784097,
+            -0.019096768704342827
+          ],
+          "estimate": -0.03236704653965714,
+          "undefined_draws": 0
+        },
+        "physical_a": {
+          "ci95": [
+            0.8236749754121272,
+            0.8429505523073422
+          ],
+          "estimate": 0.8331323756746921,
+          "undefined_draws": 0
+        },
+        "physical_b": {
+          "ci95": [
+            0.852007116171829,
+            0.8783096304051733
+          ],
+          "estimate": 0.8654994222143495,
+          "undefined_draws": 0
+        },
+        "physical_strict": 46,
+        "positive_reference": 50,
+        "raw_sign_flips": 1,
+        "strict_rate": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "estimate": 0.0,
+          "undefined_draws": 0
+        },
+        "strict_reversals": 0
+      },
+      "left adrenal gland": {
+        "absolute_shift": {
+          "ci95": [
+            0.019259696664628977,
+            0.02596811388582433
+          ],
+          "estimate": 0.02251280889474558,
+          "undefined_draws": 0
+        },
+        "center": {
+          "ci95": [
+            -0.10130457900307181,
+            -0.06521045794116631
+          ],
+          "estimate": -0.08337285524040562,
+          "undefined_draws": 0
+        },
+        "center_a": {
+          "ci95": [
+            0.6626485351219954,
+            0.6971086458281259
+          ],
+          "estimate": 0.6800328425785487,
+          "undefined_draws": 0
+        },
+        "center_b": {
+          "ci95": [
+            0.7391257526069759,
+            0.7855380197722399
+          ],
+          "estimate": 0.7634056978189544,
+          "undefined_draws": 0
+        },
+        "center_minus_physical": {
+          "ci95": [
+            -0.025543018492638073,
+            -0.0181174870481433
+          ],
+          "estimate": -0.021805923580992474,
+          "undefined_draws": 0
+        },
+        "close_rate": {
+          "ci95": [
+            0.0,
+            0.6666666666666666
+          ],
+          "estimate": 0.2,
+          "undefined_draws": 56
+        },
+        "close_reversals": 1,
+        "close_strict": 5,
+        "disagreement_rate": {
+          "ci95": [
+            0.04,
+            0.22
+          ],
+          "estimate": 0.12,
+          "undefined_draws": 0
+        },
+        "disagreements": 6,
+        "entered_band": 2,
+        "exited_band": 2,
+        "mean_reversal": false,
+        "mean_state_changed": false,
+        "physical": {
+          "ci95": [
+            -0.0783016628340887,
+            -0.04454509084825096
+          ],
+          "estimate": -0.06156693165941314,
+          "undefined_draws": 0
+        },
+        "physical_a": {
+          "ci95": [
+            0.6620752143199888,
+            0.693718471212502
+          ],
+          "estimate": 0.6780377084129532,
+          "undefined_draws": 0
+        },
+        "physical_b": {
+          "ci95": [
+            0.7162255003024901,
+            0.7603950573208687
+          ],
+          "estimate": 0.7396046400723665,
+          "undefined_draws": 0
+        },
+        "physical_strict": 48,
+        "positive_reference": 50,
+        "raw_sign_flips": 5,
+        "strict_rate": {
+          "ci95": [
+            0.0,
+            0.10638297872340426
+          ],
+          "estimate": 0.041666666666666664,
+          "undefined_draws": 0
+        },
+        "strict_reversals": 2
+      },
+      "left kidney": {
+        "absolute_shift": {
+          "ci95": [
+            0.002325308610997774,
+            0.0036010840273201588
+          ],
+          "estimate": 0.0029531309916093263,
+          "undefined_draws": 0
+        },
+        "center": {
+          "ci95": [
+            0.020668431001971087,
+            0.07217487197003833
+          ],
+          "estimate": 0.04486633599315048,
+          "undefined_draws": 0
+        },
+        "center_a": {
+          "ci95": [
+            0.8815567999841492,
+            0.9052419750496372
+          ],
+          "estimate": 0.8942376686992539,
+          "undefined_draws": 0
+        },
+        "center_b": {
+          "ci95": [
+            0.8122959562321681,
+            0.8814137709326938
+          ],
+          "estimate": 0.8493713327061034,
+          "undefined_draws": 0
+        },
+        "center_minus_physical": {
+          "ci95": [
+            -0.0032284359290638636,
+            -0.00165758903721285
+          ],
+          "estimate": -0.0024332617631816476,
+          "undefined_draws": 0
+        },
+        "close_rate": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "estimate": 0.0,
+          "undefined_draws": 0
+        },
+        "close_reversals": 0,
+        "close_strict": 15,
+        "disagreement_rate": {
+          "ci95": [
+            0.0,
+            0.14
+          ],
+          "estimate": 0.06,
+          "undefined_draws": 0
+        },
+        "disagreements": 3,
+        "entered_band": 1,
+        "exited_band": 2,
+        "mean_reversal": false,
+        "mean_state_changed": false,
+        "physical": {
+          "ci95": [
+            0.02351663510685719,
+            0.0743764127779708
+          ],
+          "estimate": 0.04729959775633213,
+          "undefined_draws": 0
+        },
+        "physical_a": {
+          "ci95": [
+            0.8792751923777009,
+            0.9027848601440216
+          ],
+          "estimate": 0.8918801784907499,
+          "undefined_draws": 0
+        },
+        "physical_b": {
+          "ci95": [
+            0.807684678911994,
+            0.8763164788907073
+          ],
+          "estimate": 0.8445805807344177,
+          "undefined_draws": 0
+        },
+        "physical_strict": 47,
+        "positive_reference": 50,
+        "raw_sign_flips": 1,
+        "strict_rate": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "estimate": 0.0,
+          "undefined_draws": 0
+        },
+        "strict_reversals": 0
+      },
+      "liver": {
+        "absolute_shift": {
+          "ci95": [
+            0.0025947782621199254,
+            0.0033413494174257476
+          ],
+          "estimate": 0.002974530587151305,
+          "undefined_draws": 0
+        },
+        "center": {
+          "ci95": [
+            -0.021799260213776307,
+            -0.015300436252743724
+          ],
+          "estimate": -0.01862148604275504,
+          "undefined_draws": 0
+        },
+        "center_a": {
+          "ci95": [
+            0.9433471878481922,
+            0.9498931930869414
+          ],
+          "estimate": 0.946572942528135,
+          "undefined_draws": 0
+        },
+        "center_b": {
+          "ci95": [
+            0.9627892430825234,
+            0.9674167029677073
+          ],
+          "estimate": 0.96519442857089,
+          "undefined_draws": 0
+        },
+        "center_minus_physical": {
+          "ci95": [
+            -0.0033413494174257476,
+            -0.0025947782621199254
+          ],
+          "estimate": -0.002974530587151305,
+          "undefined_draws": 0
+        },
+        "close_rate": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "estimate": 0.0,
+          "undefined_draws": 0
+        },
+        "close_reversals": 0,
+        "close_strict": 27,
+        "disagreement_rate": {
+          "ci95": [
+            0.0,
+            0.1
+          ],
+          "estimate": 0.04,
+          "undefined_draws": 0
+        },
+        "disagreements": 2,
+        "entered_band": 0,
+        "exited_band": 2,
+        "mean_reversal": false,
+        "mean_state_changed": false,
+        "physical": {
+          "ci95": [
+            -0.018708121433535552,
+            -0.0124903126210627
+          ],
+          "estimate": -0.015646955455603732,
+          "undefined_draws": 0
+        },
+        "physical_a": {
+          "ci95": [
+            0.9433584849749226,
+            0.9496762888112625
+          ],
+          "estimate": 0.9464686746140064,
+          "undefined_draws": 0
+        },
+        "physical_b": {
+          "ci95": [
+            0.9597140531358199,
+            0.9643670159714686
+          ],
+          "estimate": 0.9621156300696098,
+          "undefined_draws": 0
+        },
+        "physical_strict": 44,
+        "positive_reference": 50,
+        "raw_sign_flips": 1,
+        "strict_rate": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "estimate": 0.0,
+          "undefined_draws": 0
+        },
+        "strict_reversals": 0
+      },
+      "pancreas": {
+        "absolute_shift": {
+          "ci95": [
+            0.0030291922294698186,
+            0.004953499769806703
+          ],
+          "estimate": 0.003924253556641548,
+          "undefined_draws": 0
+        },
+        "center": {
+          "ci95": [
+            0.0739674764595702,
+            0.11495105100526445
+          ],
+          "estimate": 0.09428721952160489,
+          "undefined_draws": 0
+        },
+        "center_a": {
+          "ci95": [
+            0.7806030801493944,
+            0.8155528590763876
+          ],
+          "estimate": 0.7988661977812164,
+          "undefined_draws": 0
+        },
+        "center_b": {
+          "ci95": [
+            0.6772072759708659,
+            0.7305084950917228
+          ],
+          "estimate": 0.7045789782596112,
+          "undefined_draws": 0
+        },
+        "center_minus_physical": {
+          "ci95": [
+            -0.0017881027329177104,
+            0.0010773901949226216
+          ],
+          "estimate": -0.00034055797395494915,
+          "undefined_draws": 0
+        },
+        "close_rate": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "estimate": 0.0,
+          "undefined_draws": 465
+        },
+        "close_reversals": 0,
+        "close_strict": 3,
+        "disagreement_rate": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "estimate": 0.0,
+          "undefined_draws": 0
+        },
+        "disagreements": 0,
+        "entered_band": 0,
+        "exited_band": 0,
+        "mean_reversal": false,
+        "mean_state_changed": false,
+        "physical": {
+          "ci95": [
+            0.07457845828470669,
+            0.11507366211581604
+          ],
+          "estimate": 0.09462777749555987,
+          "undefined_draws": 0
+        },
+        "physical_a": {
+          "ci95": [
+            0.7779762532744576,
+            0.8119183884116532
+          ],
+          "estimate": 0.7957687203842337,
+          "undefined_draws": 0
+        },
+        "physical_b": {
+          "ci95": [
+            0.6744014632999908,
+            0.7267400470958617
+          ],
+          "estimate": 0.7011409428886737,
+          "undefined_draws": 0
+        },
+        "physical_strict": 47,
+        "positive_reference": 50,
+        "raw_sign_flips": 1,
+        "strict_rate": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "estimate": 0.0,
+          "undefined_draws": 0
+        },
+        "strict_reversals": 0
+      },
+      "right adrenal gland": {
+        "absolute_shift": {
+          "ci95": [
+            0.015215801999262986,
+            0.022382214103681002
+          ],
+          "estimate": 0.018710868339879515,
+          "undefined_draws": 0
+        },
+        "center": {
+          "ci95": [
+            -0.18104281840911682,
+            -0.08437126702154947
+          ],
+          "estimate": -0.13673505974110822,
+          "undefined_draws": 0
+        },
+        "center_a": {
+          "ci95": [
+            0.5656186969083886,
+            0.6243928268199872
+          ],
+          "estimate": 0.5949217911224569,
+          "undefined_draws": 0
+        },
+        "center_b": {
+          "ci95": [
+            0.6838256299538257,
+            0.7728898001162847
+          ],
+          "estimate": 0.7316568508635649,
+          "undefined_draws": 0
+        },
+        "center_minus_physical": {
+          "ci95": [
+            -0.01970195125305852,
+            -0.010367620525213547
+          ],
+          "estimate": -0.01511957012225159,
+          "undefined_draws": 0
+        },
+        "close_rate": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "estimate": 0.0,
+          "undefined_draws": 3624
+        },
+        "close_reversals": 0,
+        "close_strict": 1,
+        "disagreement_rate": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "estimate": 0.0,
+          "undefined_draws": 0
+        },
+        "disagreements": 0,
+        "entered_band": 0,
+        "exited_band": 0,
+        "mean_reversal": false,
+        "mean_state_changed": false,
+        "physical": {
+          "ci95": [
+            -0.1646704903945444,
+            -0.07084605366613196
+          ],
+          "estimate": -0.12161548961885664,
+          "undefined_draws": 0
+        },
+        "physical_a": {
+          "ci95": [
+            0.563403436089158,
+            0.6194022257074782
+          ],
+          "estimate": 0.5913163808284233,
+          "undefined_draws": 0
+        },
+        "physical_b": {
+          "ci95": [
+            0.6661336161830934,
+            0.7527924903894913
+          ],
+          "estimate": 0.7129318704472797,
+          "undefined_draws": 0
+        },
+        "physical_strict": 50,
+        "positive_reference": 50,
+        "raw_sign_flips": 0,
+        "strict_rate": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "estimate": 0.0,
+          "undefined_draws": 0
+        },
+        "strict_reversals": 0
+      },
+      "right kidney": {
+        "absolute_shift": {
+          "ci95": [
+            0.004191517448906628,
+            0.005720228322401891
+          ],
+          "estimate": 0.004933545314587281,
+          "undefined_draws": 0
+        },
+        "center": {
+          "ci95": [
+            -0.03371857168848992,
+            -0.009690533863465649
+          ],
+          "estimate": -0.022497025072754834,
+          "undefined_draws": 0
+        },
+        "center_a": {
+          "ci95": [
+            0.855429922629298,
+            0.8920190868841706
+          ],
+          "estimate": 0.8765788671812744,
+          "undefined_draws": 0
+        },
+        "center_b": {
+          "ci95": [
+            0.8685060979479154,
+            0.9205835242605668
+          ],
+          "estimate": 0.8990758922540292,
+          "undefined_draws": 0
+        },
+        "center_minus_physical": {
+          "ci95": [
+            -0.005646309670689072,
+            -0.003994825255538878
+          ],
+          "estimate": -0.004814357829939663,
+          "undefined_draws": 0
+        },
+        "close_rate": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "estimate": 0.0,
+          "undefined_draws": 4
+        },
+        "close_reversals": 0,
+        "close_strict": 7,
+        "disagreement_rate": {
+          "ci95": [
+            0.0,
+            0.14
+          ],
+          "estimate": 0.06,
+          "undefined_draws": 0
+        },
+        "disagreements": 3,
+        "entered_band": 0,
+        "exited_band": 3,
+        "mean_reversal": false,
+        "mean_state_changed": false,
+        "physical": {
+          "ci95": [
+            -0.028316565740110076,
+            -0.005328231681379519
+          ],
+          "estimate": -0.017682667242815173,
+          "undefined_draws": 0
+        },
+        "physical_a": {
+          "ci95": [
+            0.8550451717080542,
+            0.8914524557075678
+          ],
+          "estimate": 0.8761345833502091,
+          "undefined_draws": 0
+        },
+        "physical_b": {
+          "ci95": [
+            0.8635936297085608,
+            0.9151375472537936
+          ],
+          "estimate": 0.8938172505930241,
+          "undefined_draws": 0
+        },
+        "physical_strict": 47,
+        "positive_reference": 50,
+        "raw_sign_flips": 0,
+        "strict_rate": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "estimate": 0.0,
+          "undefined_draws": 0
+        },
+        "strict_reversals": 0
+      },
+      "spleen": {
+        "absolute_shift": {
+          "ci95": [
+            0.0032519128858301814,
+            0.005063884545882032
+          ],
+          "estimate": 0.004116648474255127,
+          "undefined_draws": 0
+        },
+        "center": {
+          "ci95": [
+            -0.012772837109255936,
+            0.004317836977883708
+          ],
+          "estimate": -0.004859633209575045,
+          "undefined_draws": 0
+        },
+        "center_a": {
+          "ci95": [
+            0.9400422208581848,
+            0.9478381724710919
+          ],
+          "estimate": 0.9440644031435607,
+          "undefined_draws": 0
+        },
+        "center_b": {
+          "ci95": [
+            0.9387757760402023,
+            0.9575891133577833
+          ],
+          "estimate": 0.9489240363531359,
+          "undefined_draws": 0
+        },
+        "center_minus_physical": {
+          "ci95": [
+            -0.004972799738414896,
+            -0.0030568814944182273
+          ],
+          "estimate": -0.003981352277474655,
+          "undefined_draws": 0
+        },
+        "close_rate": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "estimate": 0.0,
+          "undefined_draws": 0
+        },
+        "close_reversals": 0,
+        "close_strict": 25,
+        "disagreement_rate": {
+          "ci95": [
+            0.02,
+            0.18
+          ],
+          "estimate": 0.1,
+          "undefined_draws": 0
+        },
+        "disagreements": 5,
+        "entered_band": 3,
+        "exited_band": 2,
+        "mean_reversal": false,
+        "mean_state_changed": false,
+        "physical": {
+          "ci95": [
+            -0.008745128063151903,
+            0.008275171468109023
+          ],
+          "estimate": -0.0008782809321003904,
+          "undefined_draws": 0
+        },
+        "physical_a": {
+          "ci95": [
+            0.9358383739685997,
+            0.9443221874859793
+          ],
+          "estimate": 0.9402143418411504,
+          "undefined_draws": 0
+        },
+        "physical_b": {
+          "ci95": [
+            0.9301219468685039,
+            0.9502987281743354
+          ],
+          "estimate": 0.9410926227732505,
+          "undefined_draws": 0
+        },
+        "physical_strict": 44,
+        "positive_reference": 50,
+        "raw_sign_flips": 3,
+        "strict_rate": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "estimate": 0.0,
+          "undefined_draws": 0
+        },
+        "strict_reversals": 0
+      },
+      "stomach": {
+        "absolute_shift": {
+          "ci95": [
+            0.0037099480359537172,
+            0.005378354101304538
+          ],
+          "estimate": 0.004513284087539866,
+          "undefined_draws": 0
+        },
+        "center": {
+          "ci95": [
+            0.054395715654629834,
+            0.09921626233224483
+          ],
+          "estimate": 0.07565181283756788,
+          "undefined_draws": 0
+        },
+        "center_a": {
+          "ci95": [
+            0.9106926164679979,
+            0.9221440667132028
+          ],
+          "estimate": 0.9166320654554648,
+          "undefined_draws": 0
+        },
+        "center_b": {
+          "ci95": [
+            0.8167750791795402,
+            0.8628450421069414
+          ],
+          "estimate": 0.8409802526178974,
+          "undefined_draws": 0
+        },
+        "center_minus_physical": {
+          "ci95": [
+            -0.005032269520062917,
+            -0.0030220099941024605
+          ],
+          "estimate": -0.00402295901597127,
+          "undefined_draws": 0
+        },
+        "close_rate": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "estimate": 0.0,
+          "undefined_draws": 16
+        },
+        "close_reversals": 0,
+        "close_strict": 6,
+        "disagreement_rate": {
+          "ci95": [
+            0.0,
+            0.14
+          ],
+          "estimate": 0.06,
+          "undefined_draws": 0
+        },
+        "disagreements": 3,
+        "entered_band": 0,
+        "exited_band": 3,
+        "mean_reversal": false,
+        "mean_state_changed": false,
+        "physical": {
+          "ci95": [
+            0.0586457377716299,
+            0.10286127172141221
+          ],
+          "estimate": 0.07967477185353915,
+          "undefined_draws": 0
+        },
+        "physical_a": {
+          "ci95": [
+            0.9092756859542923,
+            0.9207947631275408
+          ],
+          "estimate": 0.915243702888659,
+          "undefined_draws": 0
+        },
+        "physical_b": {
+          "ci95": [
+            0.811744822075324,
+            0.8572400782890169
+          ],
+          "estimate": 0.83556893103512,
+          "undefined_draws": 0
+        },
+        "physical_strict": 47,
+        "positive_reference": 50,
+        "raw_sign_flips": 0,
+        "strict_rate": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "estimate": 0.0,
+          "undefined_draws": 0
+        },
+        "strict_reversals": 0
+      }
+    },
+    "pooled": {
+      "absolute_shift": {
+        "ci95": [
+          0.006674925306844176,
+          0.008016199844723562
+        ],
+        "estimate": 0.0073299894295520635,
+        "undefined_draws": 0
+      },
+      "center": {
+        "ci95": [
+          -0.020759942482976638,
+          0.0024515251156473393
+        ],
+        "estimate": -0.00980294189702782,
+        "undefined_draws": 0
+      },
+      "center_a": {
+        "ci95": [
+          0.8134390430152905,
+          0.830242714056747
+        ],
+        "estimate": 0.8218454314180372,
+        "undefined_draws": 0
+      },
+      "center_b": {
+        "ci95": [
+          0.8191494149936408,
+          0.8430748236689858
+        ],
+        "estimate": 0.831648373315065,
+        "undefined_draws": 0
+      },
+      "center_minus_physical": {
+        "ci95": [
+          -0.006515031333321342,
+          -0.004605777456506937
+        ],
+        "estimate": -0.0055341628116371685,
+        "undefined_draws": 0
+      },
+      "close_rate": {
+        "ci95": [
+          0.0,
+          0.030927835051546393
+        ],
+        "estimate": 0.009009009009009009,
+        "undefined_draws": 0
+      },
+      "close_reversals": 1,
+      "close_strict": 111,
+      "disagreement_rate": {
+        "ci95": [
+          0.028333333333333332,
+          0.06166666666666667
+        ],
+        "estimate": 0.043333333333333335,
+        "undefined_draws": 0
+      },
+      "disagreements": 26,
+      "entered_band": 8,
+      "exited_band": 16,
+      "physical": {
+        "ci95": [
+          -0.014559654978185923,
+          0.007479042125984165
+        ],
+        "estimate": -0.0042687790853906515,
+        "undefined_draws": 0
+      },
+      "physical_a": {
+        "ci95": [
+          0.8115758588231484,
+          0.827568884749104
+        ],
+        "estimate": 0.8196138738994129,
+        "undefined_draws": 0
+      },
+      "physical_b": {
+        "ci95": [
+          0.8117984306880469,
+          0.8348389402419683
+        ],
+        "estimate": 0.8238826529848035,
+        "undefined_draws": 0
+      },
+      "physical_strict": 564,
+      "positive_reference": 600,
+      "raw_sign_flips": 17,
+      "strict_rate": {
+        "ci95": [
+          0.0,
+          0.008880994671403197
+        ],
+        "estimate": 0.0035460992907801418,
+        "undefined_draws": 0
+      },
+      "strict_reversals": 2
+    },
+    "reversed_organ_means": []
+  },
+  "policy_cutoff": 0.02,
+  "scans": 50,
+  "seed": 20261213,
+  "source_sha256": "1af091a5f15b81c2cb2cbd252d33fd0369579162c011525dfef29b374f0cb635",
+  "split_sizes": {
+    "all": 50
+  },
+  "verification": {
+    "centers_checked": 600,
+    "empty_swin": 0,
+    "empty_totalseg": 1,
+    "max_physical_error": 1.695310558602614e-13
+  }
+}

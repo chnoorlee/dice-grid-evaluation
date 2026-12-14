@@ -1,0 +1,12 @@
+{
+  "ras_float32_sha256": {
+    "amos_unique": 300,
+    "cross_matches": [],
+    "flare_unique": 50
+  },
+  "sha256": {
+    "amos_unique": 300,
+    "cross_matches": [],
+    "flare_unique": 50
+  }
+}

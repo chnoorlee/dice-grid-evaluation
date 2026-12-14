@@ -1,0 +1,32 @@
+{
+  "sample": 96,
+  "eligible": 96,
+  "excluded": [],
+  "prior_digest": "bca9059c932c6b5e52ddbf8a595b0924e0bd6d905af557ea39552b68bf01da83",
+  "prior_entries": 250,
+  "prior_soop_entries": 256,
+  "prior_soop_digest": "ea9a406eafa62d16a2ca5c581e1f1d83be357ccfdc9827b1b82ff8939a278542",
+  "nonbinary": 0,
+  "empty": 0,
+  "angle_degrees": {
+    "min": 0.8527358211516134,
+    "median": 10.085796485214907,
+    "max": 25.216539155509697
+  },
+  "lesion_ml": {
+    "min": 0.21275427780837364,
+    "median": 8.55473154518225,
+    "max": 225.38955696709917
+  },
+  "q_s_mm": {
+    "min": 1.3549952207076007e-05,
+    "median": 0.0003367995429569413,
+    "max": 0.1472101993313448
+  },
+  "q_s_above_005mm": 2,
+  "ref_error_mm": {
+    "min": 0.0,
+    "median": 0.0,
+    "max": 0.0
+  }
+}

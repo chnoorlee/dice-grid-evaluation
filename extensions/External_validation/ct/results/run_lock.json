@@ -1,0 +1,28 @@
+{
+  "amos22_lock_sha256": "9cdbf50f0cf33c3b7b449a82f1c87afa086067f84c1844f4a00e4a8057a1e6bf",
+  "evaluator_sha256": "7db90c6150844c8e845d00fb734d1d238610aa862db2d16175b97395782ea3b1",
+  "extra_sha256": {
+    "amos.csv": "5edcabd7a2eb1ec54cfe2495cbe2560a4b143d2d0a7f9fe2b4a80fc3a9d57fc2",
+    "audit.py": "f2e0f4aa5c83ba963c770f8b7c57abb5688a795f0d42202fc7b3c270bafdff78",
+    "cases.json": "861a195a69c10a01c122f6a80dfc5d163e21e3718d88fd234c78cfd0912721c6",
+    "overlap.json": "1a8ec8c054c96fe9a4819afb16839d4faa22e9db203b3f709f3332d10b0c407a",
+    "run.py": "3bc9ad792aafe2e1b5987f6475d0cdb0c198d0601c8c3513fa6c63c10ccfc8b5"
+  },
+  "flare_zip_md5": "f6b1a257deb8ad98eb901328b0762cc4",
+  "geometry_sha256": "e86fe37fd18db8385b211fc30a69447a9871d3037c3efa4121ef73039702eb1e",
+  "lock_utc": "2026-12-13T13:55:11.1775779Z",
+  "packages": {
+    "TotalSegmentator": "2.15.0",
+    "monai": "1.5.1",
+    "nibabel": "5.5.0",
+    "numpy": "2.2.6",
+    "scipy": "1.15.3",
+    "torch": "2.8.0"
+  },
+  "protocol_sha256": "a24dcc0a5d26176e1e1235d0263ab7126304700d500eac0a7d42522869152656",
+  "swin_checkpoint_sha256": "0119f85b3bf509d1333237fb1580d378d9dc429532d0c7432b31c173df7bb312",
+  "swin_runner_sha256": "d23b8dde75cac3053a8ac5267af217a6df6bd1a7facd33d256e1288331518fa3",
+  "totalseg_checkpoint_sha256": "0baa2c8de2975600eb31801dd5c1825cd2b356f794498659cf3348714c073394",
+  "totalseg_runner_sha256": "a42faa0d6611c6df6f35902a2da99efe81b16018bf2c7047b5d928bf7ea65c6a",
+  "ultracortex_sha256": "11aadcf44ced8d75f841be41c886f1742f84c0d4a1d0ba67231310662e80f11d"
+}

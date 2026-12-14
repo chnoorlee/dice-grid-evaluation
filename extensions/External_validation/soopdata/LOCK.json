@@ -1,0 +1,10 @@
+{
+  "revision": "a62344db73f18f384a95b452f4a1a423087e059b",
+  "sha256": {
+    "PROTOCOL.md": "6ada88a48801c31b397917007fbcdaf2bfb1318eb09fc0b5a21c1e2b82bb17fd",
+    "select_cases.py": "50242a8389cf10b87c0b898f250a927e3e47360c28e9e35e28d8bfb318c1020a",
+    "cohort.csv": "6de3b3ec5625be155ed17dbfe18470f4712341fe5cab7b311590312822b2910c",
+    "selection.csv": "d084af430a657645fa7f3be418eac0d052e6c083dee60a2fd005afb2910e7d08",
+    "manifest.csv": "6be2e918701cff3cf7a3fcf1a78258f339ea853ad2340b6c25515c581ed60ec0"
+  }
+}

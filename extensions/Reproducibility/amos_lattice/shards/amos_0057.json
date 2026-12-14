@@ -1,0 +1,358 @@
+{
+ "case": "amos_0057",
+ "identity": "25b793528aae294b7ad30417d654e13d3d4318482845954e78b9f326e383fbfb",
+ "inputs": {
+  "label": "66a6b59d0e1978e33a0eb1cb6b77b57e1d1ef751c0a714bc9d47b0505cde4725",
+  "totalseg": "21bf984f53ffe3ebe36780e22784d7baed305c19fff5e97a5d12dea5f3c2ea2f",
+  "swin": "5ee28cc5ab98d1c32053bcba0877c1f42f41fa619f39584bfe5601eece0d25d7"
+ },
+ "shifted": [
+  {
+   "case": "amos_0057",
+   "label": "left adrenal gland",
+   "phase_eighths": 1,
+   "reversal": false,
+   "close": true,
+   "reference": false,
+   "exact_a": 0.01175259645472589,
+   "exact_b": 0.0,
+   "gap": 0.01175259645472589,
+   "reference_gap": 0.013289036544850499,
+   "coarse_gap": 0.022857142857142857,
+   "joint_lo": 0.0,
+   "joint_hi": 0.06455544178615288,
+   "joint_cert": 0,
+   "mass": 3412.0349847297734,
+   "dual_lo": 0.0029733761661644292,
+   "dual_hi": 0.054164601923128414,
+   "outer_lo": 0.0029733761661644292,
+   "outer_hi": 0.054164601923128414,
+   "fraction_error": 0.0,
+   "active_initial": 5888,
+   "active_final": 4998,
+   "endpoints": {
+    "fraction": {
+     "low": {
+      "gap": 0.004677396576671413,
+      "a": 0.004677396576671413,
+      "b": 0.0,
+      "n_changed": 38,
+      "sha256": "3ef706d1d0d837d5e42a27759cca8cb51cff4350c202c4ad40c50712cf9330dc",
+      "error": 8.673617379884035e-19
+     },
+     "high": {
+      "gap": 0.03589989797096182,
+      "a": 0.03589989797096182,
+      "b": 0.0,
+      "n_changed": 76,
+      "sha256": "8fb41d9f0bb98b392a5808fb12c0e770dba3acc29804f2b4ae446be64cf2d7d0",
+      "error": 0.0
+     }
+    },
+    "center": {
+     "low": {
+      "gap": 0.006215594201653059,
+      "a": 0.006215594201653059,
+      "b": 0.0,
+      "n_changed": 28,
+      "sha256": "1490e5a886e303f54334f63395df574d2cc1c9c308fd7a4b8f701a996941ed3f",
+      "error": 8.673617379884035e-19
+     },
+     "high": {
+      "gap": 0.03529860373138315,
+      "a": 0.03529860373138315,
+      "b": 0.0,
+      "n_changed": 74,
+      "sha256": "557115f2be69c0465b996794bb39b725b4351aa9d5af2d17e71c4a3aa73f77e4",
+      "error": 6.938893903907228e-18
+     }
+    },
+    "center_aligned": {
+     "low": {
+      "gap": 0.006215594201653059,
+      "a": 0.006215594201653059,
+      "b": 0.0,
+      "n_changed": 28,
+      "sha256": "1490e5a886e303f54334f63395df574d2cc1c9c308fd7a4b8f701a996941ed3f",
+      "error": 8.673617379884035e-19
+     },
+     "high": {
+      "gap": 0.03529860373138315,
+      "a": 0.03529860373138315,
+      "b": 0.0,
+      "n_changed": 74,
+      "sha256": "557115f2be69c0465b996794bb39b725b4351aa9d5af2d17e71c4a3aa73f77e4",
+      "error": 6.938893903907228e-18
+     }
+    }
+   }
+  },
+  {
+   "case": "amos_0057",
+   "label": "left adrenal gland",
+   "phase_eighths": 3,
+   "reversal": false,
+   "close": true,
+   "reference": false,
+   "exact_a": 0.01175259645472589,
+   "exact_b": 0.0,
+   "gap": 0.01175259645472589,
+   "reference_gap": 0.013289036544850499,
+   "coarse_gap": 0.026143790849673203,
+   "joint_lo": 0.0,
+   "joint_hi": 0.06716944590444962,
+   "joint_cert": 0,
+   "mass": 3412.0349847297734,
+   "dual_lo": 0.005393520224250182,
+   "dual_hi": 0.04207283416067858,
+   "outer_lo": 0.005393520224250182,
+   "outer_hi": 0.04207283416067858,
+   "fraction_error": 0.0,
+   "active_initial": 3108,
+   "active_final": 2379,
+   "endpoints": {
+    "fraction": {
+     "low": {
+      "gap": 0.01175259645472589,
+      "a": 0.01175259645472589,
+      "b": 0.0,
+      "n_changed": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "error": 1.734723475976807e-18
+     },
+     "high": {
+      "gap": 0.01175259645472589,
+      "a": 0.01175259645472589,
+      "b": 0.0,
+      "n_changed": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "error": 1.734723475976807e-18
+     }
+    },
+    "center": {
+     "low": {
+      "gap": 0.01175259645472589,
+      "a": 0.01175259645472589,
+      "b": 0.0,
+      "n_changed": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "error": 1.734723475976807e-18
+     },
+     "high": {
+      "gap": 0.01175259645472589,
+      "a": 0.01175259645472589,
+      "b": 0.0,
+      "n_changed": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "error": 1.734723475976807e-18
+     }
+    },
+    "center_aligned": {
+     "low": {
+      "gap": 0.01175259645472589,
+      "a": 0.01175259645472589,
+      "b": 0.0,
+      "n_changed": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "error": 1.734723475976807e-18
+     },
+     "high": {
+      "gap": 0.01175259645472589,
+      "a": 0.01175259645472589,
+      "b": 0.0,
+      "n_changed": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "error": 1.734723475976807e-18
+     }
+    }
+   }
+  },
+  {
+   "case": "amos_0057",
+   "label": "left adrenal gland",
+   "phase_eighths": 5,
+   "reversal": false,
+   "close": true,
+   "reference": false,
+   "exact_a": 0.01175259645472589,
+   "exact_b": 0.0,
+   "gap": 0.01175259645472589,
+   "reference_gap": 0.013289036544850499,
+   "coarse_gap": 0.0,
+   "joint_lo": 0.0,
+   "joint_hi": 0.034801510924269335,
+   "joint_cert": 0,
+   "mass": 3412.0349847297734,
+   "dual_lo": 7.523732766478221e-06,
+   "dual_hi": 0.019154259450346767,
+   "outer_lo": 7.523732766478221e-06,
+   "outer_hi": 0.019154259450346767,
+   "fraction_error": 0.0,
+   "active_initial": 5338,
+   "active_final": 4768,
+   "endpoints": {
+    "fraction": {
+     "low": {
+      "gap": 0.01175259645472589,
+      "a": 0.01175259645472589,
+      "b": 0.0,
+      "n_changed": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "error": 1.734723475976807e-18
+     },
+     "high": {
+      "gap": 0.01175259645472589,
+      "a": 0.01175259645472589,
+      "b": 0.0,
+      "n_changed": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "error": 1.734723475976807e-18
+     }
+    },
+    "center": {
+     "low": {
+      "gap": 0.01175259645472589,
+      "a": 0.01175259645472589,
+      "b": 0.0,
+      "n_changed": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "error": 1.734723475976807e-18
+     },
+     "high": {
+      "gap": 0.01175259645472589,
+      "a": 0.01175259645472589,
+      "b": 0.0,
+      "n_changed": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "error": 1.734723475976807e-18
+     }
+    },
+    "center_aligned": {
+     "low": {
+      "gap": 0.01175259645472589,
+      "a": 0.01175259645472589,
+      "b": 0.0,
+      "n_changed": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "error": 1.734723475976807e-18
+     },
+     "high": {
+      "gap": 0.01175259645472589,
+      "a": 0.01175259645472589,
+      "b": 0.0,
+      "n_changed": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "error": 1.734723475976807e-18
+     }
+    }
+   }
+  },
+  {
+   "case": "amos_0057",
+   "label": "left adrenal gland",
+   "phase_eighths": 7,
+   "reversal": false,
+   "close": true,
+   "reference": false,
+   "exact_a": 0.01175259645472589,
+   "exact_b": 0.0,
+   "gap": 0.01175259645472589,
+   "reference_gap": 0.013289036544850499,
+   "coarse_gap": 0.0,
+   "joint_lo": 0.0,
+   "joint_hi": 0.03278654509290799,
+   "joint_cert": 0,
+   "mass": 3412.0349847297734,
+   "dual_lo": 0.001388421750712839,
+   "dual_hi": 0.026569452589829318,
+   "outer_lo": 0.001388421750712839,
+   "outer_hi": 0.026569452589829318,
+   "fraction_error": 0.0,
+   "active_initial": 5542,
+   "active_final": 4900,
+   "endpoints": {
+    "fraction": {
+     "low": {
+      "gap": 0.0073209319198002405,
+      "a": 0.0073209319198002405,
+      "b": 0.0,
+      "n_changed": 14,
+      "sha256": "5a3106d0e38070ed597cd2966c7fcaeca4dc7ee204090ce8d60ed042c1beac23",
+      "error": 1.734723475976807e-18
+     },
+     "high": {
+      "gap": 0.01280697627726104,
+      "a": 0.01280697627726104,
+      "b": 0.0,
+      "n_changed": 6,
+      "sha256": "851fb779aee439fd23389e0ad1857e0bcefc617d4aa9ee94161aff2b15bf0103",
+      "error": 0.0
+     }
+    },
+    "center": {
+     "low": {
+      "gap": 0.0073209319198002405,
+      "a": 0.0073209319198002405,
+      "b": 0.0,
+      "n_changed": 14,
+      "sha256": "5a3106d0e38070ed597cd2966c7fcaeca4dc7ee204090ce8d60ed042c1beac23",
+      "error": 1.734723475976807e-18
+     },
+     "high": {
+      "gap": 0.012233945268179901,
+      "a": 0.012233945268179901,
+      "b": 0.0,
+      "n_changed": 4,
+      "sha256": "baa4c1d2e0082a1142b96294a0920b05cd360fbc869981e81ffb6863bb8cb774",
+      "error": 1.734723475976807e-18
+     }
+    },
+    "center_aligned": {
+     "low": {
+      "gap": 0.0073209319198002405,
+      "a": 0.0073209319198002405,
+      "b": 0.0,
+      "n_changed": 14,
+      "sha256": "5a3106d0e38070ed597cd2966c7fcaeca4dc7ee204090ce8d60ed042c1beac23",
+      "error": 1.734723475976807e-18
+     },
+     "high": {
+      "gap": 0.012233945268179901,
+      "a": 0.012233945268179901,
+      "b": 0.0,
+      "n_changed": 4,
+      "sha256": "baa4c1d2e0082a1142b96294a0920b05cd360fbc869981e81ffb6863bb8cb774",
+      "error": 1.734723475976807e-18
+     }
+    }
+   }
+  }
+ ],
+ "aligned": [
+  {
+   "case": "amos_0057",
+   "label": "left adrenal gland",
+   "gap": 0.01175259645472589,
+   "raw_error": 0.0,
+   "linear_error": 1.734723475976807e-18,
+   "endpoints": {
+    "low": {
+     "gap": 2.279193319605138e-05,
+     "a": 2.279193319605138e-05,
+     "b": 0.0,
+     "n_changed": 2166,
+     "sha256": "3cc070a72fbc0d1569076c15fe0c2e8c8ee9ccfdfaaf1cc9ee5e731dcfaba60e",
+     "error": 0.0
+    },
+    "high": {
+     "gap": 0.03825276730178671,
+     "a": 0.03825276730178671,
+     "b": 0.0,
+     "n_changed": 2176,
+     "sha256": "65629544bb6eb41306e92514d507170317bc0538b7b660f5a248fbf8be4d00fa",
+     "error": 0.0
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,179 @@
+{
+  "inputs": {
+    "TestDataset.zip": "b3be6da5b25679bed228dca52ae3d668dd89f329b2505c7b8961aa20dca4a90a",
+    "compared_results.rar": "325c344647cdcb64556d17af9d30e3efc33c98e4b35f680b66e0e152f342fcb4"
+  },
+  "datasets": {
+    "CVC-300": {
+      "methods": [
+        "ACSNet",
+        "DCRNet",
+        "EU-Net",
+        "MSEG",
+        "PolypPVT",
+        "PraNet",
+        "SANet",
+        "SFA",
+        "UNet",
+        "UNet++"
+      ],
+      "frames": 60,
+      "exclusions": {},
+      "duplicate_reference_files": 0,
+      "identical_methods": [],
+      "reference_differences": 0,
+      "changed_pixels": 0
+    },
+    "CVC-ClinicDB": {
+      "methods": [
+        "ACSNet",
+        "DCRNet",
+        "EU-Net",
+        "MSEG",
+        "PolypPVT",
+        "PraNet",
+        "SANet",
+        "SFA",
+        "UNet",
+        "UNet++"
+      ],
+      "frames": 62,
+      "exclusions": {},
+      "duplicate_reference_files": 0,
+      "identical_methods": [],
+      "reference_differences": 4,
+      "changed_pixels": 46
+    },
+    "CVC-ColonDB": {
+      "methods": [
+        "ACSNet",
+        "DCRNet",
+        "EU-Net",
+        "MSEG",
+        "PolypPVT",
+        "PraNet",
+        "SANet"
+      ],
+      "frames": 380,
+      "exclusions": {
+        "SFA": [
+          "77 Size mismatch (352, 352) versus (500, 574)",
+          "78 Size mismatch (352, 352) versus (500, 574)",
+          "79 Size mismatch (352, 352) versus (500, 574)",
+          "80 Size mismatch (352, 352) versus (500, 574)",
+          "81 Size mismatch (352, 352) versus (500, 574)",
+          "82 Size mismatch (352, 352) versus (500, 574)",
+          "83 Size mismatch (352, 352) versus (500, 574)",
+          "84 Size mismatch (352, 352) versus (500, 574)",
+          "85 Size mismatch (352, 352) versus (500, 574)",
+          "86 Size mismatch (352, 352) versus (500, 574)",
+          "87 Size mismatch (352, 352) versus (500, 574)",
+          "88 Size mismatch (352, 352) versus (500, 574)",
+          "89 Size mismatch (352, 352) versus (500, 574)",
+          "90 Size mismatch (352, 352) versus (500, 574)",
+          "91 Size mismatch (352, 352) versus (500, 574)",
+          "92 Size mismatch (352, 352) versus (500, 574)",
+          "93 Size mismatch (352, 352) versus (500, 574)",
+          "94 Size mismatch (352, 352) versus (500, 574)",
+          "95 Size mismatch (352, 352) versus (500, 574)",
+          "96 Size mismatch (352, 352) versus (500, 574)",
+          "97 Size mismatch (352, 352) versus (500, 574)"
+        ],
+        "UNet": [
+          "77 Size mismatch (256, 256) versus (500, 574)",
+          "78 Size mismatch (256, 256) versus (500, 574)",
+          "79 Size mismatch (256, 256) versus (500, 574)",
+          "80 Size mismatch (256, 256) versus (500, 574)",
+          "81 Size mismatch (256, 256) versus (500, 574)",
+          "82 Size mismatch (256, 256) versus (500, 574)",
+          "83 Size mismatch (256, 256) versus (500, 574)",
+          "84 Size mismatch (256, 256) versus (500, 574)",
+          "85 Size mismatch (256, 256) versus (500, 574)",
+          "86 Size mismatch (256, 256) versus (500, 574)",
+          "87 Size mismatch (256, 256) versus (500, 574)",
+          "88 Size mismatch (256, 256) versus (500, 574)",
+          "89 Size mismatch (256, 256) versus (500, 574)",
+          "90 Size mismatch (256, 256) versus (500, 574)",
+          "91 Size mismatch (256, 256) versus (500, 574)",
+          "92 Size mismatch (256, 256) versus (500, 574)",
+          "93 Size mismatch (256, 256) versus (500, 574)",
+          "94 Size mismatch (256, 256) versus (500, 574)",
+          "95 Size mismatch (256, 256) versus (500, 574)",
+          "96 Size mismatch (256, 256) versus (500, 574)",
+          "97 Size mismatch (256, 256) versus (500, 574)"
+        ],
+        "UNet++": [
+          "77 Size mismatch (256, 256) versus (500, 574)",
+          "78 Size mismatch (256, 256) versus (500, 574)",
+          "79 Size mismatch (256, 256) versus (500, 574)",
+          "80 Size mismatch (256, 256) versus (500, 574)",
+          "81 Size mismatch (256, 256) versus (500, 574)",
+          "82 Size mismatch (256, 256) versus (500, 574)",
+          "83 Size mismatch (256, 256) versus (500, 574)",
+          "84 Size mismatch (256, 256) versus (500, 574)",
+          "85 Size mismatch (256, 256) versus (500, 574)",
+          "86 Size mismatch (256, 256) versus (500, 574)",
+          "87 Size mismatch (256, 256) versus (500, 574)",
+          "88 Size mismatch (256, 256) versus (500, 574)",
+          "89 Size mismatch (256, 256) versus (500, 574)",
+          "90 Size mismatch (256, 256) versus (500, 574)",
+          "91 Size mismatch (256, 256) versus (500, 574)",
+          "92 Size mismatch (256, 256) versus (500, 574)",
+          "93 Size mismatch (256, 256) versus (500, 574)",
+          "94 Size mismatch (256, 256) versus (500, 574)",
+          "95 Size mismatch (256, 256) versus (500, 574)",
+          "96 Size mismatch (256, 256) versus (500, 574)",
+          "97 Size mismatch (256, 256) versus (500, 574)"
+        ]
+      },
+      "duplicate_reference_files": 30,
+      "identical_methods": [],
+      "reference_differences": 0,
+      "changed_pixels": 0
+    },
+    "ETIS-LaribPolypDB": {
+      "methods": [
+        "ACSNet",
+        "DCRNet",
+        "EU-Net",
+        "MSEG",
+        "PolypPVT",
+        "PraNet",
+        "SANet",
+        "SFA",
+        "UNet",
+        "UNet++"
+      ],
+      "frames": 196,
+      "exclusions": {},
+      "duplicate_reference_files": 0,
+      "identical_methods": [],
+      "reference_differences": 0,
+      "changed_pixels": 0
+    },
+    "Kvasir": {
+      "methods": [
+        "ACSNet",
+        "DCRNet",
+        "EU-Net",
+        "MSEG",
+        "PolypPVT",
+        "PraNet",
+        "SANet",
+        "SFA",
+        "UNet",
+        "UNet++"
+      ],
+      "frames": 100,
+      "exclusions": {},
+      "duplicate_reference_files": 0,
+      "identical_methods": [],
+      "reference_differences": 0,
+      "changed_pixels": 0
+    }
+  },
+  "protocol": {
+    "time": "2026-12-12T19:36:29.6616933+08:00",
+    "sha256": "0DC61D92D6A6191DC585314CF4FD3E1D547E5B7D42CC9531B294F7279F6C65E6"
+  }
+}

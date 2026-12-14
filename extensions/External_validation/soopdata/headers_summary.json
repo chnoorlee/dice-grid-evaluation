@@ -1,0 +1,19 @@
+{
+  "eligible": 256,
+  "qform_to_mask_max_mm": 0.0014765379207072166,
+  "sform_to_mask_max_mm": 0.0,
+  "within_above_005mm": 14,
+  "within_above_1mm": 1,
+  "code_pairs_trace_adc_mask": {
+    "2/2|2/2|2/2": 255,
+    "1/2|1/2|1/2": 1
+  },
+  "spacing_rounded_mm": {
+    "6": 255,
+    "5": 1
+  },
+  "mask_levels": {
+    "0|1": 254,
+    "0|2": 2
+  }
+}

@@ -1,0 +1,6 @@
+case,label,A,B,phase,strict_native,denominator,reversal,near,index,result,alternate_num,both,deterministic_time,mask_sha256
+hippocampus_261.nii.gz,2,dense,se,0.125,1,11761560,0,0,6071,unknown,,0,0.0,
+hippocampus_310.nii.gz,2,residual,gated,0.875,1,14905482,0,0,7911,unknown,,0,0.0,
+hippocampus_145.nii.gz,2,residual,dense,0.125,-1,9799065,0,0,9905,unknown,,0,0.0,
+hippocampus_145.nii.gz,2,residual,dense,0.375,-1,9799065,0,0,9920,unknown,,0,0.0,
+hippocampus_145.nii.gz,2,residual,dense,0.875,-1,9799065,0,0,9950,unknown,,0,0.0,

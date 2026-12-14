@@ -1,0 +1,24 @@
+{
+  "started": "2026-12-12T20:10:19.005285+08:00",
+  "plan": "f75f5495c35ca460178c87c983938bbccbeb880f3aa7dd6bb87ab68b88c9f25a",
+  "code": {
+    "exact.py": "722f9bc1377449f673cc949607b3807966f1cbf9782c17cfe45180960e52ce35",
+    "boolean.py": "3cf45bcc4332b63578f45450b8747ab7747be9230e489972a8d7b9703d6a9783",
+    "follow15.py": "9efcf82461196e3635e966c24f584950b74b5443709f909ccce92750cc60cc2e"
+  },
+  "workers": 1,
+  "budget_unit": "Z3 wall seconds, no CP time",
+  "z3": "5.0.0",
+  "budget": 160.0,
+  "seed": 0,
+  "after": "follow13",
+  "opposite": false,
+  "ortools": "9.15.6755",
+  "ended": "2026-12-12T20:13:00.661425+08:00",
+  "elapsed_s": 161.88996980000002,
+  "cases": 1,
+  "counts": {
+    "unknown": 1
+  },
+  "events_sha256": "600bbb5a1d330bf039eb17ad4fcfdb5153668aead531a2cba186ddc70a8c60d9"
+}

@@ -1,0 +1,5 @@
+phase,both,one_plus_deadband,added,opposite_unresolved
+0.125,167,80,9,0
+0.375,168,82,12,1
+0.625,180,57,17,0
+0.875,203,69,18,1

@@ -1,0 +1,40 @@
+{
+  "identity": "25b793528aae294b7ad30417d654e13d3d4318482845954e78b9f326e383fbfb",
+  "input_hashes": {
+    "analysis/geometry.py": "e86fe37fd18db8385b211fc30a69447a9871d3037c3efa4121ef73039702eb1e",
+    "analysis/amos22.py": "f63c40ea1a41490bf4b8b3de887446b45f4e26eb59110ed1a209ae6d2f8d9347",
+    "analysis/evaluate.py": "7db90c6150844c8e845d00fb734d1d238610aa862db2d16175b97395782ea3b1",
+    "analysis/ultracortex.py": "11aadcf44ced8d75f841be41c886f1742f84c0d4a1d0ba67231310662e80f11d",
+    "outputs/amos22_scores.csv": "5857a6bbfe518f8cda3a6d5d772e3bce367ae1dd61d72c414a57604ddade9e36",
+    "amos22_inputs.json": "7029d28c26e7b4e266dd9aeaaaedd3097c3219eea5268912c064049b12ac5aae",
+    "amos22_predictions.json": "d0640fe7795309c41baa5eb753cf3458f6818c530ac04d1b95b75c87b66181e3"
+  },
+  "protocol": "ea3c10f112e7913d3caf734c7e14b615ace25cb3421c504e42c08344cc4051a6",
+  "python": "3.12.3",
+  "numpy": "2.2.6",
+  "scipy": "1.15.3",
+  "nibabel": "5.5.0",
+  "scripts": {
+    "run_amos.py": "1d2da2c48d953f60d08f3794ae3d17a05127af4009764c1f3972d023ceffe229",
+    "lattice.py": "34912b17d08618351b95e54da62682b60e265048b75f9be4d5b3aa8c201d9787"
+  },
+  "checks": {
+    "n_shards": 233,
+    "n_case_organs": 563,
+    "n_shifted": 1619,
+    "n_rescored": 10840,
+    "max_native_dice_error": 0.0,
+    "max_native_linear_error": 5.977718320337999e-13,
+    "max_fraction_error": 0.0,
+    "max_endpoint_error": 1.0544360523612184e-12
+  },
+  "results": {
+    "shifted.csv": "075973cc690e54ace0cda31c7c9f244c3567e56ba87884eca8346840ccfd857a",
+    "aligned.csv": "892e8ee748d3416b174d6de1d8fe147381e8ad7746e543de156f3b6907a79c7a",
+    "inputs.csv": "cc3f06992a9bb08f059f9722ac92d7a858857ffd35c37c84e0b018920050c902",
+    "summary.csv": "f6f5f263337538b638d9d4b478b42fc8166e3eabfdc6216d42b2e68e9e7c3c02",
+    "by_phase.csv": "d4966e5718b700388d38a4d164822ad141d76109eefb6334e8c246baded287ae",
+    "cross.csv": "96d4bad6406e7a28d6f1c803399516099bb81e75a643602ff4ee080eaa8c818a"
+  },
+  "summarize_sha256": "ef1d19bd23d00a45ececf76bee4e98af1302f462400b25fc6f8c855aec179260"
+}

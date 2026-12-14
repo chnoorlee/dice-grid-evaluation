@@ -1,0 +1,4 @@
+rule,grids,pairs,nonzero,raw,eligible,strict,to_band
+one,256,11520,11520,478,10752,31,391
+zero,256,11520,11520,475,10752,29,393
+omit_offset,255,11475,11475,474,10710,29,387

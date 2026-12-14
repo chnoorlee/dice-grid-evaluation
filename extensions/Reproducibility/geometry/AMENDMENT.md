@@ -1,0 +1,5 @@
+# Input audit note, 2026-12-12, before fitting or evaluation
+
+The first release-wide audit passed MD5, shape, binary mask and spatial checks. It then stopped because the script checked for repeats even within the training site. Only cases 0090 and 0169 share their complete canonical DWI and ADC float32 arrays. Both are from center 1, the released reference files differ, and their foreground volumes are 3.608 and 3.248 ml. There were no identical DWI or ADC arrays across centers or within center 2. No individual linkage beyond release metadata is assumed.
+
+Keep both training entries and their original labels as planned. Uniform sampling is over 198 training entries (197 distinct DWI/ADC array pairs), so the repeated image is available twice. No impact on the number of test entries. No preference between annotations and no removal of cases. The final audit explicitly recognizes only this within-training match, otherwise halts. The previous hashes are in preflight_lock.json. All preprocessing and fit code and the main protocol remain as specified. No fit or score on actual images had been run when this was recorded.

@@ -2,11 +2,14 @@
 
 Study code and numerical results for evaluating medical image segmentation masks on different voxel grids. Yongzhi Li, Wenzhou-Kean University. This release accompanies the manuscript and its supplementary material.
 
-## Verify the released results
+## Version 1.1.0
 
-From the release root, run this command with Python 3.9 or later. It checks the file manifest and recomputes selected manuscript results from the stored scores. It does not require a GPU or access to the images.
+[Download the release](https://github.com/chnoorlee/dice-grid-evaluation/releases/tag/v1.1.0) or browse the [additional analyses](extensions/README.md). The repository now includes the native binary archive tests, endoscopy comparisons, held-out ISLES study, SOOP transfer and post hoc follow-up, FLARE22 recomputation experiment and additional plotting inputs. The [original tag](https://github.com/chnoorlee/dice-grid-evaluation/releases/tag/v1.0.0) remains available. Tables S1–S16 are in [supplement_files](supplement_files/).
 
-    python verify_release.py
+Run both commands below from the repository root. The first checks the full manifest and selected original results. The second checks the additional numerical outcomes from stored records.
+
+    python -B verify_release.py
+    python -B extensions/verify_extensions.py
 
 To rerun the analysis from image data, obtain the respective datasets and model assets from their original distributors. The environment and input manifests record the versions and file digests used in the experiments. Model inference has additional dependencies specific to each model. Historical protocols retain their original paths, machine labels and timing records. The frozen AMOS22 batch runner includes a host check specific to the original run.
 

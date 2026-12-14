@@ -1,0 +1,21 @@
+{
+  "identity": "25b793528aae294b7ad30417d654e13d3d4318482845954e78b9f326e383fbfb",
+  "input_hashes": {
+    "analysis/geometry.py": "e86fe37fd18db8385b211fc30a69447a9871d3037c3efa4121ef73039702eb1e",
+    "analysis/amos22.py": "f63c40ea1a41490bf4b8b3de887446b45f4e26eb59110ed1a209ae6d2f8d9347",
+    "analysis/evaluate.py": "7db90c6150844c8e845d00fb734d1d238610aa862db2d16175b97395782ea3b1",
+    "analysis/ultracortex.py": "11aadcf44ced8d75f841be41c886f1742f84c0d4a1d0ba67231310662e80f11d",
+    "outputs/amos22_scores.csv": "5857a6bbfe518f8cda3a6d5d772e3bce367ae1dd61d72c414a57604ddade9e36",
+    "amos22_inputs.json": "7029d28c26e7b4e266dd9aeaaaedd3097c3219eea5268912c064049b12ac5aae",
+    "amos22_predictions.json": "d0640fe7795309c41baa5eb753cf3458f6818c530ac04d1b95b75c87b66181e3"
+  },
+  "protocol": "ea3c10f112e7913d3caf734c7e14b615ace25cb3421c504e42c08344cc4051a6",
+  "python": "3.12.3",
+  "numpy": "2.2.6",
+  "scipy": "1.15.3",
+  "nibabel": "5.5.0",
+  "scripts": {
+    "run_amos.py": "1d2da2c48d953f60d08f3794ae3d17a05127af4009764c1f3972d023ceffe229",
+    "lattice.py": "34912b17d08618351b95e54da62682b60e265048b75f9be4d5b3aa8c201d9787"
+  }
+}

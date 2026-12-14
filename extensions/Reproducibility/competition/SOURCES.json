@@ -1,0 +1,12 @@
+{
+  "TestDataset.zip": {
+    "sha256": "b3be6da5b25679bed228dca52ae3d668dd89f329b2505c7b8961aa20dca4a90a",
+    "url": "https://drive.google.com/file/d/1Y2z7FD5p5y31vkZwQQomXFRB0HutHyao/view?usp=sharing",
+    "source": "https://github.com/DengPingFan/PraNet/tree/95f12bd4e32ec954b5069654abae7de9473fd1f5"
+  },
+  "compared_results.rar": {
+    "sha256": "325c344647cdcb64556d17af9d30e3efc33c98e4b35f680b66e0e152f342fcb4",
+    "url": "https://drive.google.com/file/d/1xvjRl70pZbOO6wI5p94CSpZK2RAUnUnx/view?usp=sharing",
+    "source": "https://github.com/DengPingFan/Polyp-PVT/tree/cd71fbf9fcd8c32cc0f33699f4e0186073c64dc4"
+  }
+}

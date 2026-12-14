@@ -1,0 +1,10 @@
+24840bd49f7d467708c05f40d093b8000104dabfa378e590e780b7eb7154b68f  PROTOCOL.md
+282d808a3e84e5a52f090d9dd4c0b0057b94a6bd51ad41569aef5ff303287771  ../../data/Task04_Hippocampus.tar
+8416e161450275b37a242d115603a962f96f18d9163a72d492b8cae140dc19e4  ../../revision_20261208/split.csv
+87a9bdf3649a45772b87e2a99dffdc0ddb94dc7e66411f411e6ae912d264f44a  ../../release_20261211/dice-grid-evaluation/revision_20261208/results/MRI_rows.csv.gz
+0496530eafc1ca550d1bdfa208ca1c3826b4117adea6ef32d23a9af7e26c159d  ../../revision_20261208/predictions/dense.npz
+eeeaf9d9ed23e089ac3e8d83f718ac420a8f900cb59d7a9b977be6e7969d9ca1  ../../revision_20261208/predictions/dilated.npz
+1a1f342726f69b2e4964bb87f02039671cfe5ac95f77e314a45f3c2ff17c51cd  ../../revision_20261208/predictions/gated.npz
+df371e70f31dc54d7f0b3c912135bc6e30e370069606af1becff9398fa0f8e67  ../../revision_20261208/predictions/plain.npz
+c0b468b8e8d75646c762f5d0df637e2a6c1ddb307732f04c079e2ead9d39b68d  ../../revision_20261208/predictions/residual.npz
+aa7bb177fb233d16088fc731287825510f7903896333fb4aea27163c3b804e4d  ../../revision_20261208/predictions/se.npz

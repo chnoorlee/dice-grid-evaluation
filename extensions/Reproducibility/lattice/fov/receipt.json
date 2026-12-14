@@ -1,0 +1,16 @@
+{
+  "events": 12000,
+  "changed": 0,
+  "original_strict": 1,
+  "fov_strict": 1,
+  "max_width_reduction": 0.0,
+  "mean_width_reduction": 0.0,
+  "elapsed_s": 8.490717299999687,
+  "ledger_sha256": "f106c2547da3a641f353e65d886945e1622c8434a645a5ff300d6965234ca013",
+  "inputs_lock": "053b4472bf1ed12abe6a4e1dffd6bb6d36c50ae06af8c95c29865df2dcb8cdc7",
+  "code": {
+    "lattice.py": "c134d7070eb3d9f4a9d90540ef2e4306cf6f1ecb07ab56504a3ddcb36caa9945",
+    "run.py": "3d77bf3f5dca3797d43cf5160d18599177f60f2e255e1ab9a69065d017126052",
+    "fov.py": "2b1905a004e5bdff52084becd74960b6a3ccf1575a6dc98f94b3d20e4057b183"
+  }
+}

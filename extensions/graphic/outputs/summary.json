@@ -1,0 +1,11 @@
+{
+  "by_cohort": {
+    "kits_predictions": {
+      "all": {
+        "comparisons": 3296,
+        "marg_certified": 110,
+        "joint_certified": 412
+      }
+    }
+  }
+}

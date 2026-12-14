@@ -1,0 +1,17 @@
+test_all_binary_triples (test_lattice.BinaryAudit.test_all_binary_triples) ... ok
+test_ambiguity (test_lattice.BinaryAudit.test_ambiguity) ... ok
+test_overlap_and_domains (test_lattice.BinaryAudit.test_overlap_and_domains) ... ok
+test_separation (test_lattice.BinaryAudit.test_separation) ... ok
+test_threshold (test_lattice.BinaryAudit.test_threshold) ... ok
+test_intergroup_exchange (test_exact.ThresholdAudit.test_intergroup_exchange) ... ok
+test_local_cost (test_exact.ThresholdAudit.test_local_cost) ... ok
+test_tiny_triples (test_exact.ThresholdAudit.test_tiny_triples) ... ok
+test_unequal_coefficients (test_exact.ThresholdAudit.test_unequal_coefficients) ... ok
+test_field (test_refined.RefinementAudit.test_field) ... ok
+test_projected_models (test_refined.RefinementAudit.test_projected_models) ... ok
+test_projection_soundness (test_refined.RefinementAudit.test_projection_soundness) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 30.148s
+
+OK

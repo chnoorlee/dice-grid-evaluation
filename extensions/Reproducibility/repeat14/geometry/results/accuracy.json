@@ -1,0 +1,14 @@
+{
+  "n": 312,
+  "refined": 23,
+  "max_reverse": 9.992007221626409e-16,
+  "max_self_reverse": 7.771561172376096e-16,
+  "max8": 0.0021090313621421886,
+  "final_max": 0.0009665206203639531,
+  "initial_gt": 23,
+  "final_gt": 0,
+  "mid8_state_mismatch": 1,
+  "mid8_event_mismatch": 3,
+  "final_mid_state_mismatch": 1,
+  "final_mid_event_mismatch": 0
+}
